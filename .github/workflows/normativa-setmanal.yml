@@ -1,0 +1,66 @@
+name: Normativa elèctrica (setmanal)
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # dilluns a les 06:00 UTC (07:00 a Catalunya a l'hivern)
+  workflow_dispatch:
+    inputs:
+      dies:
+        description: "Dies enrere a revisar"
+        default: "7"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: dades-portal
+  cancel-in-progress: false
+
+jobs:
+  vigila:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Revisa BOE, DOUE i DOGC
+        id: run
+        run: python scripts/normativa.py --dies "${{ inputs.dies || 7 }}" --informe informe.md
+
+      - name: Alerta — novetats normatives
+        if: steps.run.outputs.novetats != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create normativa --color FFD400 --description "Novetats normatives" --force
+          gh issue create \
+            --title "⚡ Normativa elèctrica: ${{ steps.run.outputs.novetats }} novetats ($(date +%d/%m/%Y))" \
+            --body-file informe.md \
+            --label normativa \
+            --assignee "${{ github.repository_owner }}"
+
+      - name: Desa l'estat per al portal
+        run: |
+          git config user.name "portal-electric[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/normativa.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Normativa: revisió $(date +%Y-%m-%d)"
+          git pull --rebase
+          git push
+
+      - name: Alarma — la revisió ha fallat
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create alarma --color D73A4A --description "Error en un procés automàtic" --force
+          gh issue create \
+            --title "🚨 Alarma: ha fallat la revisió de normativa ($(date +%d/%m/%Y))" \
+            --body "La revisió setmanal no s'ha pogut completar. Registre: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --label alarma \
+            --assignee "${{ github.repository_owner }}"

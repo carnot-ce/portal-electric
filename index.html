@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portal Elèctric</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cpolygon points=%2750,4 90,27 90,73 50,96 10,73 10,27%27 fill=%27%23111%27/%3E%3Cpath d=%27M56 24 L36 54 H49 L44 78 L66 44 H52 Z%27 fill=%27%23ffd400%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, everyday tool
+   IDEA a switchboard panel: two breakers, each one powers a tool
+   PICTURE the invented logo (hexagon node with a bolt) and two large drawn tiles
+   COLOUR white ground, black ink, signal yellow field, cobalt accent
+   TYPE Space Grotesk + Inter
+   LAYOUT yellow header band with logo and title; two tiles side by side on laptop, stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d14);--ink:light-dark(#111111,#f2f3f7);--mute:light-dark(#555a66,#a3a8b6);--yel:#ffd400;--cob:light-dark(#1240e0,#6f8dff);--card:light-dark(#f4f6fd,#151a28);--line:light-dark(#dfe3ef,#262d42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--yel);color:#111;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 40px);padding-bottom:40px}
+.hin{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.logo{width:96px;height:96px;flex:none}
+h1{font:700 clamp(32px,5vw,52px)/1.05 "Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.sub{margin:6px 0 0;font-size:17px;color:#2a2a2a;max-width:60ch}
+.cc-box{margin-top:16px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.cc{margin:0;display:flex;align-items:center;gap:14px;font-size:14px;line-height:1.5;color:var(--ink)}
+.cc-ico{flex:none;display:block;width:96px;height:32px;background:#fff;border-radius:16px}
+.cc-ico svg{width:96px;height:32px;display:block}
+.cc a{color:var(--cob)}
+.cc a.cc-ico{color:inherit}
+@media(max-width:640px){.cc{flex-direction:column;align-items:flex-start}}
+main{padding-block:clamp(28px,4vw,56px)}
+.grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.tile{display:flex;flex-direction:column;gap:18px;padding:28px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-3px);border-color:var(--cob)}
+.tile:focus-visible{outline:3px solid var(--cob);outline-offset:3px}
+.ico{width:100%;aspect-ratio:16/9;border-radius:10px;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.ico svg{width:100%;height:100%}
+h2{font:700 26px/1.1 "Space Grotesk",Inter,sans-serif;letter-spacing:-.01em;margin:0}
+.tile p{margin:0;color:var(--mute)}
+.num{font:700 13px/1 "Space Grotesk",Inter,sans-serif;color:var(--mute)}
+.go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--cob)}
+footer{max-width:1100px;margin:0 auto;padding-bottom:40px;color:var(--mute);font-size:14px}
+.estat{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.estat b{color:var(--ink);font-weight:600}
+.nov{max-width:1100px;margin:32px auto 0}
+.nov h3{font:700 20px/1.2 "Space Grotesk",Inter,sans-serif;margin:0 0 10px}
+.nov ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.nov li{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.nov .d{white-space:nowrap;color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.nov .a{font:600 12px/1 Inter,sans-serif;padding:4px 7px;border-radius:5px;background:var(--yel);color:#111}
+.nov a{color:inherit;overflow-wrap:anywhere}
+.nov a:hover{color:var(--cob)}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}.logo{width:72px;height:72px}.tile{padding:20px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="hin">
+    <svg class="logo" viewBox="0 0 100 100" aria-label="Logotip Portal Elèctric" role="img">
+      <polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="#111"/>
+      <polygon points="50,14 81,32 81,68 50,86 19,68 19,32" fill="none" stroke="#ffd400" stroke-width="2" stroke-dasharray="4 5"/>
+      <circle cx="50" cy="14" r="5" fill="#ffd400"/><circle cx="81" cy="68" r="5" fill="#ffd400"/><circle cx="19" cy="68" r="5" fill="#ffd400"/>
+      <path d="M56 24 L36 54 H49 L44 78 L66 44 H52 Z" fill="#ffd400"/>
+    </svg>
+    <div>
+      <h1>Portal Elèctric</h1>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="grid">
+    <a class="tile" href="https://claude.ai/code/artifact/169d67c4-c877-4a19-bd7c-d5025f6a9b0b" target="_blank" rel="noopener">
+      <div class="ico">
+        <svg viewBox="0 0 320 180" aria-hidden="true"><rect x="105" y="22" width="110" height="140" rx="6" fill="var(--card)" stroke="var(--cob)" stroke-width="2"/><rect x="95" y="14" width="110" height="140" rx="6" fill="var(--bg)" stroke="var(--cob)" stroke-width="2"/><g stroke="var(--mute)" stroke-width="3" stroke-linecap="round"><path d="M112 40 H170"/><path d="M112 56 H188"/><path d="M112 72 H180"/><path d="M112 88 H160"/><path d="M112 104 H186"/></g><circle cx="200" cy="128" r="28" fill="#ffd400" stroke="#111" stroke-width="2"/><path d="M204 108 L190 131 H200 L196 148 L212 124 H202 Z" fill="#111"/><g fill="var(--cob)" font-family="Space Grotesk,sans-serif" font-size="13" font-weight="700"><text x="30" y="60">UE</text><text x="30" y="92">ES</text><text x="30" y="124">CAT</text></g></svg>
+      </div>
+      <span class="num">1</span>
+      <h2>Observatori normatiu elèctric</h2>
+      <p>Normativa del sistema elèctric de la UE, Espanya, Catalunya i Redeia, amb alerta setmanal de novetats.</p>
+      <div class="estat" id="e-norma">Carregant estat…</div>
+      <span class="go">Obre en una finestra nova ↗</span>
+    </a>
+    <a class="tile" href="https://claude.ai/code/artifact/585eb23b-66fd-4b49-95e6-811291c4d567" target="_blank" rel="noopener">
+      <div class="ico">
+        <svg viewBox="0 0 320 180" aria-hidden="true"><g transform="translate(40,20)"><path d="M0 140 H240" stroke="var(--mute)" stroke-width="2"/><path d="M0 120 C40 110 60 70 100 75 C140 80 160 40 240 30 V140 H0 Z" fill="var(--cob)" opacity=".18"/><path d="M0 120 C40 110 60 70 100 75 C140 80 160 40 240 30" fill="none" stroke="var(--cob)" stroke-width="3"/><g fill="#ffd400" stroke="#111" stroke-width="1.5"><rect x="20" y="100" width="22" height="40"/><rect x="60" y="84" width="22" height="56"/><rect x="100" y="92" width="22" height="48"/><rect x="140" y="66" width="22" height="74"/><rect x="180" y="52" width="22" height="88"/></g></g></svg>
+      </div>
+      <span class="num">2</span>
+      <h2>Energia a Catalunya: consum i generació</h2>
+      <p>Energia primària, generació elèctrica, consum final per fonts i sectors, mes a mes i temps real.</p>
+      <div class="estat" id="e-energia">Carregant estat…</div>
+      <span class="go">Obre en una finestra nova ↗</span>
+    </a>
+    <a class="tile" href="https://claude.ai/artifact/Xwj6Hp2Qg61k3qAxPcmKp1" target="_blank" rel="noopener">
+      <div class="ico">
+        <svg viewBox="0 0 320 180" aria-hidden="true"><path d="M40 150 C60 120 50 80 90 60 C130 40 150 30 200 40 C250 50 290 70 285 110 C280 145 240 160 190 158 C140 156 90 165 40 150 Z" fill="var(--card)" stroke="var(--cob)" stroke-width="2"/><g stroke="var(--cob)" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M90 110 L150 80 L215 95 L255 70"/><path d="M150 80 L170 135 L235 125"/><path d="M90 110 L120 140 L170 135"/></g><g fill="#ffd400" stroke="#111" stroke-width="1.5"><circle cx="90" cy="110" r="7"/><circle cx="150" cy="80" r="7"/><circle cx="215" cy="95" r="7"/><circle cx="255" cy="70" r="7"/><circle cx="170" cy="135" r="7"/><circle cx="235" cy="125" r="7"/><circle cx="120" cy="140" r="7"/></g><g transform="translate(250,20)"><path d="M0 40 L10 0 L20 40 M3 28 H17 M5 18 H15 M-6 10 H26" stroke="var(--ink)" stroke-width="2" fill="none"/></g></svg>
+      </div>
+      <span class="num">3</span>
+      <h2>Mapa energètic de Catalunya</h2>
+      <p>Xarxa de transport, subestacions, centrals i projectes eòlics i fotovoltaics per comarca i municipi.</p>
+      
+      <span class="go">Obre en una finestra nova ↗</span>
+    </a>
+    <a class="tile" href="https://claude.ai/artifact/1EPoo7booQRUuGqgCkx2H4" target="_blank" rel="noopener">
+      <div class="ico">
+        <svg viewBox="0 0 320 180" aria-hidden="true"><polygon points="160,18 228,57 228,135 160,174 92,135 92,57" fill="var(--card)" stroke="var(--cob)" stroke-width="2"/><line x1="128" y1="96" x2="192" y2="96" stroke="#111" stroke-width="8" stroke-linecap="round"/><circle cx="124" cy="96" r="26" fill="#ffd400" stroke="#111" stroke-width="2.5"/><circle cx="196" cy="96" r="26" fill="#ffd400" stroke="#111" stroke-width="2.5"/><text x="124" y="104" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="24" fill="#111">H</text><text x="196" y="104" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="24" fill="#111">H</text><path d="M40 150 H90 M230 150 H285" stroke="var(--cob)" stroke-width="3" stroke-dasharray="6 6"/></svg>
+      </div>
+      <span class="num">4</span>
+      <h2>Hidrogen a Catalunya i l'Ebre</h2>
+      <p>Projectes, potència, ajuts i xarxa troncal de l'hidrogen a Catalunya, l'Aragó, Navarra i La Rioja, i com funciona la seva tecnologia.</p>
+      <div class="estat" id="e-h2">Carregant estat…</div>
+      <span class="go">Obre en una finestra nova ↗</span>
+    </a>
+  </div>
+  <section class="nov" id="nov" hidden>
+    <h3>Últimes novetats</h3>
+    <ul id="llista"></ul>
+  </section>
+</main>
+<footer class="band"><div>Les alertes s'actualitzen amb GitHub Actions: normativa cada dilluns, energia el dia 5 i hidrogen el dia 10 de cada mes.</div><div class="cc-box"><p class="cc"><a class="cc-ico" href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank" aria-label="Llicència Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional"><svg viewBox="0 0 96 32" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.4"><circle cx="16" cy="16" r="13.5"/><circle cx="48" cy="16" r="13.5"/><circle cx="80" cy="16" r="13.5"/></g><text x="16" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13" fill="#111">cc</text><circle cx="48" cy="8.5" r="2.6" fill="#111"/><path d="M44 12.5h8v7h-2.3v6.5h-3.4v-6.5H44z" fill="#111"/><path d="M73 13h14M73 19h14" stroke="#111" stroke-width="3"/></svg></a><span>© Adolf M. Iglesias i Estradé. Aquesta obra està subjecta a una llicència <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank">Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)</a>: es pot copiar i distribuir lliurement, sense modificar-la i citant-ne l'autor.</span></p></div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https?:\/\//.test(String(u||''))?String(u):'#';
+const dia=s=>{if(!s)return '—';const d=new Date(s.length>10?s:s+'T12:00:00');return d.toLocaleDateString('ca-ES',{day:'2-digit',month:'2-digit',year:'numeric'})};
+const get=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const items=[];
+const pinta=()=>{const h=items.sort((a,b)=>String(b.data).localeCompare(String(a.data))).slice(0,8);if(!h.length)return;
+ document.getElementById('llista').innerHTML=h.map(t=>`<li><span class="d">${esc(dia(t.data))}</span><span class="a">${esc(t.ambit||t.tipus)}</span><a href="${esc(safe(t.url))}" target="_blank" rel="noopener">${esc(t.titol)}</a></li>`).join('');
+ document.getElementById('nov').hidden=false};
+const estat=(id,n,txt)=>{const el=document.getElementById(id);if(!el)return;
+ if(!n||!n.actualitzat){el.textContent=txt;return}
+ el.innerHTML=`<span>Darrera revisió <b>${esc(dia(n.actualitzat))}</b></span><span><b>${Number(n.novetats)||0}</b> novetats</span>`;
+ (n.historic||[]).slice(0,6).forEach(t=>items.push(t));pinta()};
+get('data/normativa.json').then(n=>estat('e-norma',n,"Encara no s'ha executat cap revisió."));
+get('data/hidrogen.json').then(n=>estat('e-h2',n,"Encara no s'ha executat cap revisió."));
+get('data/energia.json').then(e=>{const el=document.getElementById('e-energia');
+ if(!e||!e.actualitzat){el.textContent="Encara no s'ha executat cap actualització.";return}
+ el.innerHTML=`<span>Dades fins a <b>${esc(e.dades_fins_text)}</b></span><span>Propera: <b>${esc(dia(e.propera_actualitzacio))}</b></span>`});
+}
+</script>
+</body>
+</html>
