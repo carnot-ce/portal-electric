@@ -44,6 +44,7 @@ jobs:
             --assignee "${{ github.repository_owner }}"
 
       - name: Desa l'estat per al portal
+        if: always() && steps.run.outcome == 'success'
         run: |
           git config user.name "portal-electric[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

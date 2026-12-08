@@ -28,6 +28,7 @@ jobs:
         run: python scripts/energia.py --informe informe.md
 
       - name: Desa les dades per al portal
+        if: always() && steps.run.outcome == 'success'
         run: |
           git config user.name "portal-electric[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
