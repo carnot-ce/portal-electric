@@ -5,9 +5,9 @@ Portal web per seguir el sistema energètic de Catalunya i la vall de l'Ebre. Re
 | # | Panell | Què hi trobareu |
 |---|---|---|
 | 1 | **Observatori normatiu elèctric** | Normativa de la UE, l'Estat, Catalunya i Redeia, amb el recull de novetats. |
-| 2 | **Energia a Catalunya: consum i generació** | La cadena de l'energia, dels recursos al consum final, filtrable per font: energia primària, generació elèctrica, consum final per fonts i sectors, i dades en temps real. |
-| 3 | **Mapa energètic** | Xarxa de transport, centrals i projectes renovables. |
-| 4 | **Hidrogen a Catalunya i l'Ebre** | La tecnologia de l'hidrogen, els projectes, els electrolitzadors, la xarxa, els vectors, el CO₂ i l'acer. |
+| 2 | **Energia a Catalunya: consum i generació** | La cadena de l'energia, dels recursos al consum final, filtrable per font: energia primària, generació elèctrica, consum final per fonts i sectors, dades en temps real i el bombeig hidràulic dels darrers dies. Explica també l'emmagatzematge i l'aerotèrmia. |
+| 3 | **Mapa energètic** | Xarxa de transport, centrals, projectes renovables i emmagatzematge (bombeig hidràulic i bateries). |
+| 4 | **Hidrogen a Catalunya i l'Ebre** | La tecnologia de l'hidrogen, els projectes, els electrolitzadors, la xarxa, les cavitats, la comparació amb bateries i bombeig, els vectors, el CO₂ i l'acer. |
 
 Cada botó obre el panell en una pestanya nova.
 
@@ -25,16 +25,18 @@ portal-electric/
 │   └── workflows/
 │       ├── normativa-setmanal.yml  ← alertes de normativa (cada dilluns)
 │       ├── energia-mensual.yml     ← alertes de dades d'energia (dia 5)
-│       └── hidrogen-mensual.yml    ← alertes d'hidrogen (dia 10)
+│       ├── hidrogen-mensual.yml    ← alertes d'hidrogen (dia 10)
+│       └── emmagatzematge-mensual.yml ← alertes de bateries i bombeig (dia 15)
 ├── scripts/
 │   ├── config.json                 ← paraules clau, feeds i cerques
 │   ├── normativa.py
 │   ├── energia.py
-│   └── hidrogen.py
+│   └── alerta_tematica.py          ← hidrogen i emmagatzematge (--seccio)
 └── data/
     ├── normativa.json              ← estat que llegeix el portal
     ├── energia.json
-    └── hidrogen.json
+    ├── hidrogen.json
+    └── emmagatzematge.json
 ```
 
 Els scripts només fan servir la biblioteca estàndard de Python, així que no cal instal·lar cap dependència.
@@ -54,7 +56,7 @@ Els scripts només fan servir la biblioteca estàndard de Python, així que no c
    - **macOS:** al Finder, premeu `Cmd + Maj + .` per veure les carpetes ocultes.
    - **Windows:** a l'Explorador, aneu a *Visualitza → Mostra → Elements ocults*.
 
-   Si no s'hi pugen, creeu cada workflow a mà: **Add file → Create new file**, escriviu el nom `.github/workflows/normativa-setmanal.yml` i enganxeu-hi el contingut. Repetiu-ho per als altres dos workflows.
+   Si no s'hi pugen, creeu cada workflow a mà: **Add file → Create new file**, escriviu el nom `.github/workflows/normativa-setmanal.yml` i enganxeu-hi el contingut. Repetiu-ho per als altres tres workflows.
 
 **Opció B: amb git**
 
@@ -85,7 +87,7 @@ A **Settings → Actions → General → Workflow permissions**, marqueu **Read 
 A la pestanya **Actions**:
 
 1. Si GitHub ho demana, activeu els workflows.
-2. Obriu cada workflow i premeu **Run workflow**.
+2. Obriu cadascun dels quatre workflows i premeu **Run workflow**.
 
 Si tot funciona, apareixeran issues noves i el portal mostrarà la data de l'última revisió.
 
@@ -101,8 +103,9 @@ Si tot funciona, apareixeran issues noves i el portal mostrarà la data de l'úl
 | Workflow | Quan s'executa | Què fa | Etiqueta |
 |---|---|---|---|
 | `normativa-setmanal.yml` | Dilluns, 06:00 UTC | Revisa el BOE amb la seva API de dades obertes i els feeds de `config.json`. Si troba novetats, obre una issue. | `normativa` |
-| `energia-mensual.yml` | Dia 5, 06:00 UTC | Descarrega el balanç elèctric de Catalunya de l'API REData de REE i avisa que hi ha dades noves. | `energia` |
+| `energia-mensual.yml` | Dia 5, 06:00 UTC | Descarrega el balanç elèctric de Catalunya de l'API REData de REE i avisa que hi ha dades noves. L'informe inclou una taula d'emmagatzematge (bombeig) i avisa si REE comença a publicar les bateries. | `energia` |
 | `hidrogen-mensual.yml` | Dia 10, 06:00 UTC | Revisa el BOE i Google News: projectes de Catalunya, l'Aragó, Navarra i La Rioja, la xarxa troncal, el BarMar i les subhastes. | `hidrogen` |
+| `emmagatzematge-mensual.yml` | Dia 15, 06:00 UTC | Revisa el BOE i Google News: projectes de bateries a Catalunya i l'Aragó, centrals reversibles (la Baells, l'Ebre, Moralets), mercat de capacitat i ajuts. | `emmagatzematge` |
 
 Si alguna execució falla, s'obre una issue amb l'etiqueta **`alarma`** 🚨 i l'enllaç al registre de l'error.
 
@@ -120,7 +123,7 @@ Tota la configuració és a `scripts/config.json`:
 - **Feeds opcionals** per ampliar les fonts:
   - **EUR-Lex (DOUE):** feu una cerca a eur-lex.europa.eu (per exemple, al domini «Energia»), deseu-la a *My EUR-Lex* i enganxeu l'URL del seu feed RSS al camp `url`.
   - **DOGC:** enganxeu l'URL d'un feed RSS del DOGC al camp `url`.
-- **Hidrogen:** les cerques de notícies i les paraules clau del BOE.
+- **Hidrogen** i **emmagatzematge:** les cerques de notícies i les paraules clau del BOE de cada alerta (seccions `hidrogen` i `emmagatzematge`). Per crear una altra alerta temàtica, afegiu-hi una secció amb el mateix format i un workflow que cridi `alerta_tematica.py --seccio <nom>`.
 - **REE:** `geo_id` de Catalunya per a l'API REData.
 
 El BOE ja inclou les lleis i els decrets llei de Catalunya, les circulars de la CNMC i les resolucions que aproven els procediments d'operació de Redeia.
@@ -130,7 +133,8 @@ El BOE ja inclou les lleis i els decrets llei de Catalunya, les circulars de la 
 ```bash
 python scripts/normativa.py --dies 7 --informe informe.md
 python scripts/energia.py
-python scripts/hidrogen.py
+python scripts/alerta_tematica.py --seccio hidrogen
+python scripts/alerta_tematica.py --seccio emmagatzematge
 ```
 
 ---

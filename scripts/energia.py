@@ -1,7 +1,8 @@
 """Actualització mensual de dades energètiques de Catalunya.
 
 Descarrega el balanç elèctric mensual de Catalunya de l'API REData de Red
-Eléctrica (apidatos.ree.es) i escriu:
+Eléctrica (apidatos.ree.es), inclòs l'emmagatzematge (bombeig i, quan n'hi hagi,
+bateries), i escriu:
   - data/energia.json  (estat que llegeix el portal: data de les dades i propera actualització)
   - un informe Markdown (cos de la issue mensual)
 Només fa servir la biblioteca estàndard de Python.
@@ -56,7 +57,15 @@ def main():
     a_, m_ = map(int, darrer.split("-"))
     darrer_mes = {k: v[darrer] for k, v in series.items() if darrer in v}
 
+    # Emmagatzematge: sèries del grup d'emmagatzematge (bombeig i, si n'hi ha, bateries)
+    emm = {k: v for k, v in series.items()
+           if "almacen" in (grups.get(k) or "").lower() or any(p in k.lower() for p in ("bombeo", "bater"))}
+    emm_darrer = {k: v.get(darrer) for k, v in emm.items() if darrer in v}
+    emm_any = {k: round(sum(v.get(m, 0) for m in mesos[-12:]), 1) for k, v in emm.items()}
+
     estat = {
+        "emmagatzematge": {"darrer_mes": emm_darrer, "darrers_12_mesos": emm_any,
+                           "bateries": any("bater" in k.lower() for k in emm)},
         "actualitzat": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "dades_fins": darrer,
         "dades_fins_text": f"{MESOS[m_-1]} {a_}",
@@ -76,7 +85,16 @@ def main():
         f"Dades disponibles fins a **{MESOS[m_-1]} {a_}** · Propera actualització: **{propera(avui):%d/%m/%Y}**\n",
         f"\n### Balanç elèctric de Catalunya, {MESOS[m_-1]} {a_} (GWh)\n",
         "| Concepte | Grup | GWh |", "|---|---|---:|",
-    ] + [f"| {k} | {grups.get(k, '')} | {v:,.1f} |".replace(",", " ") for k, v in files] + [
+    ] + [f"| {k} | {grups.get(k, '')} | {v:,.1f} |".replace(",", " ") for k, v in files]
+    if emm:
+        linies += [f"\n### Emmagatzematge a Catalunya (GWh)\n",
+                   "| Sèrie | " + f"{MESOS[m_-1]} {a_}" + " | Darrers 12 mesos |", "|---|---:|---:|"]
+        linies += [f"| {k} | {(emm_darrer.get(k) or 0):,.1f} | {emm_any[k]:,.1f} |".replace(",", " ") for k in emm]
+        if not estat["emmagatzematge"]["bateries"]:
+            linies.append("\nRed Eléctrica encara no hi separa les bateries: el bombeig és tot l'emmagatzematge que consta.")
+        else:
+            linies.append("\n**Novetat:** Red Eléctrica ja hi publica sèries de bateries. Cal afegir-les al panell.")
+    linies += [
         f"\nFont: [Red Eléctrica — REData API]({estat['font_url']})",
     ]
     open(a.informe, "w", encoding="utf-8").write("\n".join(linies) + "\n")

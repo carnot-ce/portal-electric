@@ -1,9 +1,9 @@
-"""Alerta mensual d'hidrogen (Catalunya i vall de l'Ebre).
+"""Alertes mensuals temàtiques (Catalunya i vall de l'Ebre): hidrogen i emmagatzematge.
 
-Revisa:
-  - el sumari del BOE dels darrers dies, amb les paraules clau d'hidrogen;
-  - cerques de Google News (RSS) sobre projectes, ajuts i xarxa d'hidrogen.
-Descarta el que ja s'havia vist i escriu data/hidrogen.json (estat que llegeix el
+Per a la secció triada amb --seccio (una clau de scripts/config.json), revisa:
+  - el sumari del BOE dels darrers dies, amb les paraules clau de la secció;
+  - cerques de Google News (RSS) sobre projectes, ajuts i xarxa.
+Descarta el que ja s'havia vist i escriu data/<seccio>.json (estat que llegeix el
 portal) i un informe Markdown per a la issue. Només biblioteca estàndard.
 """
 import argparse, datetime as dt, json, os, sys, urllib.parse
@@ -14,7 +14,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import normativa as N  # reutilitza la descàrrega i el filtre del BOE
 
 ARREL = N.ARREL
-ESTAT = os.path.join(ARREL, "data", "hidrogen.json")
 
 
 def noticies(consulta, desde, errors):
@@ -43,10 +42,12 @@ def noticies(consulta, desde, errors):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--seccio", default="hidrogen", help="hidrogen o emmagatzematge")
     ap.add_argument("--dies", type=int, default=31)
     ap.add_argument("--informe", default="informe.md")
     a = ap.parse_args()
-    cfg = json.load(open(N.CONFIG, encoding="utf-8"))["hidrogen"]
+    cfg = json.load(open(N.CONFIG, encoding="utf-8"))[a.seccio]
+    ESTAT = os.path.join(ARREL, "data", a.seccio + ".json")
     claus = [N.normalitza(c) for c in cfg["claus_boe"]]
     avui = dt.date.today()
     desde = avui - dt.timedelta(days=a.dies - 1)
@@ -86,7 +87,7 @@ def main():
     json.dump(nou, open(ESTAT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     L = [f"Període revisat: **{desde:%d/%m/%Y} – {avui:%d/%m/%Y}** · {len(novetats)} novetats\n",
-         "Revisa si alguna canvia l'estat, la potència o l'ajut d'un projecte del panell «Hidrogen a Catalunya i l'Ebre».\n"]
+         f"Revisa si alguna canvia l'estat, la potència o l'ajut d'un projecte del panell «{cfg.get('panell', a.seccio)}».\n"]
     for tipus, nom in (("BOE", "Disposicions al BOE"), ("Notícia", "Notícies")):
         grup = [t for t in novetats if t["tipus"] == tipus]
         if not grup:

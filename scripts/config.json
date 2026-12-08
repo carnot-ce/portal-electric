@@ -49,7 +49,15 @@
     "punto de recarga",
     "punts de recarrega",
     "bono social",
-    "garantias de origen"
+    "garantias de origen",
+    "bombeo",
+    "bateria",
+    "hidroelectrica reversible",
+    "centrales reversibles",
+    "bomba de calor",
+    "aerotermia",
+    "mecanismo de capacidad",
+    "mercado de capacidad"
   ],
   "_feeds": "Fonts RSS o Atom addicionals. 'filtrar': false si el feed ja és una cerca específica d'energia (p. ex. un feed personalitzat de My EUR-Lex).",
   "feeds": [
@@ -99,6 +107,35 @@
       "amoniaco renovable",
       "metanol renovable",
       "rfnbo"
+    ],
+    "titol": "hidrogen",
+    "panell": "Hidrogen a Catalunya i l'Ebre"
+  },
+  "emmagatzematge": {
+    "_nota": "Cerques per a l'alerta mensual d'emmagatzematge (bateries i bombeig) a Catalunya i la vall de l'Ebre. 'noticies' són cerques de Google News (RSS); 'claus_boe' filtra el sumari del BOE.",
+    "titol": "emmagatzematge",
+    "panell": "Mapa energètic (capa d'emmagatzematge) i Energia a Catalunya",
+    "noticies": [
+      "baterías almacenamiento Cataluña",
+      "bateries emmagatzematge Catalunya",
+      "almacenamiento baterías Tarragona",
+      "almacenamiento baterías Lleida",
+      "baterías almacenamiento Aragón proyecto MW",
+      "central hidroeléctrica reversible Cataluña",
+      "central reversible la Baells",
+      "central reversible Fatarella Flix Ebro",
+      "bombeo Moralets Endesa",
+      "BESS stand-alone España autorización",
+      "mercado de capacidad almacenamiento España",
+      "ayudas almacenamiento energético IDAE"
+    ],
+    "claus_boe": [
+      "almacenamiento",
+      "bateria",
+      "bombeo",
+      "hidroelectrica reversible",
+      "centrales reversibles",
+      "mercado de capacidad"
     ]
   }
 }
