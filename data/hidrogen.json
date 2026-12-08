@@ -1,1 +1,623 @@
-{"actualitzat": null, "novetats": 0, "errors": [], "historic": [], "vistos": []}
+{
+ "actualitzat": "2026-12-08T01:24:17+00:00",
+ "periode": [
+  "2026-11-08",
+  "2026-12-08"
+ ],
+ "novetats": 61,
+ "errors": [],
+ "historic": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOG9uRjduSmppajBYbzVWS05aTFVicHIyVVd4QlA0N3FRcnM4TEpoQW1ZR290TG5yd0JZT2dZd2lRWVhXTkVDeHBWSG1fdUxkVTBuZzdrTi10cjJqaUhHbFd4NnN1QUJLckZYZEtMV0NHNVI1VGtnXzkwM1hNVmNuMmRiR2w2RmtuWjVWVS1FckxQSjU1QUdnZGtYaEVOYTJxbzVheWRRR250REtOQ2tFdWR6eWFTbjVqdExNODZHZFllZTBFNTVlS016Y0tIMW5sOXBpdU5mc29fUC1ENFBQcg?oc=5",
+   "data": "2026-12-06",
+   "tipus": "Notícia",
+   "font": "Europa Press",
+   "titol": "Ecologistas concluye su Congreso y Asamblea en Albacete con una concentración en defensa del agua - Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOG9uRjduSmppajBYbzVWS05aTFVicHIyVVd4QlA0N3FRcnM4TEpoQW1ZR290TG5yd0JZT2dZd2lRWVhXTkVDeHBWSG1fdUxkVTBuZzdrTi10cjJqaUhHbFd4NnN1QUJLckZYZEtMV0NHNVI1VGtnXzkwM1hNVmNuMmRiR2w2RmtuWjVWVS1FckxQSjU1QUdnZGtYaEVOYTJxbzVheWRRR250REtOQ2tFdWR6eWFTbjVqdExNODZHZFllZTBFNTVlS016Y0tIMW5sOXBpdU5mc29fUC1ENFBQcg?oc=5",
+   "cerca": "hidrógeno verde La Rioja"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVdUbUkwNEtYTzVhSmZTZHJVa2ljeDluOEhNdVp1OXl2X0EzRldiemxqRFpMc0lGZU1ma1ZfdFZNa0ZoTHp2N1FPejBvbHFKM1dCdFc3b2hWZGFDLUE4UzNfaHRGVE1zQkFaNnNRQjlhTlo0LWlYU3Z5VEpYY2dHZTFBVmdzQ3k5YUtGOXA4UXJVRDBMQzdwNUhnNUhTcmszQktmMkpydWtSYko4UmFIR1ZzZVJkNGh2YnhoMDFRTWJvazFvTEU4NUNqWdIBogFBVV95cUxQdHRJQ01RbU9vbm42Rm15YXF4aExGclUzdmlxOGdpdnprM191WUFMSzNfQm4taER0MUdMVWlpZXhMaFRiN19oRWZxWUp6N241NGNhaE1wcWNvd1ZIWlBYMnNNbm54ZWpnMFhITnpDYlYyQ3l6RkxocnNlZzB4RFd5U0Z3U0tUYWRtUHlRLWg5Q29CU0ViekhXd3EyWHpPSU9SMkE?oc=5",
+   "data": "2026-12-05",
+   "tipus": "Notícia",
+   "font": "Estrategias de Inversión",
+   "titol": "Tras un octubre en rojo, el Ibex 35 se recupera en noviembre con una clara rotación sectorial - Estrategias de Inversión",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVdUbUkwNEtYTzVhSmZTZHJVa2ljeDluOEhNdVp1OXl2X0EzRldiemxqRFpMc0lGZU1ma1ZfdFZNa0ZoTHp2N1FPejBvbHFKM1dCdFc3b2hWZGFDLUE4UzNfaHRGVE1zQkFaNnNRQjlhTlo0LWlYU3Z5VEpYY2dHZTFBVmdzQ3k5YUtGOXA4UXJVRDBMQzdwNUhnNUhTcmszQktmMkpydWtSYko4UmFIR1ZzZVJkNGh2YnhoMDFRTWJvazFvTEU4NUNqWdIBogFBVV95cUxQdHRJQ01RbU9vbm42Rm15YXF4aExGclUzdmlxOGdpdnprM191WUFMSzNfQm4taER0MUdMVWlpZXhMaFRiN19oRWZxWUp6N241NGNhaE1wcWNvd1ZIWlBYMnNNbm54ZWpnMFhITnpDYlYyQ3l6RkxocnNlZzB4RFd5U0Z3U0tUYWRtUHlRLWg5Q29CU0ViekhXd3EyWHpPSU9SMkE?oc=5",
+   "cerca": "Banco Europeo del Hidrógeno resultados"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWxNTVBLdXhMVWRyRzE3NEdkd2JvRzJJNjNxbkpNb09BY0FQeFVSTDBrdm9vVFAya2JzR2JQaFRaN2JXTEdodkVRRWU2WkJDVnZCNm5Jcm9qUExUNC1MTmM4Zll0Q3ZhM2NGM0RGeFJnNUtYcDdUS2hOSTFxUjI3WU1yc1BIQ2t4aXdTb2FSdEVDYm5DVF9BU1BkcHBYNTl5MDNON3k5UU1oZV82WktIYTJ4cmtJVFRYbW1oYU9uN0tBRmI0aWJhcndwal96Q3pkOGlzb0Y4dllUdjA1OGJKcmFMa0NEVXJFc21XaVJR0gHzAUFVX3lxTE9EX0JwbV95VmNnWmpsMy1PNlJtRTgxS3l2U2ZZX1BleW1WTDVEdW04R041b3RmbGpucWQ2N2cxWnowcENnbGhFUHZBV1p4MGFpR3hyTTM1ajIxQ3NoQjZQWkUxSkJQQmU5ZEdrdDNidmIxNDY1ZDhKcHVCN3plT2FsWXBGdmVhNURfdTJ3LWg5SHZ2MnpVSkhaR3BuQm9sOUU2QU5IQXU0Rkh3U3lQdmdrYWRmdkZ2UmZ3RS1UdmtfVTdoVGE2YUZSMVFVMjd1VUFiQUt5cEFYUkRZSzl3S2RqaUY2b3U3NmF4cnZjclgxQnBsZw?oc=5",
+   "data": "2026-12-04",
+   "tipus": "Notícia",
+   "font": "La Vanguardia",
+   "titol": "El aeropuerto de Alguaire elige cinco startups internacionales de hidrógeno verde y combustibles sostenible - La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWxNTVBLdXhMVWRyRzE3NEdkd2JvRzJJNjNxbkpNb09BY0FQeFVSTDBrdm9vVFAya2JzR2JQaFRaN2JXTEdodkVRRWU2WkJDVnZCNm5Jcm9qUExUNC1MTmM4Zll0Q3ZhM2NGM0RGeFJnNUtYcDdUS2hOSTFxUjI3WU1yc1BIQ2t4aXdTb2FSdEVDYm5DVF9BU1BkcHBYNTl5MDNON3k5UU1oZV82WktIYTJ4cmtJVFRYbW1oYU9uN0tBRmI0aWJhcndwal96Q3pkOGlzb0Y4dllUdjA1OGJKcmFMa0NEVXJFc21XaVJR0gHzAUFVX3lxTE9EX0JwbV95VmNnWmpsMy1PNlJtRTgxS3l2U2ZZX1BleW1WTDVEdW04R041b3RmbGpucWQ2N2cxWnowcENnbGhFUHZBV1p4MGFpR3hyTTM1ajIxQ3NoQjZQWkUxSkJQQmU5ZEdrdDNidmIxNDY1ZDhKcHVCN3plT2FsWXBGdmVhNURfdTJ3LWg5SHZ2MnpVSkhaR3BuQm9sOUU2QU5IQXU0Rkh3U3lQdmdrYWRmdkZ2UmZ3RS1UdmtfVTdoVGE2YUZSMVFVMjd1VUFiQUt5cEFYUkRZSzl3S2RqaUY2b3U3NmF4cnZjclgxQnBsZw?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWZkMUVDMEs0dEJXd0NLRUxWTDEwV3dRQ2MxaEJ0bEJaZmp4OXhTZHFKWGlWV2NPWkhEeWJhbUxPUExzWG5HRjZIcDlnT2lrLVJINlhNbFoyLTBiQThSa3J6M3BfZXhoS0h5T01wd2dvWWFBZWhpMlo4a3BzNnFscElTc3FlQTRk?oc=5",
+   "data": "2026-12-04",
+   "tipus": "Notícia",
+   "font": "El Ecosistema Startup",
+   "titol": "Alguaire elige 7 startups de hidrógeno verde y SAF - El Ecosistema Startup",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWZkMUVDMEs0dEJXd0NLRUxWTDEwV3dRQ2MxaEJ0bEJaZmp4OXhTZHFKWGlWV2NPWkhEeWJhbUxPUExzWG5HRjZIcDlnT2lrLVJINlhNbFoyLTBiQThSa3J6M3BfZXhoS0h5T01wd2dvWWFBZWhpMlo4a3BzNnFscElTc3FlQTRk?oc=5",
+   "cerca": "hidrogen verd Catalunya"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm5DRlVBVlVid2d1a3NHRGdPR2FiMGlkZDJxblBBc2xLdllYb1BpemVpUUE3bjlRUWl1TFVoVWRXM09Ra3E4R0xmQTh0NGlzamFKWC1yU0lYMlhVVURvUWhrYkJHVTNfbFF1Z1FWVWhhLUsyZWFldS1vVjBkbFpBbU14Ukx0Qy1hN2tZYmpIQXduZ9IBlwFBVV95cUxPdWsxNFA0RmtadDkxd2hEOHpJcW80bzJ4UHRSZkdKbEZUclB6UVpZWFU1d2hZMVMzQ0xIUTNMOGdHSWp5LWF3OHhIcnBWRmZSWU5jb3Y5RXhuTkFEVC1sTzItUzJub3R2STlUQ2h3NGhlcGc2Wmd4MG1TUTRXR29uWWlFUFJUNEtHZWxKZHQ5Uk9HUkFmc1Rn?oc=5",
+   "data": "2026-12-04",
+   "tipus": "Notícia",
+   "font": "Hidrogeno verde",
+   "titol": "Airbus se implica en uno de los mayores proyectos de combustible sostenible para aviones de España - Hidrogeno verde",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm5DRlVBVlVid2d1a3NHRGdPR2FiMGlkZDJxblBBc2xLdllYb1BpemVpUUE3bjlRUWl1TFVoVWRXM09Ra3E4R0xmQTh0NGlzamFKWC1yU0lYMlhVVURvUWhrYkJHVTNfbFF1Z1FWVWhhLUsyZWFldS1vVjBkbFpBbU14Ukx0Qy1hN2tZYmpIQXduZ9IBlwFBVV95cUxPdWsxNFA0RmtadDkxd2hEOHpJcW80bzJ4UHRSZkdKbEZUclB6UVpZWFU1d2hZMVMzQ0xIUTNMOGdHSWp5LWF3OHhIcnBWRmZSWU5jb3Y5RXhuTkFEVC1sTzItUzJub3R2STlUQ2h3NGhlcGc2Wmd4MG1TUTRXR29uWWlFUFJUNEtHZWxKZHQ5Uk9HUkFmc1Rn?oc=5",
+   "cerca": "subasta hidrógeno IDAE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeEprUUxpVTdsZE1hUkhaSk1mQU11R21DS09kZTJGaE4wSnVTREVob3cyNXB1MlRCbVFvcC0xNm11YTB5TzAxZlZIMDVhTGZiN2hxZ1N6a2cxM1B4ZDlzUGN0emNnZjFxUnRRNjlJQlIzaTRjSFNxcGhySHFTRjl1SERmT3hOOEoxM05pdWNJbEx2NlFVX2hvLWdtREh1SkwzcHdHcDVGUEJ6RmNscWY5VjZPbzNGc2hsOEE5U204dERFUlN0Y3l5dXZwRXpjd9IB0wFBVV95cUxPRU1ocGJhOEUwejdFUDJvcUVzZXJiRFhSTWZGZDFPSDVkUl9LTWJnd05XdFN0WXJfOU9fZE81dktzd2hMRnYwUWpDT3N2RlExaWlwak9DbDhfZ0szUzZCS3l6VnFQQnJfZTNrTms5bWFvN2c5U09vSXg3SmhaU01idllJWV9EODgxckZscklsS2ZlWmhUd3N6X2wxTlR4aWVfeVFYY25SU0tpV3pGbjV3UTBsSF9PSS1kTktaQ1FKRkFremk1MF9HbmdTWHVhdTlWbUlv?oc=5",
+   "data": "2026-12-04",
+   "tipus": "Notícia",
+   "font": "Demócrata",
+   "titol": "Bruselas moviliza 5.200 millones del CO2 para impulsar tecnologías limpias en la industria europea - Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeEprUUxpVTdsZE1hUkhaSk1mQU11R21DS09kZTJGaE4wSnVTREVob3cyNXB1MlRCbVFvcC0xNm11YTB5TzAxZlZIMDVhTGZiN2hxZ1N6a2cxM1B4ZDlzUGN0emNnZjFxUnRRNjlJQlIzaTRjSFNxcGhySHFTRjl1SERmT3hOOEoxM05pdWNJbEx2NlFVX2hvLWdtREh1SkwzcHdHcDVGUEJ6RmNscWY5VjZPbzNGc2hsOEE5U204dERFUlN0Y3l5dXZwRXpjd9IB0wFBVV95cUxPRU1ocGJhOEUwejdFUDJvcUVzZXJiRFhSTWZGZDFPSDVkUl9LTWJnd05XdFN0WXJfOU9fZE81dktzd2hMRnYwUWpDT3N2RlExaWlwak9DbDhfZ0szUzZCS3l6VnFQQnJfZTNrTms5bWFvN2c5U09vSXg3SmhaU01idllJWV9EODgxckZscklsS2ZlWmhUd3N6X2wxTlR4aWVfeVFYY25SU0tpV3pGbjV3UTBsSF9PSS1kTktaQ1FKRkFremk1MF9HbmdTWHVhdTlWbUlv?oc=5",
+   "cerca": "Banco Europeo del Hidrógeno resultados"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVmZ2U0ZzZHBhUDRlT1p0QW16bDVEa2FuZDRIaFVhRFNMWWtUUUZ3bW1QcEFqcFA4Zi0wR2lreUVwVlYzT1p5NVJOeWNRNDA5WFE3S0ZROVZEcDlINVZSNmtXQVJxY3hXZ3hCX1dMMVpoX2VNS2RaVURrMjQ2bHlwbWJaX0RYZkpsRDliakkxMER4Q0l1cEZ5djVScDhldlMzLW9Ra2xralJQRXhSWkRpVmZ2b3NxR0FITHJpVUN6X28tVXViTnZaVk1lcUFZalU?oc=5",
+   "data": "2026-12-02",
+   "tipus": "Notícia",
+   "font": "Europa Press",
+   "titol": "El Port de Tarragona expone los retos del hidrógeno verde en los puertos en un encuentro europeo - Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVmZ2U0ZzZHBhUDRlT1p0QW16bDVEa2FuZDRIaFVhRFNMWWtUUUZ3bW1QcEFqcFA4Zi0wR2lreUVwVlYzT1p5NVJOeWNRNDA5WFE3S0ZROVZEcDlINVZSNmtXQVJxY3hXZ3hCX1dMMVpoX2VNS2RaVURrMjQ2bHlwbWJaX0RYZkpsRDliakkxMER4Q0l1cEZ5djVScDhldlMzLW9Ra2xralJQRXhSWkRpVmZ2b3NxR0FITHJpVUN6X28tVXViTnZaVk1lcUFZalU?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnRINDJKN2NQTU1lSzFnVzdaSjJLa2RvVDkxeGJKX2E3dVAtcGxWV0JSb0hjdTJpelU1OVVnbk5sT3RLUm9aY3dmNXFKOGExVVFxenlVdklHZ21JWElqQkRGUHBFU0loVkQ3cTBkdml2LWdORWpPQ29BZUpXeXVFZV82eklLN29ScW16N1BWZEFBQ0w3ckc5TTdqU3F0d3U0Z3lsbE4xR2JHZG5KQ2hBZFZJaU5fUlUzUmpjY19IVG12RElsdlY0?oc=5",
+   "data": "2026-12-02",
+   "tipus": "Notícia",
+   "font": "Review Energy",
+   "titol": "Andalucía, Enagás y AGI impulsan la conexión de Algeciras con la red troncal de hidrógeno - Review Energy",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnRINDJKN2NQTU1lSzFnVzdaSjJLa2RvVDkxeGJKX2E3dVAtcGxWV0JSb0hjdTJpelU1OVVnbk5sT3RLUm9aY3dmNXFKOGExVVFxenlVdklHZ21JWElqQkRGUHBFU0loVkQ3cTBkdml2LWdORWpPQ29BZUpXeXVFZV82eklLN29ScW16N1BWZEFBQ0w3ckc5TTdqU3F0d3U0Z3lsbE4xR2JHZG5KQ2hBZFZJaU5fUlUzUmpjY19IVG12RElsdlY0?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNelFBOWM0VEd6MHROODd2UkY1RWVhdm0zdlY3NGhBaUNqd1NOMTFfZ29QTW9LcWJBNTZnUDhHZkduTlg1MXpxRVVSTkhJTFBjY3l1d1d2THl0WE56cU1QLXpiQTlxQlVBeHQ5VjFNWGR4MHNKWVpjdnl0VmR5eE1hNS1XeHJxWkFpX3NIRTRBV3p3SWg5UmozWk5ZWDJOb2ZfZGFWTE8zVmhEYzF2Rmc1U1hZeFl1SUd2UmRuTVRDZGZsdkQwaTNtS0I5QnlHMDl0NXh5Q3JKQjAxNWE4V0E?oc=5",
+   "data": "2026-12-02",
+   "tipus": "Notícia",
+   "font": "Tarifa al Día",
+   "titol": "Junta, Enagás y AGI firman un protocolo para acelerar la conexión del Campo de Gibraltar a la red troncal de hidrógeno - Tarifa al Día",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNelFBOWM0VEd6MHROODd2UkY1RWVhdm0zdlY3NGhBaUNqd1NOMTFfZ29QTW9LcWJBNTZnUDhHZkduTlg1MXpxRVVSTkhJTFBjY3l1d1d2THl0WE56cU1QLXpiQTlxQlVBeHQ5VjFNWGR4MHNKWVpjdnl0VmR5eE1hNS1XeHJxWkFpX3NIRTRBV3p3SWg5UmozWk5ZWDJOb2ZfZGFWTE8zVmhEYzF2Rmc1U1hZeFl1SUd2UmRuTVRDZGZsdkQwaTNtS0I5QnlHMDl0NXh5Q3JKQjAxNWE4V0E?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVjdDdDdEZjBHMWgzNVVJcVRVM3hFbWpBOS1QbnlSYUhlN2VlU0RGT3hBallva0VTY1lqc1hsb2pUcTV0VzY1dk9UbG9XSFVMTnd2ZmJFRGZrc3dWZU0zejdobzFoNWJ0THNsa1c3UHhxa2hUTFdmV0ZvbUVHNjg1aUZnV0N0RkR6RncwVTRvTkQwYVFCeWhXTWpRa1F5d01hQmQ0WWxnQjI4MmNwZFpCeVJYRXhCd0IzTHNpRdIBwgFBVV95cUxPSGYtYW5pNmZ0c1VITkc2ZzAwVXhBcWt3LVlvaXpGWi1xM0lsVjZvLWw1VTFBb05LN3BSb0lkR0w0ZzJ4aTF1UjFyZkt4NUdvVU55bXVDd1hmM3BWMkVuS0p5NjlVZ1RFcjZzSDdDZ0Y4S2E0aG9jR3AzTm5SakZ3NEtKbXpKemlneWZ6QzdYdHBibmlnakw2U2VRUU9pb3ZsVE5MUkdocDRib3k0VkhJOHFtTXNjN2g5TzJjOFY5NjNjZw?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "La Verdad",
+   "titol": "Disfrimur y EVARM impulsan el uso del hidrógeno verde en el transporte de mercancías en Cataluña - La Verdad",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVjdDdDdEZjBHMWgzNVVJcVRVM3hFbWpBOS1QbnlSYUhlN2VlU0RGT3hBallva0VTY1lqc1hsb2pUcTV0VzY1dk9UbG9XSFVMTnd2ZmJFRGZrc3dWZU0zejdobzFoNWJ0THNsa1c3UHhxa2hUTFdmV0ZvbUVHNjg1aUZnV0N0RkR6RncwVTRvTkQwYVFCeWhXTWpRa1F5d01hQmQ0WWxnQjI4MmNwZFpCeVJYRXhCd0IzTHNpRdIBwgFBVV95cUxPSGYtYW5pNmZ0c1VITkc2ZzAwVXhBcWt3LVlvaXpGWi1xM0lsVjZvLWw1VTFBb05LN3BSb0lkR0w0ZzJ4aTF1UjFyZkt4NUdvVU55bXVDd1hmM3BWMkVuS0p5NjlVZ1RFcjZzSDdDZ0Y4S2E0aG9jR3AzTm5SakZ3NEtKbXpKemlneWZ6QzdYdHBibmlnakw2U2VRUU9pb3ZsVE5MUkdocDRib3k0VkhJOHFtTXNjN2g5TzJjOFY5NjNjZw?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGI4Zl92UTExVUpZVlNHelV2R2RpaUF1MTJnVW40SThhWWIzN3Q2VE5Qa29OcTd3Y3BoVGhJMHRyT0JFRFFhU2ptUEJ4dmdsMXFPOEVnYkVpS3ZyeFduMFNLX3owMjFmbWhvWVNaVWlOald3eUN0SHdVVEFMaExrazh4NV93cG5QdGRjMVBjX3UxYW14bnJtT1V4T1lNM1pfdXpiaWpOdENmRHlLYlUtQ3JrZUk?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "Enagas",
+   "titol": "La Junta de Andalucía, Enagás y AGI impulsan la conexión de hidrógeno de Campo de Gibraltar y Bahía de Algeciras con la Red Troncal - Enagas",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGI4Zl92UTExVUpZVlNHelV2R2RpaUF1MTJnVW40SThhWWIzN3Q2VE5Qa29OcTd3Y3BoVGhJMHRyT0JFRFFhU2ptUEJ4dmdsMXFPOEVnYkVpS3ZyeFduMFNLX3owMjFmbWhvWVNaVWlOald3eUN0SHdVVEFMaExrazh4NV93cG5QdGRjMVBjX3UxYW14bnJtT1V4T1lNM1pfdXpiaWpOdENmRHlLYlUtQ3JrZUk?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSlVNNWF2WjdDUm5Wb2x1a2IyRGZ6ZlhmSy0zckdGRDJGWmxxMnI5YUZwUl9JaU1YTHVzaWZiYXpDcmRxX2lQNUM3MjFYaS1hSmNVRFNVWDBLcV9udG50OWFIaWhuSXUwalhoelQ3c0tJMVNBUElvN1lyNTZNaGFMWTRoSHRHMV9aWlg0R2RJb2NUUXdDNWdKS2dGN3JSNGdJMi1iVzFmSDRqcGdmMldWcDJqX2xJX3lYOFNva19rSld3eG1MTElYUVhlbHcxODdzc0lOMWNUMDRhMFVYdXhmYXdaQjVxSW1GaEUzMjVLX1Y4SDZrM2xFY0dZSm5FZWs?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "El Estrecho Digital",
+   "titol": "Junta de Andalucía, Enagás y AGI acuerdan impulsar la conexión del Campo de Gibraltar con la Red Troncal Española de Hidrógeno - El Estrecho Digital",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSlVNNWF2WjdDUm5Wb2x1a2IyRGZ6ZlhmSy0zckdGRDJGWmxxMnI5YUZwUl9JaU1YTHVzaWZiYXpDcmRxX2lQNUM3MjFYaS1hSmNVRFNVWDBLcV9udG50OWFIaWhuSXUwalhoelQ3c0tJMVNBUElvN1lyNTZNaGFMWTRoSHRHMV9aWlg0R2RJb2NUUXdDNWdKS2dGN3JSNGdJMi1iVzFmSDRqcGdmMldWcDJqX2xJX3lYOFNva19rSld3eG1MTElYUVhlbHcxODdzc0lOMWNUMDRhMFVYdXhmYXdaQjVxSW1GaEUzMjVLX1Y4SDZrM2xFY0dZSm5FZWs?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV2FBbUFya2l3U1gwanRYaU9RSmFNUUhpYXVqS1JtRlh5Ym5uRTR2dmNkU0s5Y3ozWE9LNmN6LXRlR3pRQWdNTHBrWVpGMnpvVkMtRF9QTFM1WXluREhYNlhabDBTa0xoZWlVbkNtOXFfanVwcTZrZ2ItVEtYbHpHbmY3LW5KYUhZRWJVQ2NtbFpuTWpXNFhsMVFEckZveWRIWUUyZTFibFdvN21jbXpVTjEzVjRvSUp1bExaZ0FHUmtkNFBwcC1KVEx6eEJHUTNIRmdjR1BVOVNUZjVVdk5tbDNmYzJhYWtObkxTSTZPSHE3Y0lvNDZjeXd0UTJMUdIBgwJBVV95cUxQRkNZTVZNcjUyVlNiemhhNE8xYUhrdElieXJsYkxkTTQ5N2hWQ2x0U1dlN0RKaGY1eU14ay1YWnVtZG9oN0lGaV9hMTBsSjVUTkhMRlRSaVo3eWxST0xtN29YYnhISkdZejk3d0xwb0dOV3ZLM2dFeXJKaXloWHFVQWZ4bTQwQmpDOUdCWU5kaXFRV1JaMjdULV9kbzNQakRRemtVdk9hVXp5SmNYeHlrTXVGd0IxSzNrc2RBOGI1UG9wNHVMbHFZeGx5d2xWYnBhT3psTW5xNkM1ODRDYWEwYjBPVTJ0RXc1Y3ZGVG5oUXcyR1RoQ3JIVnVsdFVRVVAyMmpn?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "El Español",
+   "titol": "Andalucía, Enagás y la industria del Campo de Gibraltar se unen para que el hidrógeno conecte Algeciras con la red troncal - El Español",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV2FBbUFya2l3U1gwanRYaU9RSmFNUUhpYXVqS1JtRlh5Ym5uRTR2dmNkU0s5Y3ozWE9LNmN6LXRlR3pRQWdNTHBrWVpGMnpvVkMtRF9QTFM1WXluREhYNlhabDBTa0xoZWlVbkNtOXFfanVwcTZrZ2ItVEtYbHpHbmY3LW5KYUhZRWJVQ2NtbFpuTWpXNFhsMVFEckZveWRIWUUyZTFibFdvN21jbXpVTjEzVjRvSUp1bExaZ0FHUmtkNFBwcC1KVEx6eEJHUTNIRmdjR1BVOVNUZjVVdk5tbDNmYzJhYWtObkxTSTZPSHE3Y0lvNDZjeXd0UTJMUdIBgwJBVV95cUxQRkNZTVZNcjUyVlNiemhhNE8xYUhrdElieXJsYkxkTTQ5N2hWQ2x0U1dlN0RKaGY1eU14ay1YWnVtZG9oN0lGaV9hMTBsSjVUTkhMRlRSaVo3eWxST0xtN29YYnhISkdZejk3d0xwb0dOV3ZLM2dFeXJKaXloWHFVQWZ4bTQwQmpDOUdCWU5kaXFRV1JaMjdULV9kbzNQakRRemtVdk9hVXp5SmNYeHlrTXVGd0IxSzNrc2RBOGI1UG9wNHVMbHFZeGx5d2xWYnBhT3psTW5xNkM1ODRDYWEwYjBPVTJ0RXc1Y3ZGVG5oUXcyR1RoQ3JIVnVsdFVRVVAyMmpn?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkV213Tm12U2xfVnA3REZvVFdrRThWOTNVU1ZWUlk4UVdxWEVrU09SZFZLQTB5ZEF3anJJejBBSGpFTjc4Z09vakc2UHhfMk1qbmVUUVZ4MjF0akRqMkhabVRNdWxhc010STZSNkN0eXVYU0xrRkE?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "El Mercantil",
+   "titol": "Andalucía, Enagás y AGI firman un acuerdo para conectar Algeciras con la red de hidrógeno - El Mercantil",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkV213Tm12U2xfVnA3REZvVFdrRThWOTNVU1ZWUlk4UVdxWEVrU09SZFZLQTB5ZEF3anJJejBBSGpFTjc4Z09vakc2UHhfMk1qbmVUUVZ4MjF0akRqMkhabVRNdWxhc010STZSNkN0eXVYU0xrRkE?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd0ktdW5xY040bUdpOG5YcWNlbWc0RlJ5UEVWUWFmQW9JSDNIQXlfSHZNSUlVSWR5Sng4aWtZOHp4cks4RVZOdkZNdEZHRlJwOFQzQ1V0dE1xdkRuT1ZuemhxcDBtdklfcU9PajFFR0t6VFl0T0JjTEctTWVBeTF5R09XRHlsU0JLM2NVdm44QUlNdEVvNUQtTjdETXN3MXRxSjhBeVBmSERHeWY5MFBxNUk2cF85VVpOaV9NVk92Rk4tY19FUFNKRkN0eFFQdWZ2UVRBZ2h2dGpXeHl4NWhrNm5jN25IZXMzTVFiNlZPSdIB2gFBVV95cUxPdjJqQzZObW1BUnctUFQxcTREamF5OTVOcnlNY09QaWp0RkZ0aXAxQXlRMmlaMlllakpWaGl3Z1RMUjhXVTgzbERCRGNtOHlWZ0hUakozREV3QmhHZUpFc0hiUzR4T3pWSkt4Q2RsdG40SDNscy1SRzl6akd1djJBTDRUdV8tdHBCNXZfNjRxcGp3QU5zMHNhNks3Wi1UN1RFSlRRaTZZRXBaS1VDMnM2S2x2RFluNWxkek9PRlNrUzJseXFycGtMRDFmMnF6b2hQVk9lQ2RTYkJ2UQ?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "El Economista",
+   "titol": "El Campo de Gibraltar busca acelerar su conexión a la red troncal española de hidrógeno verde - El Economista",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd0ktdW5xY040bUdpOG5YcWNlbWc0RlJ5UEVWUWFmQW9JSDNIQXlfSHZNSUlVSWR5Sng4aWtZOHp4cks4RVZOdkZNdEZHRlJwOFQzQ1V0dE1xdkRuT1ZuemhxcDBtdklfcU9PajFFR0t6VFl0T0JjTEctTWVBeTF5R09XRHlsU0JLM2NVdm44QUlNdEVvNUQtTjdETXN3MXRxSjhBeVBmSERHeWY5MFBxNUk2cF85VVpOaV9NVk92Rk4tY19FUFNKRkN0eFFQdWZ2UVRBZ2h2dGpXeHl4NWhrNm5jN25IZXMzTVFiNlZPSdIB2gFBVV95cUxPdjJqQzZObW1BUnctUFQxcTREamF5OTVOcnlNY09QaWp0RkZ0aXAxQXlRMmlaMlllakpWaGl3Z1RMUjhXVTgzbERCRGNtOHlWZ0hUakozREV3QmhHZUpFc0hiUzR4T3pWSkt4Q2RsdG40SDNscy1SRzl6akd1djJBTDRUdV8tdHBCNXZfNjRxcGp3QU5zMHNhNks3Wi1UN1RFSlRRaTZZRXBaS1VDMnM2S2x2RFluNWxkek9PRlNrUzJseXFycGtMRDFmMnF6b2hQVk9lQ2RTYkJ2UQ?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObGM2N2c4VjE3WUtTQ2dDcEEwelNSNE9nN0lUcndjeEEtU19TYlZENnNnZ0RfUGUtbUI5Vm13ZGp3aDJDeFBBYV84UkRtX3FXWDdyRkpCSUpiSTlEdnVFN0hBYmlFX0k0RDNMTEx2cTNCcEZhQjdqSFNFRXJFWi1YUEUyQTE3TGVWVi04YUtXS0EzcGN3MUwzT1JWcmpCTkY5WWxYQkdNVk9SeEVTbDNaeDBpZmF6eWtydmFaZi1OMDZXTWRjLUZQdDRDbWhhTlA1V0pjRF9YY2ROWkZaRmhiQ1hLN3c0NDVF0gHuAUFVX3lxTE1teVlhcTh0R1NUWTJjVXZDZ1Z0WDFESVYwdnVCZHZyZUk5MmhTRGFKeVNxcTZFVEpLSG5YdEJuNUE2MEJmemJWRkVnQlJ2WmRLSWJoemxmdEJwcWVWTE54b3Z4d21DWFBzT2oyOTcwSjlzTFdwNXAyU0FUNUV6OXZsWFdXX0VjcENZeTZnMGphZnZ6b09RRFNFb0xHczhUM2JjUV80RTRYVjJ4cDNXcVRyWFBYTDFBUWdjMUV0cVJoZ3MyTjBEcW1pWndPd0IxWHV3MTFBbnJWa2FzWFYyQWdfWDVaYXE5STBwNnhYSVE?oc=5",
+   "data": "2026-12-01",
+   "tipus": "Notícia",
+   "font": "Córdoba Buenas Noticias",
+   "titol": "Junta de Andalucía, Enagás y AGI pactan conectar Bahía de Algeciras a red de hidrógeno - Córdoba Buenas Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObGM2N2c4VjE3WUtTQ2dDcEEwelNSNE9nN0lUcndjeEEtU19TYlZENnNnZ0RfUGUtbUI5Vm13ZGp3aDJDeFBBYV84UkRtX3FXWDdyRkpCSUpiSTlEdnVFN0hBYmlFX0k0RDNMTEx2cTNCcEZhQjdqSFNFRXJFWi1YUEUyQTE3TGVWVi04YUtXS0EzcGN3MUwzT1JWcmpCTkY5WWxYQkdNVk9SeEVTbDNaeDBpZmF6eWtydmFaZi1OMDZXTWRjLUZQdDRDbWhhTlA1V0pjRF9YY2ROWkZaRmhiQ1hLN3c0NDVF0gHuAUFVX3lxTE1teVlhcTh0R1NUWTJjVXZDZ1Z0WDFESVYwdnVCZHZyZUk5MmhTRGFKeVNxcTZFVEpLSG5YdEJuNUE2MEJmemJWRkVnQlJ2WmRLSWJoemxmdEJwcWVWTE54b3Z4d21DWFBzT2oyOTcwSjlzTFdwNXAyU0FUNUV6OXZsWFdXX0VjcENZeTZnMGphZnZ6b09RRFNFb0xHczhUM2JjUV80RTRYVjJ4cDNXcVRyWFBYTDFBUWdjMUV0cVJoZ3MyTjBEcW1pWndPd0IxWHV3MTFBbnJWa2FzWFYyQWdfWDVaYXE5STBwNnhYSVE?oc=5",
+   "cerca": "red troncal hidrógeno Enagás"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0J0clRJOWlDeXpld21uSUd2a052ZGU2bFVOY1FJWUpLRDMtUWhvSDMtTnNkNU9QQm0xMTVFajhVRng4S1IxM3I4a09GZ3pXTnVYcXdjOGVjbm9hY0stZmtPU3l2NlZ1SU1KZWxvU3p3U3J1WlB5MFFZNHpBWjcwcmpRNHNHUk5KcEFWV2JsZFBIZ196OWZIeHkzeGNqT2l2Qzkxb2lkMXVFM0o4R1VZSUNiVWZKRE1XekZDeUFaZkpQZEdlVTZfd2RBOUUzUS1BQl91WA?oc=5",
+   "data": "2026-11-30",
+   "tipus": "Notícia",
+   "font": "Gizmodo en Español",
+   "titol": "España y Francia proyectan un gasoducto submarino de 380 kilómetros para transportar hidrógeno renovable - Gizmodo en Español",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0J0clRJOWlDeXpld21uSUd2a052ZGU2bFVOY1FJWUpLRDMtUWhvSDMtTnNkNU9QQm0xMTVFajhVRng4S1IxM3I4a09GZ3pXTnVYcXdjOGVjbm9hY0stZmtPU3l2NlZ1SU1KZWxvU3p3U3J1WlB5MFFZNHpBWjcwcmpRNHNHUk5KcEFWV2JsZFBIZ196OWZIeHkzeGNqT2l2Qzkxb2lkMXVFM0o4R1VZSUNiVWZKRE1XekZDeUFaZkpQZEdlVTZfd2RBOUUzUS1BQl91WA?oc=5",
+   "cerca": "BarMar H2Med"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVVXRjBjTVRQbzFKbjZxekgyNURyT0lyY2lucG1xUFRlTWIyNHRpZFBGY00wX000ZHItNll3WU9ncDk4RTJRamZZM3c4TThySWdtT0Y1MFZZaWVPN0pyUF9qcnBvazgwY25xQzRndXNkcGtTbzczMmFkVTd1RnVnbFZ6Vk5MeFI4cUtVQU1jQVh3MnJMckFod21EcG9xZWN2OUpSWmpFcU9pMlI0dHc?oc=5",
+   "data": "2026-11-28",
+   "tipus": "Notícia",
+   "font": "Diari de Tarragona",
+   "titol": "Así cambiará el hidrógeno verde el futuro de la industria de Tarragona - Diari de Tarragona",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVVXRjBjTVRQbzFKbjZxekgyNURyT0lyY2lucG1xUFRlTWIyNHRpZFBGY00wX000ZHItNll3WU9ncDk4RTJRamZZM3c4TThySWdtT0Y1MFZZaWVPN0pyUF9qcnBvazgwY25xQzRndXNkcGtTbzczMmFkVTd1RnVnbFZ6Vk5MeFI4cUtVQU1jQVh3MnJMckFod21EcG9xZWN2OUpSWmpFcU9pMlI0dHc?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYll3dHNXSjVGaG9qRmRvRFRSS1AtLWh2cFBpUlZqc2hKTEZtdjNlZEIzUzdURWpIeXpxZmpCN2ZHdDB0T19UaDhwaHA1Wlp1VkFKdVl5U1FLS2ZBbFdFdmZvZjQydXUyMHZMbDVwLTdSdVptRnAyaXlqdlgxcTEtQjhacUMzTEhESG1acV9ITzBmSEw3b2t5ZlUzcDZrWDRxQkRVRV9DSlFhRDA5VUltZXhkbnNOdVNjYURFdVB0RkVvZVlKckZwdmtYWmY2TGcxOF9TSENKcV94WVlrM1JGX1JTMWFoY2tBVHhfSWNR?oc=5",
+   "data": "2026-11-27",
+   "tipus": "Notícia",
+   "font": "Europa Press",
+   "titol": "Iberdrola y bp inician la operación de su planta de hidrógeno verde de 25 MW en la refinería de Castellón - Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYll3dHNXSjVGaG9qRmRvRFRSS1AtLWh2cFBpUlZqc2hKTEZtdjNlZEIzUzdURWpIeXpxZmpCN2ZHdDB0T19UaDhwaHA1Wlp1VkFKdVl5U1FLS2ZBbFdFdmZvZjQydXUyMHZMbDVwLTdSdVptRnAyaXlqdlgxcTEtQjhacUMzTEhESG1acV9ITzBmSEw3b2t5ZlUzcDZrWDRxQkRVRV9DSlFhRDA5VUltZXhkbnNOdVNjYURFdVB0RkVvZVlKckZwdmtYWmY2TGcxOF9TSENKcV94WVlrM1JGX1JTMWFoY2tBVHhfSWNR?oc=5",
+   "cerca": "hidrógeno verde Navarra"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUktEcm9QVG1CanBvYmlBMVpPR3BKRVlnY3lTZ0NoMmxId2lYUjJxdElXRjg2eTdpNi1fdHdET1VPNGY4c2ROWUNhUWdYblNTT29iVWRkN3ozN0dQNXptWm8wblFsellYb2NDOGNMdk5qYk0tYkhYMml4TzV2QkJuV1hDQ2plTFVsNnJDUlV2SzhEWS10MEloNm05U0s3a2JuQXE0dHdfbXV4U2Vy?oc=5",
+   "data": "2026-11-27",
+   "tipus": "Notícia",
+   "font": "Enagas",
+   "titol": "Musel E-Hub se incorpora al régimen regulado para reforzar la seguridad de suministro y la flexibilidad del Sistema Gasista español - Enagas",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUktEcm9QVG1CanBvYmlBMVpPR3BKRVlnY3lTZ0NoMmxId2lYUjJxdElXRjg2eTdpNi1fdHdET1VPNGY4c2ROWUNhUWdYblNTT29iVWRkN3ozN0dQNXptWm8wblFsellYb2NDOGNMdk5qYk0tYkhYMml4TzV2QkJuV1hDQ2plTFVsNnJDUlV2SzhEWS10MEloNm05U0s3a2JuQXE0dHdfbXV4U2Vy?oc=5",
+   "cerca": "BarMar H2Med"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjdjLU9hN0xzRzdUUk03X1NtSTJ3VTB3QnVsaDBrX1ZVSkRDZlladWxPZ05IR25VcDlVLTBBWm5xN1F3aDdEQ05OR0V5a1dJZHZJcjFIV2tNU193ZWpLRFVnVzN3cXEzX0FSWnc5OHdlUVk2ekZpbjlqS2xyaHNoZlltSF95dXZEeVBsM3ZOeUZzcWVseFM4bmNPMVlGaEx4V2hWNnMxdzdPcXhqeVFnSU1NRHFZakhjMEw3Vng4aXNWUGREV2dXWXdqVm5CcXppN3ZPaldIT2o1SzNuajhyTkdRSEo4djFmTTY1Xzk3TXZWNlFWRHd5d3VPeHNXSFhGN2h4Z2Q1cG9qUVFjczNIOHV6aE5BUdIBgAJBVV95cUxPX2ZGeEUzazktQm01dk13RFFJbDdpbmUtZDVjVkpjZ3pzN0s3Nl90dlhyN1o1bF9nN2pMdm5LN1dwakFUZUItX0ctQ0VYWVRMTEttaWdEWXhDNWgwM3hxMTE2ZW8tUTNlY1dUWkN0TVRibUV2SmNPYlk0MkRwelY0YjNEUk16R09Lai1TSzE0c0F5YVdVMkRWUE43RngxYi1pbkJnOVh0OFJ1cEJtU0hKNnhIM05qeVJXVW1rbFpNVGFoMjhBdVY2TERPdUtKalpEY21VQXcyRGUwanNzbGM2VTA3and5OXRKa1ZOU0thT0RPOXg2YWg2SkFTUTUzMjFo?oc=5",
+   "data": "2026-11-25",
+   "tipus": "Notícia",
+   "font": "El Economista",
+   "titol": "Enagás y sus socios franceses dan un nuevo impulso al BarMar: contratan a la italiana NextGeo para analizar el fondo marino - El Economista",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjdjLU9hN0xzRzdUUk03X1NtSTJ3VTB3QnVsaDBrX1ZVSkRDZlladWxPZ05IR25VcDlVLTBBWm5xN1F3aDdEQ05OR0V5a1dJZHZJcjFIV2tNU193ZWpLRFVnVzN3cXEzX0FSWnc5OHdlUVk2ekZpbjlqS2xyaHNoZlltSF95dXZEeVBsM3ZOeUZzcWVseFM4bmNPMVlGaEx4V2hWNnMxdzdPcXhqeVFnSU1NRHFZakhjMEw3Vng4aXNWUGREV2dXWXdqVm5CcXppN3ZPaldIT2o1SzNuajhyTkdRSEo4djFmTTY1Xzk3TXZWNlFWRHd5d3VPeHNXSFhGN2h4Z2Q1cG9qUVFjczNIOHV6aE5BUdIBgAJBVV95cUxPX2ZGeEUzazktQm01dk13RFFJbDdpbmUtZDVjVkpjZ3pzN0s3Nl90dlhyN1o1bF9nN2pMdm5LN1dwakFUZUItX0ctQ0VYWVRMTEttaWdEWXhDNWgwM3hxMTE2ZW8tUTNlY1dUWkN0TVRibUV2SmNPYlk0MkRwelY0YjNEUk16R09Lai1TSzE0c0F5YVdVMkRWUE43RngxYi1pbkJnOVh0OFJ1cEJtU0hKNnhIM05qeVJXVW1rbFpNVGFoMjhBdVY2TERPdUtKalpEY21VQXcyRGUwanNzbGM2VTA3and5OXRKa1ZOU0thT0RPOXg2YWg2SkFTUTUzMjFo?oc=5",
+   "cerca": "BarMar H2Med"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONzBzcHZ2dVdodjkwM2F5ZU1CTXhwNklPM1pwZFlFaHFfSHZtYUhiR3pvTTgxaHNwM3RxNHpGcUFUc05WeVRpNU1TX0NOLUxycEtlR25OandiaTRkVVdCUTVzYU53RWNZNFFyWWlEbDFJcGI5eWNTTHFNMWRGeVNQOXpxZFFtUVdSOWhnaXhId1JKcjd4bnNfbldEVmtOTVk2cmhwdjliN0t3bkJ3bU1RVzNhWjJ2X1QtVnBjNU5aNFk2bndBQWhTRXFtVU9vMG44VTBGYnZWejdRRjI0aHc?oc=5",
+   "data": "2026-11-24",
+   "tipus": "Notícia",
+   "font": "Forbes España",
+   "titol": "Enagás afirma que el H2Med avanza \"a velocidad de crucero\" y apunta la \"oportunidad\" del hidrógeno para España - Forbes España",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONzBzcHZ2dVdodjkwM2F5ZU1CTXhwNklPM1pwZFlFaHFfSHZtYUhiR3pvTTgxaHNwM3RxNHpGcUFUc05WeVRpNU1TX0NOLUxycEtlR25OandiaTRkVVdCUTVzYU53RWNZNFFyWWlEbDFJcGI5eWNTTHFNMWRGeVNQOXpxZFFtUVdSOWhnaXhId1JKcjd4bnNfbldEVmtOTVk2cmhwdjliN0t3bkJ3bU1RVzNhWjJ2X1QtVnBjNU5aNFk2bndBQWhTRXFtVU9vMG44VTBGYnZWejdRRjI0aHc?oc=5",
+   "cerca": "BarMar H2Med"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFFnZzhuYkpSU09LNm1STG01WXFhbVVGSWREOG9wem40N05KaWN1bHdPdGdNT1VTcTVxVWtLSkNZYjU4a3VVRkJ3ODN3ZG9BeXBMN1ZRVWJoS3JZZGNBREN2UTduUV9iWlJhYWFrUkIyeTd2cWRfV2pacWQ2eU03c0RXSjQ0ZlNmOGVEMFBTRnZ5R01qLUNJaWVGVUJQUDN2WkE2eEVGOGhodXpqYm4wYW5tZ0c?oc=5",
+   "data": "2026-11-23",
+   "tipus": "Notícia",
+   "font": "Diari ARA",
+   "titol": "La mitad de los buses de hidrógeno de Barcelona, parados por falta de combustible - Diari ARA",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFFnZzhuYkpSU09LNm1STG01WXFhbVVGSWREOG9wem40N05KaWN1bHdPdGdNT1VTcTVxVWtLSkNZYjU4a3VVRkJ3ODN3ZG9BeXBMN1ZRVWJoS3JZZGNBREN2UTduUV9iWlJhYWFrUkIyeTd2cWRfV2pacWQ2eU03c0RXSjQ0ZlNmOGVEMFBTRnZ5R01qLUNJaWVGVUJQUDN2WkE2eEVGOGhodXpqYm4wYW5tZ0c?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPbTFQYzRiV0QyWk9XZDQ1RkxNNmQ5VXpNNklBQVkwUTZhbW9kelJnbUp3eUJVY2hOaEZ6NU1sc2o5bjJ6LUppRnhyNFFFaGZSMXhUbTl2Qjc5YXpGaXRmMzh3WnREUXJtYWhQbGhZdjBtaUhTU1dSQklzdDItbXNhVnpjOUxJem12emE5dU1tbTFGZlYwYVRiOFRyZW95eUZOcDd5OGR1MTYwaDNuV2ktYTV5dHlzLVJkY2U4OTkzM1lENTR5ZHpGY0liTF9SNmdfQjlfYjA2d1IySlBobFFsQTBoX05tdF8yZE44VlZycHR6TGtaUWpIRXRmYkVLS29vaFhHN2hDajFhOVFZTmJBdzJja0dNLXFpZldiNFdJa1hucDlBMjBKbkNRQWwxWXIxeUxjVThRbHhzb1NTRU9icEFvOE41UHg5Um02a3NTQkFCZ1JLNVM40gHXAkFVX3lxTE5lZmtVX1RwUWQ2ODY5UDJxM0s1eVg0WnoxVENTVVZ5YWNJMmdYdEdNWE5oenJtYWU4Q3dYa3UxM2JFZm5ZdG5LckFfVHJZMGNva0xtZi1QeDV3OW4tZGZ1MlB3QXJuc2poREhDb1FSV3A4eDBINjlheU1fQ01OQldJVTR2ZWFPT1dUYVpmYWpqb2Y5WHdpMHdTODN6cWRrcUpPMXllbEM5UUoyLW5BQ3h4dF85bkotSnl4R0xqMDlyRGNndHFXcVlDV2YzYm0zSDZVcnRSMHBpb1RrNzdCc1FIbWN1LTZ4YTBReTFSMFgwYVRlWVNKU2VDeTluWmdWREZFeVFWQ0V4Z3JzMjFzaWs2WmtJR1hFY0xGYWFaTjVSSy1QczY5WEU4NExaR3RqYUtuS3R6RDV6TnNkdUhWaExPdWsyeEhhYXh0dHJiWldBMUpwOW1xZlk?oc=5",
+   "data": "2026-11-23",
+   "tipus": "Notícia",
+   "font": "Onda Cero",
+   "titol": "El proyecto H2OP, liderado por Nordex Electrolyzers, busca optimizar la producción de hidrógeno verde para descarbonizar procesos industriales - Onda Cero",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPbTFQYzRiV0QyWk9XZDQ1RkxNNmQ5VXpNNklBQVkwUTZhbW9kelJnbUp3eUJVY2hOaEZ6NU1sc2o5bjJ6LUppRnhyNFFFaGZSMXhUbTl2Qjc5YXpGaXRmMzh3WnREUXJtYWhQbGhZdjBtaUhTU1dSQklzdDItbXNhVnpjOUxJem12emE5dU1tbTFGZlYwYVRiOFRyZW95eUZOcDd5OGR1MTYwaDNuV2ktYTV5dHlzLVJkY2U4OTkzM1lENTR5ZHpGY0liTF9SNmdfQjlfYjA2d1IySlBobFFsQTBoX05tdF8yZE44VlZycHR6TGtaUWpIRXRmYkVLS29vaFhHN2hDajFhOVFZTmJBdzJja0dNLXFpZldiNFdJa1hucDlBMjBKbkNRQWwxWXIxeUxjVThRbHhzb1NTRU9icEFvOE41UHg5Um02a3NTQkFCZ1JLNVM40gHXAkFVX3lxTE5lZmtVX1RwUWQ2ODY5UDJxM0s1eVg0WnoxVENTVVZ5YWNJMmdYdEdNWE5oenJtYWU4Q3dYa3UxM2JFZm5ZdG5LckFfVHJZMGNva0xtZi1QeDV3OW4tZGZ1MlB3QXJuc2poREhDb1FSV3A4eDBINjlheU1fQ01OQldJVTR2ZWFPT1dUYVpmYWpqb2Y5WHdpMHdTODN6cWRrcUpPMXllbEM5UUoyLW5BQ3h4dF85bkotSnl4R0xqMDlyRGNndHFXcVlDV2YzYm0zSDZVcnRSMHBpb1RrNzdCc1FIbWN1LTZ4YTBReTFSMFgwYVRlWVNKU2VDeTluWmdWREZFeVFWQ0V4Z3JzMjFzaWs2WmtJR1hFY0xGYWFaTjVSSy1QczY5WEU4NExaR3RqYUtuS3R6RDV6TnNkdUhWaExPdWsyeEhhYXh0dHJiWldBMUpwOW1xZlk?oc=5",
+   "cerca": "hidrógeno verde Navarra"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbGVKRkI0VEpnLXRhUjlkZUpDLUJLckFZdnVlbjl5UDF3bVRISHNKN29Nc0VIQ2QyMXdSNVVXRThIQndBTWpEVmJNb1RoNTJmS3JLeFBQMFdyS0lCajNpMkZZUTlOUWl4QXVPS05nNmViVHp6a1dIaGJoSmlUS2R2d1NPWFdXTlpqaEpKQXN4UG9LQWxKYnRBeEZUX2VBZmlvNG9LTWtsaE83WDYzcTQ4dUNQMERKQUdFOHoxa2x1SkNLVWVpam1SZGtkazktUWU2MGlIcEM4cGtxS2NlSEtmY0pJeUxveGVHR1ZBLTEteFZQSzB1Mk5mUEg0VDZqd1ZmN0ttbTRnVWt3QnVi?oc=5",
+   "data": "2026-11-23",
+   "tipus": "Notícia",
+   "font": "Híbridos y Eléctricos",
+   "titol": "Huesca despega con una mega planta de hidrógeno verde: 500 MW, 100 hectáreas y 300 empleos - Híbridos y Eléctricos",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbGVKRkI0VEpnLXRhUjlkZUpDLUJLckFZdnVlbjl5UDF3bVRISHNKN29Nc0VIQ2QyMXdSNVVXRThIQndBTWpEVmJNb1RoNTJmS3JLeFBQMFdyS0lCajNpMkZZUTlOUWl4QXVPS05nNmViVHp6a1dIaGJoSmlUS2R2d1NPWFdXTlpqaEpKQXN4UG9LQWxKYnRBeEZUX2VBZmlvNG9LTWtsaE83WDYzcTQ4dUNQMERKQUdFOHoxa2x1SkNLVWVpam1SZGtkazktUWU2MGlIcEM4cGtxS2NlSEtmY0pJeUxveGVHR1ZBLTEteFZQSzB1Mk5mUEg0VDZqd1ZmN0ttbTRnVWt3QnVi?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOGJkZUFrWF9kNDlWcDBGa19IOGJXNEc3ZFA5S08tMTFFeE5SU18yRXJjVnc1cnFFMnFNaGFlY0F0WFRVNzg4ZzJFYkt0cml6Y3pDSmU0N1hrSUJYY19GT05HQjB0V2QxNTZzUW1JZ1BlS1VvTVJrdTZnVzEyVVFEZmFSS0NmbFE5eGFDUy1yQTkxVkpDbzU2NjQ5TTctWFl5c3NaeGhGeDJZdjgxQmM2WTNYN2RaeWlqYTFRSXJ4MDE4dV80Mm5BYXlPenBReFNPdmNBS2NVaHRFdGpiaVhib0V5MkJqRG5tOEhNNkw4eGdSVkFW?oc=5",
+   "data": "2026-11-21",
+   "tipus": "Notícia",
+   "font": "Europa Press",
+   "titol": "La Junta de Andalucía saca a información pública la planta de e-metanol en El Copero de Dos Hermanas (Sevilla) - Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOGJkZUFrWF9kNDlWcDBGa19IOGJXNEc3ZFA5S08tMTFFeE5SU18yRXJjVnc1cnFFMnFNaGFlY0F0WFRVNzg4ZzJFYkt0cml6Y3pDSmU0N1hrSUJYY19GT05HQjB0V2QxNTZzUW1JZ1BlS1VvTVJrdTZnVzEyVVFEZmFSS0NmbFE5eGFDUy1yQTkxVkpDbzU2NjQ5TTctWFl5c3NaeGhGeDJZdjgxQmM2WTNYN2RaeWlqYTFRSXJ4MDE4dV80Mm5BYXlPenBReFNPdmNBS2NVaHRFdGpiaVhib0V5MkJqRG5tOEhNNkw4eGdSVkFW?oc=5",
+   "cerca": "hidrógeno verde Navarra"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVViaEczVlMwMXVRMGZZYWoyM0tCRDd3VzE1U2hWMU1IY0p4LWw5T3B4cVlIcHp6Uk9BSDRmTWlOUGx4emlBOFBBZFJIWWFzc1VNRlczM0owVmNMMjk4U2g4dV82SXZ6MHpLMThPOTJVR2pac3BFOHNrUkd0MlVySVdhN0t3WTcyVEZGS2FhNlRuVnpJZ1l1THM4MXVzTk5WUlhjWUYwYUlfZ3JzeWdsM2s0Q3dGUlNDRVdHbnhlSXp6cmN2TjhaZHRB0gHeAUFVX3lxTFBQaFJaUFpUY0pqVTlRb2tKTXBDOVV1Z2xRbHdEZDVpYmVHdjlSRV9CRlFXdkZ0SEpQam1qQ0hsdnJDWkpPRWc0ZnhyTHdVNXJRb3RxVlNRa0hicTJFZzRIQ0pFT2xjbGcyNTNrM1hrR2JCeC1vMVFOUG5wMEduMmtzb08yLXNVSFBBWEdZRHVtZGlYNWswemhNdFhKVUl5VWw0M0UyZExsWVlwZnpyWW9wSUdsU0gtSDFwMjlDU2xVQXVfMDdQZ1hhLWlDQlM5ekxYNHFtZGVkdFotWmd6dw?oc=5",
+   "data": "2026-11-21",
+   "tipus": "Notícia",
+   "font": "Cadena SER",
+   "titol": "El hidrógeno, referente en Aragón, gana peso en el futuro energético europeo - Cadena SER",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVViaEczVlMwMXVRMGZZYWoyM0tCRDd3VzE1U2hWMU1IY0p4LWw5T3B4cVlIcHp6Uk9BSDRmTWlOUGx4emlBOFBBZFJIWWFzc1VNRlczM0owVmNMMjk4U2g4dV82SXZ6MHpLMThPOTJVR2pac3BFOHNrUkd0MlVySVdhN0t3WTcyVEZGS2FhNlRuVnpJZ1l1THM4MXVzTk5WUlhjWUYwYUlfZ3JzeWdsM2s0Q3dGUlNDRVdHbnhlSXp6cmN2TjhaZHRB0gHeAUFVX3lxTFBQaFJaUFpUY0pqVTlRb2tKTXBDOVV1Z2xRbHdEZDVpYmVHdjlSRV9CRlFXdkZ0SEpQam1qQ0hsdnJDWkpPRWc0ZnhyTHdVNXJRb3RxVlNRa0hicTJFZzRIQ0pFT2xjbGcyNTNrM1hrR2JCeC1vMVFOUG5wMEduMmtzb08yLXNVSFBBWEdZRHVtZGlYNWswemhNdFhKVUl5VWw0M0UyZExsWVlwZnpyWW9wSUdsU0gtSDFwMjlDU2xVQXVfMDdQZ1hhLWlDQlM5ekxYNHFtZGVkdFotWmd6dw?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRXcxWGFjVUVYS3pVaHBjUTJHMEZlRHpPcURLR1ZuaWZHY1F1VkFwTTg3MTMxNGxTWWRKMmluZUgyV3hMSVhIUXVrRXJEMGNsX0tqVFFQeG54cDl4MG9BN0ZFbXNNTXhBMnFFUFZmM2xSbVhmY3pQTDN1aEZEa1hUSnR5OVQ0YlZEZ29peDNnekRWeUxKeUpuZ0QyRW9NbnNoSkNuc19FYk9lMWNLdU9OY1RZU1NDc0tJY05QZ2ZHSDdFYXBCNUFuZjZsMU1xUGxjOFYtRHJmWVNVY2trVEw4dnJJdnhvRVFXRzVrQ3BXWXVYX2lhdWtLNTBVRVBVWEJY0gHrAUFVX3lxTFBQbGV3bjJ1dWFfanlFVURwMFl2YlZydXdreHNQUnJIaWFXRGgydEx5Qnl5RVhxbkcxUnNjNkRZb3dlZlU3SWlRTnJpb0dKTHhZWjMyWF90dFBQWWpMcGlFaGJqN3NjY2RFUXdWWmhfblJlZ0o2VVFDQjEyZE50N2d1dUl6eExxbmV5ajd5VE9xbzdzOUU0dFRuZ3Zqak5aZlZPMWdxM29TSW1TeTNqTjJiTUhqNGdUMWd4cHJZNXB2N2lwTFF6d3l6QV8wODdpSGRUX1hkaVNPWVk1ZGg5REU4ZzJvcTZqdHVmQ0E?oc=5",
+   "data": "2026-11-20",
+   "tipus": "Notícia",
+   "font": "El Economista",
+   "titol": "El sector del hidrógeno lanza un SOS: faltan profesionales cualificados para evitar el freno de inversiones - El Economista",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRXcxWGFjVUVYS3pVaHBjUTJHMEZlRHpPcURLR1ZuaWZHY1F1VkFwTTg3MTMxNGxTWWRKMmluZUgyV3hMSVhIUXVrRXJEMGNsX0tqVFFQeG54cDl4MG9BN0ZFbXNNTXhBMnFFUFZmM2xSbVhmY3pQTDN1aEZEa1hUSnR5OVQ0YlZEZ29peDNnekRWeUxKeUpuZ0QyRW9NbnNoSkNuc19FYk9lMWNLdU9OY1RZU1NDc0tJY05QZ2ZHSDdFYXBCNUFuZjZsMU1xUGxjOFYtRHJmWVNVY2trVEw4dnJJdnhvRVFXRzVrQ3BXWXVYX2lhdWtLNTBVRVBVWEJY0gHrAUFVX3lxTFBQbGV3bjJ1dWFfanlFVURwMFl2YlZydXdreHNQUnJIaWFXRGgydEx5Qnl5RVhxbkcxUnNjNkRZb3dlZlU3SWlRTnJpb0dKTHhZWjMyWF90dFBQWWpMcGlFaGJqN3NjY2RFUXdWWmhfblJlZ0o2VVFDQjEyZE50N2d1dUl6eExxbmV5ajd5VE9xbzdzOUU0dFRuZ3Zqak5aZlZPMWdxM29TSW1TeTNqTjJiTUhqNGdUMWd4cHJZNXB2N2lwTFF6d3l6QV8wODdpSGRUX1hkaVNPWVk1ZGg5REU4ZzJvcTZqdHVmQ0E?oc=5",
+   "cerca": "hidrógeno Aragón proyecto electrolizador"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGFna2w4S3hkQ2FSRkR4dU9ubmdRNGJ4UEQtSE13U2tqLWJrTnFNNmJfclVXWkNlNjdrVmR1YlduRzJWNm9ld21VeC1seDNlZTVUSlprWlpKQjRvY09sYVlGTUR0dDVEWHhYelBBVDFEZlE1dzVZalAtRlFENk9aaGVvZmN0djZ3czZZTE4xbWk5RzAwcnBWYU5UclQ3RVZmZ3FXVVVDbVVBaE04eXQxbzlDYk9oUVcyRFA0cU1fUXprdw?oc=5",
+   "data": "2026-11-19",
+   "tipus": "Notícia",
+   "font": "El Periódico de la Energía",
+   "titol": "Azcón: el PP actualizará la planificación eléctrica y resolverá los problemas de conexión - El Periódico de la Energía",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGFna2w4S3hkQ2FSRkR4dU9ubmdRNGJ4UEQtSE13U2tqLWJrTnFNNmJfclVXWkNlNjdrVmR1YlduRzJWNm9ld21VeC1seDNlZTVUSlprWlpKQjRvY09sYVlGTUR0dDVEWHhYelBBVDFEZlE1dzVZalAtRlFENk9aaGVvZmN0djZ3czZZTE4xbWk5RzAwcnBWYU5UclQ3RVZmZ3FXVVVDbVVBaE04eXQxbzlDYk9oUVcyRFA0cU1fUXprdw?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2pLaDRXSGFZY0ZRd19ibkUwSXpRcEVKbDFHVlRtZEZOcVltRE4tdEtvWFFIb2RKUW0yWlZTZUhPWUc5ZG9KeHBXS0QwbmJ3WmEyOEtiUzZWVHFiTWNzdWZhQ0JUdGRkMDc4RHMzM1FJbzY2SnE0dmMxSnk1RW9GMGJkX0pfeUxlN3BBSzRZM3JVU1p2WWxjNUgyRmVSNDJmTWZtTENnMGJfLWR6YnpuaDkzb0lUd9IBuwFBVV95cUxQcmNoR2lvcWhPUlg2WnN2WGRUOWgzd0dtWkxzMVl0OHh1bGs0c1U1VEp5RGt4eHBLX3NiTzYtb0R1MUtBRlJpejA3bXIybFJOaEpfcEhENmNibXZVanlORTdzOXlIcFpHeThnTjdfRXg2dHVUUDdrRF94aHdLYUI0aG9kcFFXcjNhSFJYb3B6U1ZmT0NZbWNkUU5xam1KWFRpYjhEMV9Qb1l6RFpZNWlET0txbWZjaWI5MGxz?oc=5",
+   "data": "2026-11-19",
+   "tipus": "Notícia",
+   "font": "El Conciso",
+   "titol": "Acerinox Europa sienta las bases para entrar en la fabricación de almacenamiento industrial de hidrógeno - El Conciso",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2pLaDRXSGFZY0ZRd19ibkUwSXpRcEVKbDFHVlRtZEZOcVltRE4tdEtvWFFIb2RKUW0yWlZTZUhPWUc5ZG9KeHBXS0QwbmJ3WmEyOEtiUzZWVHFiTWNzdWZhQ0JUdGRkMDc4RHMzM1FJbzY2SnE0dmMxSnk1RW9GMGJkX0pfeUxlN3BBSzRZM3JVU1p2WWxjNUgyRmVSNDJmTWZtTENnMGJfLWR6YnpuaDkzb0lUd9IBuwFBVV95cUxQcmNoR2lvcWhPUlg2WnN2WGRUOWgzd0dtWkxzMVl0OHh1bGs0c1U1VEp5RGt4eHBLX3NiTzYtb0R1MUtBRlJpejA3bXIybFJOaEpfcEhENmNibXZVanlORTdzOXlIcFpHeThnTjdfRXg2dHVUUDdrRF94aHdLYUI0aG9kcFFXcjNhSFJYb3B6U1ZmT0NZbWNkUU5xam1KWFRpYjhEMV9Qb1l6RFpZNWlET0txbWZjaWI5MGxz?oc=5",
+   "cerca": "Banco Europeo del Hidrógeno resultados"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGVOejNMZW1FUGJNQnVkYU9oMlF0TXNMSlNGNFdaQm9qX0hJYldlTzdncGhEQ1M4QktSOXVCNnI1cUMtRmtPSWhfR2p2Y2VoenFrdnYzZ05aTnVTTi1OVkZaX0RqbjJhSUR2LS1Nd1FqYnVMbU5iay02eHIydE9pQ3FlN2VDTFNsN3NMOVFqRVpadC1LZFFxWmlwTUk5WHRYOGfSAacBQVVfeXFMUE4xSEdqYk83SllaWUoxZlhxQWdBTWhOTFFBM0dZTzRJREtnOVNyZlNnMmQ4RWhKN1ZPbFBtLV9xaU1hcnVnSDdVeVY5TlVnZ1BtSjRQa0taT0lhcEpCbnl0dHlqdmNjaXVqVEN4R2hyU00yOVlxRVZfLW1Wek5NLThTN0ppeGNZVjV3R3dNMy1PaDNqTjJGSnpsbzFsTUhGbnowaWNEVUE?oc=5",
+   "data": "2026-11-18",
+   "tipus": "Notícia",
+   "font": "Noticias de Navarra",
+   "titol": "El espejismo del petróleo solar - Noticias de Navarra",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGVOejNMZW1FUGJNQnVkYU9oMlF0TXNMSlNGNFdaQm9qX0hJYldlTzdncGhEQ1M4QktSOXVCNnI1cUMtRmtPSWhfR2p2Y2VoenFrdnYzZ05aTnVTTi1OVkZaX0RqbjJhSUR2LS1Nd1FqYnVMbU5iay02eHIydE9pQ3FlN2VDTFNsN3NMOVFqRVpadC1LZFFxWmlwTUk5WHRYOGfSAacBQVVfeXFMUE4xSEdqYk83SllaWUoxZlhxQWdBTWhOTFFBM0dZTzRJREtnOVNyZlNnMmQ4RWhKN1ZPbFBtLV9xaU1hcnVnSDdVeVY5TlVnZ1BtSjRQa0taT0lhcEpCbnl0dHlqdmNjaXVqVEN4R2hyU00yOVlxRVZfLW1Wek5NLThTN0ppeGNZVjV3R3dNMy1PaDNqTjJGSnpsbzFsTUhGbnowaWNEVUE?oc=5",
+   "cerca": "hidrógeno verde Navarra"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFdWU0FDVzM1OUNiaWhfR0pxZnlPdjBoMnRLTmxrbHcwaV9XYnBQS2tITDcwTFJlT3o3TmhIRDd4ZFhycC0yVUdUWTM5Z1Rzc1NHM29tWEo0TENDN3BQbFgzR0ZHUG55OVNNRGlwWHNvb3FQN0l2ZXA4em05VFBVMnlRV3Y4cUw5WU5SOEl6YzRSZkJjX2QzU1F6dlFGbnQyZk12aGs3MXQ5ajBmbjlNMw?oc=5",
+   "data": "2026-11-18",
+   "tipus": "Notícia",
+   "font": "El Periódico de la Energía",
+   "titol": "Innovation Fund (UE): España lidera la carrera europea de las moléculas verdes - El Periódico de la Energía",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFdWU0FDVzM1OUNiaWhfR0pxZnlPdjBoMnRLTmxrbHcwaV9XYnBQS2tITDcwTFJlT3o3TmhIRDd4ZFhycC0yVUdUWTM5Z1Rzc1NHM29tWEo0TENDN3BQbFgzR0ZHUG55OVNNRGlwWHNvb3FQN0l2ZXA4em05VFBVMnlRV3Y4cUw5WU5SOEl6YzRSZkJjX2QzU1F6dlFGbnQyZk12aGs3MXQ5ajBmbjlNMw?oc=5",
+   "cerca": "Banco Europeo del Hidrógeno resultados"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmZhQmM4NmZWcDFkMDI1WXF6UUcxbTZjdkNFTHBxUnZDVjluTDNlRWNWOEQxV05IejlQVmJBdHd5UnJlTE9mcWlyZ0k2WjFnYS1uV0JDVnJhN2VVRU5xQU5EZ2pHc0c5SmlpXzN5T1lMQk01WE4tM1RxTlJXeFliQTFzZV9XTkw5NEFyMnBoT2Vsc3lfd1d0MXZ5SzdNTkJtdk0tT0I0c1MwbnEtY2pZaXdVRDB3RW1aaWtkLXA3bmlrZ2lTNzNXZENxTUZmbUtUZ2lleHhiVnhmR3BZeEd6aA?oc=5",
+   "data": "2026-11-17",
+   "tipus": "Notícia",
+   "font": "Empresa Exterior",
+   "titol": "Cataluña y Dinamarca: Oportunidades en transición verde - Empresa Exterior",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmZhQmM4NmZWcDFkMDI1WXF6UUcxbTZjdkNFTHBxUnZDVjluTDNlRWNWOEQxV05IejlQVmJBdHd5UnJlTE9mcWlyZ0k2WjFnYS1uV0JDVnJhN2VVRU5xQU5EZ2pHc0c5SmlpXzN5T1lMQk01WE4tM1RxTlJXeFliQTFzZV9XTkw5NEFyMnBoT2Vsc3lfd1d0MXZ5SzdNTkJtdk0tT0I0c1MwbnEtY2pZaXdVRDB3RW1aaWtkLXA3bmlrZ2lTNzNXZENxTUZmbUtUZ2lleHhiVnhmR3BZeEd6aA?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1c3RERvN2lFb3VxR2ZXNTF0bWhkMWw0Y0xkLU40dThQVkFrZmxHS2VFMmFZblBxNUp6MEtzTEZkaTZIMmxBQ25kQUtRdGNVSWtwSkpiaFVwLWFMZzUtQWFGVkNGQ0RnMlpjSUxsU2RPcDJQalFTZnl1UmFuOXpfZE9lVE1ldk5pQ20yRU11Q2Q1U3ZQR0ppNlp0VkZWX2xSNnlaZURUUWszUnMy0gGyAUFVX3lxTFBiMGoyTEtscWN6SmZ2WDk3VGZDU0ZtalQ0R1R3VFBpMkdzWnRQNVc0U3VsdFpmWWQ1YWZQaG1tdUhZT3U1R1RJU2VsdDBkdHpYZVpXT2hDVFE3eVFkWG1nN2NtZmc0QWprQXhvT3I3QThJV3pvVnZ2MXJvZzBycjlMNUV4ZlQ4UGZWLTdjQTN2bWoyYnM0SzlHWVZGcG4wMThXZEQ1ZWZhOWNhcnlTMzliUHc?oc=5",
+   "data": "2026-11-17",
+   "tipus": "Notícia",
+   "font": "Noticias de Navarra",
+   "titol": "Marina Silva: \"Pedimos que se nos remunere justamente por lo que la Amazonía da al planeta\" - Noticias de Navarra",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1c3RERvN2lFb3VxR2ZXNTF0bWhkMWw0Y0xkLU40dThQVkFrZmxHS2VFMmFZblBxNUp6MEtzTEZkaTZIMmxBQ25kQUtRdGNVSWtwSkpiaFVwLWFMZzUtQWFGVkNGQ0RnMlpjSUxsU2RPcDJQalFTZnl1UmFuOXpfZE9lVE1ldk5pQ20yRU11Q2Q1U3ZQR0ppNlp0VkZWX2xSNnlaZURUUWszUnMy0gGyAUFVX3lxTFBiMGoyTEtscWN6SmZ2WDk3VGZDU0ZtalQ0R1R3VFBpMkdzWnRQNVc0U3VsdFpmWWQ1YWZQaG1tdUhZT3U1R1RJU2VsdDBkdHpYZVpXT2hDVFE3eVFkWG1nN2NtZmc0QWprQXhvT3I3QThJV3pvVnZ2MXJvZzBycjlMNUV4ZlQ4UGZWLTdjQTN2bWoyYnM0SzlHWVZGcG4wMThXZEQ1ZWZhOWNhcnlTMzliUHc?oc=5",
+   "cerca": "hidrógeno verde Navarra"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWNPTDRuSWlsSnl1VUd4UHRlbTZWekhpbWMydTBUOTVqWUU2TVF0VE9vbVgwdUd6c1F2RVpHUVNwaV9NeGJzeGthcnU2bmdrSGxpLXBOQmJCTjZ2cEhpeDRTMThNUUFxZS0zRUk0REFMNm4zaHpmd3JxQXhhM1JUbkVNa1hXZlpEWDI0a0Z3MjJpRGFQYVgxeENxMVpFcjJjNGc0azNMekI?oc=5",
+   "data": "2026-11-16",
+   "tipus": "Notícia",
+   "font": "Go Aragón",
+   "titol": "Aragón busca incorporar a las pymes a la nueva industria del hidrógeno renovable - Go Aragón",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWNPTDRuSWlsSnl1VUd4UHRlbTZWekhpbWMydTBUOTVqWUU2TVF0VE9vbVgwdUd6c1F2RVpHUVNwaV9NeGJzeGthcnU2bmdrSGxpLXBOQmJCTjZ2cEhpeDRTMThNUUFxZS0zRUk0REFMNm4zaHpmd3JxQXhhM1JUbkVNa1hXZlpEWDI0a0Z3MjJpRGFQYVgxeENxMVpFcjJjNGc0azNMekI?oc=5",
+   "cerca": "hidrógeno Aragón proyecto electrolizador"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVy1Gel82V2JpVG5MQmdCQzU0SDFDclpLMFpwX3EzVDVBTkJUREtyZWZqLW92bzQ3dktOZVo4b1NvV09MUGFSUWQzWVRiNndYZE9xV0R3VXlNYWRseUt6UU41ZVdDbmM2REo5M2FsNWM5ejhqSG4tZS1hN2JGSkVsZ19hbjZjV1piRnhyZFlzZG1fMjZUYjRHbw?oc=5",
+   "data": "2026-11-16",
+   "tipus": "Notícia",
+   "font": "infoperiodistas",
+   "titol": "Repsol realiza su mayor inversión en hidrógeno renovable - infoperiodistas",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVy1Gel82V2JpVG5MQmdCQzU0SDFDclpLMFpwX3EzVDVBTkJUREtyZWZqLW92bzQ3dktOZVo4b1NvV09MUGFSUWQzWVRiNndYZE9xV0R3VXlNYWRseUt6UU41ZVdDbmM2REo5M2FsNWM5ejhqSG4tZS1hN2JGSkVsZ19hbjZjV1piRnhyZFlzZG1fMjZUYjRHbw?oc=5",
+   "cerca": "Corredor del Hidrógeno del Ebro"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajBkN21Rci0xcGtMbHZJVEg0QnRYZXpfZG9mTUlEUlY1aE84LUdkNVQzNjZwLTk3bXBid2RILWRLWk9xSUFlY1RqazZaREVqZ01tV3ZHSk9NV3dpdTE3cndNMFlmX3k2UFNnbHd2cEtOVWpiUEJrVDVJVTFGN1MtMXpTUlEyOHpWM0hlVjg5Z1pIOFk1MzVmTmQwbVlYaUJmaUQ1T1ZLdEdYNGNoczUyazRxYk9WZ1QtQ0tHN3JLUUVpZw?oc=5",
+   "data": "2026-11-16",
+   "tipus": "Notícia",
+   "font": "Renovables Verdes",
+   "titol": "Hidrógeno verde: Repsol invertirá 400 millones en Tarragona - Renovables Verdes",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajBkN21Rci0xcGtMbHZJVEg0QnRYZXpfZG9mTUlEUlY1aE84LUdkNVQzNjZwLTk3bXBid2RILWRLWk9xSUFlY1RqazZaREVqZ01tV3ZHSk9NV3dpdTE3cndNMFlmX3k2UFNnbHd2cEtOVWpiUEJrVDVJVTFGN1MtMXpTUlEyOHpWM0hlVjg5Z1pIOFk1MzVmTmQwbVlYaUJmaUQ1T1ZLdEdYNGNoczUyazRxYk9WZ1QtQ0tHN3JLUUVpZw?oc=5",
+   "cerca": "Corredor del Hidrógeno del Ebro"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSGRhaHVYRThOSWhLVGxiOUxvbGN6RUVrYzA5VzdNUWJXc2hJX2Z0eUdIdWhzQk15RUNMWV92czliWHFib1NQWUh1UjdwXzgxTWp5ejlyRnZ5T2ROZWNOYlpneHhqQTRfcHoxQ1QxR3BQS0RGQ3gtREZGU2ZsRU41U2xxYnBKZTBYbklPQV9UN2pYQ2hKMU13RDBGOEpGMzVsbUFqZHIxNmNlYWlBZWJjaTBiMl9tOENuYjZTemMyb0pWOHdzNmJxN3kxVF9LUjcwOHkwbzF5eUVLbU3SAcYBQVVfeXFMUHJTcFVNV242ZmxybFNPdGlIaWNKOE9YNFdtYnBjWnU5WXBhUTc2X1kxb3BsdDBMVzRhTEt1RG9SeVh0enZHeXBQeFQzSDhUOUU4UVlYYjdpZDBvWUdhdWtGWmpqenlpYjVnRUl0MGhIYjJyb3ZTOXRVbTVnMjd1ODAwREMwckVsNU1rNUhINHRXaW9FVjI3YUJuQTNBM0RrNUN0ZklPeU16NHJmOVQ4VzNWSktLaVBQc3pKQU1uakFxTTRKR2J3?oc=5",
+   "data": "2026-11-16",
+   "tipus": "Notícia",
+   "font": "El Economista",
+   "titol": "La planta de producción de hidrógeno verde de DH2 en Huesca ya tiene vía libre - El Economista",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSGRhaHVYRThOSWhLVGxiOUxvbGN6RUVrYzA5VzdNUWJXc2hJX2Z0eUdIdWhzQk15RUNMWV92czliWHFib1NQWUh1UjdwXzgxTWp5ejlyRnZ5T2ROZWNOYlpneHhqQTRfcHoxQ1QxR3BQS0RGQ3gtREZGU2ZsRU41U2xxYnBKZTBYbklPQV9UN2pYQ2hKMU13RDBGOEpGMzVsbUFqZHIxNmNlYWlBZWJjaTBiMl9tOENuYjZTemMyb0pWOHdzNmJxN3kxVF9LUjcwOHkwbzF5eUVLbU3SAcYBQVVfeXFMUHJTcFVNV242ZmxybFNPdGlIaWNKOE9YNFdtYnBjWnU5WXBhUTc2X1kxb3BsdDBMVzRhTEt1RG9SeVh0enZHeXBQeFQzSDhUOUU4UVlYYjdpZDBvWUdhdWtGWmpqenlpYjVnRUl0MGhIYjJyb3ZTOXRVbTVnMjd1ODAwREMwckVsNU1rNUhINHRXaW9FVjI3YUJuQTNBM0RrNUN0ZklPeU16NHJmOVQ4VzNWSktLaVBQc3pKQU1uakFxTTRKR2J3?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVjcWZJNjFKQ2VFZGVnN3R3YThJNDRHZzlFTlBiZjEyQ2RGVlFvM2NhRUJGTzhYN2NvLUNYNndfSzRtVGpEZm04RU1qWGJ0SzVpQ19QSGNYUmtielc3LW96eEs3TW9zSzhwTExhX0NaWUdFdGhrNzJhTXVIRU9DT3Q0aVdoUHQyZXBGOGxSOUhGU2IxWFgwanIxaGQzRlk0QldPbDBwRFcxU3ZFUmsybGRoa0g?oc=5",
+   "data": "2026-11-16",
+   "tipus": "Notícia",
+   "font": "Heraldo de Aragón",
+   "titol": "El sector del hidrógeno prevé generar 900 Mw en Aragón en 2030 - Heraldo de Aragón",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVjcWZJNjFKQ2VFZGVnN3R3YThJNDRHZzlFTlBiZjEyQ2RGVlFvM2NhRUJGTzhYN2NvLUNYNndfSzRtVGpEZm04RU1qWGJ0SzVpQ19QSGNYUmtielc3LW96eEs3TW9zSzhwTExhX0NaWUdFdGhrNzJhTXVIRU9DT3Q0aVdoUHQyZXBGOGxSOUhGU2IxWFgwanIxaGQzRlk0QldPbDBwRFcxU3ZFUmsybGRoa0g?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmRrc192ZHAwdXBraDVubXJ1ZWVwLVd1T0MwR25JcE1JeXdETTIzMkpMTkZfSVh0ckl2cFN2eGRCNDZERzQ4WExmdkJYOFRvRlR2dGVuS1ptOW0wcmtaT2c1d044TWRxV3RjUTZHRXY2bDFFZ1djYzBwWkZRVkloeHQ1UTd2bGN0WW5UVmMxWnZPLVNCZjV0Q0ctR25CS2JtVV9iVFdZbU9BcVFXaFl0aA?oc=5",
+   "data": "2026-11-13",
+   "tipus": "Notícia",
+   "font": "roams.es",
+   "titol": "Repsol apuesta más por el hidrógeno verde: 400 millones en Tarragona para su mayor electrolizador - roams.es",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmRrc192ZHAwdXBraDVubXJ1ZWVwLVd1T0MwR25JcE1JeXdETTIzMkpMTkZfSVh0ckl2cFN2eGRCNDZERzQ4WExmdkJYOFRvRlR2dGVuS1ptOW0wcmtaT2c1d044TWRxV3RjUTZHRXY2bDFFZ1djYzBwWkZRVkloeHQ1UTd2bGN0WW5UVmMxWnZPLVNCZjV0Q0ctR25CS2JtVV9iVFdZbU9BcVFXaFl0aA?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNG5xdW9FSjV3Rm1sOUowWGZMb2hRUWdXek4tR2VjbHEyZ2JSQnlkZHFrLWxMcTE0cWhtZDM2Qk9wckI0TW1wUDlMY1BaeFYzVkU3eVpneC1GRzNsdzdPdC0zLVYxXzAwdlFQX0RNalpHLXdrbHBWWUhBbUU1Ym9TcUhvc05IUHQ5Q3NaRTh0WlpxWFVDTG9WMlRSaEl1TENJS1pfNjRJb2VHSlc0MVZvdjZ3Yk16LUI0STZFbFdySUlwS0xJOTJ3WDBZSWJpQQ?oc=5",
+   "data": "2026-11-13",
+   "tipus": "Notícia",
+   "font": "pv magazine España",
+   "titol": "Repsol desarrollará en Tarragona un electrolizador de 150 MW con una inversión de 400 millones - pv magazine España",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNG5xdW9FSjV3Rm1sOUowWGZMb2hRUWdXek4tR2VjbHEyZ2JSQnlkZHFrLWxMcTE0cWhtZDM2Qk9wckI0TW1wUDlMY1BaeFYzVkU3eVpneC1GRzNsdzdPdC0zLVYxXzAwdlFQX0RNalpHLXdrbHBWWUhBbUU1Ym9TcUhvc05IUHQ5Q3NaRTh0WlpxWFVDTG9WMlRSaEl1TENJS1pfNjRJb2VHSlc0MVZvdjZ3Yk16LUI0STZFbFdySUlwS0xJOTJ3WDBZSWJpQQ?oc=5",
+   "cerca": "hidrógeno Aragón proyecto electrolizador"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0tRWmZ0X3ZnMFlFQkdseUVDVW1UT2VfS183LU1nRWN4X21xTk12TXlmSWhCLS0xWWFYZ2p1S2lvbUtrdS1ndlh1OXM4dDdzZzBCZlVjUnE1a0ZHMUtDTWNmelE2aW5rMkd5QjZJMDRUZ0Ffd2RpaXJtZnFKMFgwM3NYTXFrQlZIQlg3X0tuQnZETUpzMGM3T2FuSDRrbXhhcHfSAacBQVVfeXFMUHg1QUJINmozYldYTlU2V3dodDFabnlCalUwV0E3RlRHSXdUdllaQ1paR3kxM1FibC1ldGZCaUYxVDQyc1R3bk53TklqeE85OWVlVS1BLS0tMlZJd1RGeC1hNmpJRHVZalFXeDB5c2dsOGNfZFEzYU9KVk9wYmVGNFZ6Z2kxbGIwT1MwUjhVMjN3bnVaVmpoQzlZekFtbVQ3NndlZFYwdDg?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "Hidrogeno verde",
+   "titol": "Electrolizador en Tarragona: así es la mayor inversión industrial de Repsol en hidrógeno verde - Hidrogeno verde",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0tRWmZ0X3ZnMFlFQkdseUVDVW1UT2VfS183LU1nRWN4X21xTk12TXlmSWhCLS0xWWFYZ2p1S2lvbUtrdS1ndlh1OXM4dDdzZzBCZlVjUnE1a0ZHMUtDTWNmelE2aW5rMkd5QjZJMDRUZ0Ffd2RpaXJtZnFKMFgwM3NYTXFrQlZIQlg3X0tuQnZETUpzMGM3T2FuSDRrbXhhcHfSAacBQVVfeXFMUHg1QUJINmozYldYTlU2V3dodDFabnlCalUwV0E3RlRHSXdUdllaQ1paR3kxM1FibC1ldGZCaUYxVDQyc1R3bk53TklqeE85OWVlVS1BLS0tMlZJd1RGeC1hNmpJRHVZalFXeDB5c2dsOGNfZFEzYU9KVk9wYmVGNFZ6Z2kxbGIwT1MwUjhVMjN3bnVaVmpoQzlZekFtbVQ3NndlZFYwdDg?oc=5",
+   "cerca": "hidrógeno verde Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEEyRlJuZTU5X25UbUlDdkxZY1dZMHRVWjY1T09RcmRQdEZUVERvLWliNGZOZXY2ZDhCeGpKRmhhOHlPNmxkSzVPRXVmNVc5ZVM0NkpOWlFjSnNNYVd5VmdhcHZEWUlaYWNyanZNcmhuVHhKdG4zWEpJckJub1AzWDZ4ZkpLRUNDZHRyZzFfNm8yaG5mV0ExTW9NVjdFa2NLa3hGZFl6VzTSAagBQVVfeXFMTVdEZDlCRGN5OEhhTmRxdDFmN0ZhXzBWVnJfVlEtek43RDhKU1hwMWtvMHp4RkxzM3pJWmJFYmt4S0RjTzN0ZHBsaGhpQ01wT3FoX3BDdWE3a1p4aVQyZXFadFdGb3BpSFo4ZEZRN0pQT0NLT0hZWEotNTg1NGdMQ3N5N2J3c1U2TXlRbGc5RjNpWUVMX0h3QkpBRUExVTF5dTFYTmtDTTVt?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "El Periódico",
+   "titol": "Repsol da luz verde a su mayor inversión en hidrógeno verde en Tarragona por 400 millones de euros - El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEEyRlJuZTU5X25UbUlDdkxZY1dZMHRVWjY1T09RcmRQdEZUVERvLWliNGZOZXY2ZDhCeGpKRmhhOHlPNmxkSzVPRXVmNVc5ZVM0NkpOWlFjSnNNYVd5VmdhcHZEWUlaYWNyanZNcmhuVHhKdG4zWEpJckJub1AzWDZ4ZkpLRUNDZHRyZzFfNm8yaG5mV0ExTW9NVjdFa2NLa3hGZFl6VzTSAagBQVVfeXFMTVdEZDlCRGN5OEhhTmRxdDFmN0ZhXzBWVnJfVlEtek43RDhKU1hwMWtvMHp4RkxzM3pJWmJFYmt4S0RjTzN0ZHBsaGhpQ01wT3FoX3BDdWE3a1p4aVQyZXFadFdGb3BpSFo4ZEZRN0pQT0NLT0hZWEotNTg1NGdMQ3N5N2J3c1U2TXlRbGc5RjNpWUVMX0h3QkpBRUExVTF5dTFYTmtDTTVt?oc=5",
+   "cerca": "hidrogen verd Catalunya"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZV9HelBFb19XU2NaSVk1bzBaeGFRUWxpQ0FBcUc3cThXd3lPbGJHMnpWVXJjSGliNWJMQXVOeGlZNmFjU0pQQW93NERZTzBiaXpHdTFCWU5fSVZBUHpPTllDaVRvZXJWS3dKX283U1FEaEhLSlpmem10aGFFMnRaLUo0SFUtVDNTYlBONGVfZ2xQVHRQSlZ0ckxPZlpqa1Zt?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "Diari ARA",
+   "titol": "Repsol invertirá 400 M€ en Tarragona para hacer hidrógeno verde - Diari ARA",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZV9HelBFb19XU2NaSVk1bzBaeGFRUWxpQ0FBcUc3cThXd3lPbGJHMnpWVXJjSGliNWJMQXVOeGlZNmFjU0pQQW93NERZTzBiaXpHdTFCWU5fSVZBUHpPTllDaVRvZXJWS3dKX283U1FEaEhLSlpmem10aGFFMnRaLUo0SFUtVDNTYlBONGVfZ2xQVHRQSlZ0ckxPZlpqa1Zt?oc=5",
+   "cerca": "hidrógeno verde Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSm9lZGpfY2dxbXVUUHVnOEVNdDZjeHJuZ29XOXNLb0NWemtrSTl4a3BIbUZuamI0aTJkQjlqakhVS2xRbjRSeGduWl9LbTBPN2tOSXFrVHRPRnJtbDRQTWpiX3VETVR0TERhNzk3Yk96Xzh4N2lQUWJKaktyUVdHWkp0WF9zVW1xMnVGaFhDVHBNLVUyUVdGSGxMOUNsZjVFWHZJSWd4aWRRWjVPTmdWWjlOcWNNaTlaUHhKaWdoLVNnTlXSAcgBQVVfeXFMTUNUd0V3YjZldjcwMEx1b09jbms2U1czMVdjVF8zNGd3WWd1RDlKM2F4bUJ0SUs4UXRhMWR5dUZxenZhZ0VKNHEydjNqQmVibFhaUG43Tmlxc1lFcml4aXR0a3VhQUlyTkZfVDNZTmRPRnRwY2VJUTNjLU50c1kzNEVBWk1IN0IycGpqNy0wUEN6V29xSzFsNjB3aUlOeXJqWWprNFpyQzh2enNHa3BDbmkwVzJmMFhvU01KQzJtSVY5bk05WmtLa3c?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "La Vanguardia",
+   "titol": "Repsol invertirá 400 millones en un nuevo electrolizador en Tarragona - La Vanguardia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSm9lZGpfY2dxbXVUUHVnOEVNdDZjeHJuZ29XOXNLb0NWemtrSTl4a3BIbUZuamI0aTJkQjlqakhVS2xRbjRSeGduWl9LbTBPN2tOSXFrVHRPRnJtbDRQTWpiX3VETVR0TERhNzk3Yk96Xzh4N2lQUWJKaktyUVdHWkp0WF9zVW1xMnVGaFhDVHBNLVUyUVdGSGxMOUNsZjVFWHZJSWd4aWRRWjVPTmdWWjlOcWNNaTlaUHhKaWdoLVNnTlXSAcgBQVVfeXFMTUNUd0V3YjZldjcwMEx1b09jbms2U1czMVdjVF8zNGd3WWd1RDlKM2F4bUJ0SUs4UXRhMWR5dUZxenZhZ0VKNHEydjNqQmVibFhaUG43Tmlxc1lFcml4aXR0a3VhQUlyTkZfVDNZTmRPRnRwY2VJUTNjLU50c1kzNEVBWk1IN0IycGpqNy0wUEN6V29xSzFsNjB3aUlOeXJqWWprNFpyQzh2enNHa3BDbmkwVzJmMFhvU01KQzJtSVY5bk05WmtLa3c?oc=5",
+   "cerca": "hidrógeno verde Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONi1OWGtmOG9yNU9wdEtidkZIYVkxUjl1UUQwdkgtQWZWUTZvei0wZFZDQWNCeW9RbkVwbmkxRUU3cG9VTTlocmNGRWloNE9jeUJoY01JWFVTX0VnMThjU0tYVk9kZnBKZFFyZU1VVDdWRHdQNUZjX1hqSHdaaUFuamtCd1VjOHdOaTlITWNlckYzMzZUQmkwUHZUMFNQWUZ4MTBGQjF6Rzlpdw?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "El Confidencial",
+   "titol": "Repsol da luz verde a su mayor planta de hidrógeno con Enagás de 400 millones - El Confidencial",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONi1OWGtmOG9yNU9wdEtidkZIYVkxUjl1UUQwdkgtQWZWUTZvei0wZFZDQWNCeW9RbkVwbmkxRUU3cG9VTTlocmNGRWloNE9jeUJoY01JWFVTX0VnMThjU0tYVk9kZnBKZFFyZU1VVDdWRHdQNUZjX1hqSHdaaUFuamtCd1VjOHdOaTlITWNlckYzMzZUQmkwUHZUMFNQWUZ4MTBGQjF6Rzlpdw?oc=5",
+   "cerca": "hidrógeno verde Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnFURFpOaXpyUDhhcHVSdUpORURqTzdBU2tQWl9fcHN4YldnWTBJREl5SzRrVmFNZ1VVYlowSC1iNnlhUWRFc2RmVFpYZTltbmJ2dGt6RGFuWF9CV0RKcW1iMDg0WjNMNmJXakV1WVJzYy1JMUQ3V2hKT1VVMWlDcUpqSkpWNWhYR1M4a2hKcmp2MjU1M3k0S3VDWDdLeU1uUjVlZ3R4a2lEdW1CVjZyS01ZaWRlcThhWlRwTl9PU2lBUQ?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "El Periódico de la Energía",
+   "titol": "Repsol acometerá su mayor inversión en hidrógeno renovable en Tarragona con 400 millones - El Periódico de la Energía",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnFURFpOaXpyUDhhcHVSdUpORURqTzdBU2tQWl9fcHN4YldnWTBJREl5SzRrVmFNZ1VVYlowSC1iNnlhUWRFc2RmVFpYZTltbmJ2dGt6RGFuWF9CV0RKcW1iMDg0WjNMNmJXakV1WVJzYy1JMUQ3V2hKT1VVMWlDcUpqSkpWNWhYR1M4a2hKcmp2MjU1M3k0S3VDWDdLeU1uUjVlZ3R4a2lEdW1CVjZyS01ZaWRlcThhWlRwTl9PU2lBUQ?oc=5",
+   "cerca": "hidrógeno verde Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSUc2ejBXMDJPOVZuLVhWZ2g1bVJLZnBCQ2FuYWZYOXhEbWhPWGZGVHBlMDdQUHBSWVRGaVdabk00WXR3MzUzQWptZHVCUFhBaFg5RERNRUpRMUhObEdhOXdYNEVxc2haRDJvWkpscG1FcjJqbEVUbUUzOEJjV3dkTUZOS3J4aDJNWkRLY0RKRlpycGM0cjlJX1ViRTczczU0UWZaajRMUHVqaEFGOHl0OHhvODdONGFkZkptb0M2d01WNnVPT3BKNThhSmt3RXNxME54TktTR2tKWVJqNHRnT2xzdGNna3lIOUFTX1F1TDRoZ9IBhgJBVV95cUxNTUtyT2xoaFBscTRDZlkzYjdxM2liWENRdVF1Tms3ZEpmNDY1b2s1OXVTemhkTEtlX2ItQ19TOUFYOXRnblB6SFZ0dTFhWW5GeXU4R0pYYlBsMEFNckQwam5tQXVEbzU1NHVCb0gzMi1qLUw5OENzZ3dFQWdmUzBiRGltRzIxdkxUQkFUZDR6N3pQY0Z0cHhUWTdDWG5SZmR0d0JuUVN0RmZsTVZmX1d4cXd1a2RoZkUxQ2JfUWNsZi1idDZ1VE5odk4xSEZlSDJ6NlVNRTJGYUlVN0tkcnJyMlhmcHFaSm5xRWFpNHJkR19NdmJxZG5ZOFlJUVFBUlVMNlNDR3FR?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "La Razón",
+   "titol": "Repsol eleva su apuesta por el hidrógeno renovable y hará su mayor inversión con 400 millones de euros en Tarragona - La Razón",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSUc2ejBXMDJPOVZuLVhWZ2g1bVJLZnBCQ2FuYWZYOXhEbWhPWGZGVHBlMDdQUHBSWVRGaVdabk00WXR3MzUzQWptZHVCUFhBaFg5RERNRUpRMUhObEdhOXdYNEVxc2haRDJvWkpscG1FcjJqbEVUbUUzOEJjV3dkTUZOS3J4aDJNWkRLY0RKRlpycGM0cjlJX1ViRTczczU0UWZaajRMUHVqaEFGOHl0OHhvODdONGFkZkptb0M2d01WNnVPT3BKNThhSmt3RXNxME54TktTR2tKWVJqNHRnT2xzdGNna3lIOUFTX1F1TDRoZ9IBhgJBVV95cUxNTUtyT2xoaFBscTRDZlkzYjdxM2liWENRdVF1Tms3ZEpmNDY1b2s1OXVTemhkTEtlX2ItQ19TOUFYOXRnblB6SFZ0dTFhWW5GeXU4R0pYYlBsMEFNckQwam5tQXVEbzU1NHVCb0gzMi1qLUw5OENzZ3dFQWdmUzBiRGltRzIxdkxUQkFUZDR6N3pQY0Z0cHhUWTdDWG5SZmR0d0JuUVN0RmZsTVZmX1d4cXd1a2RoZkUxQ2JfUWNsZi1idDZ1VE5odk4xSEZlSDJ6NlVNRTJGYUlVN0tkcnJyMlhmcHFaSm5xRWFpNHJkR19NdmJxZG5ZOFlJUVFBUlVMNlNDR3FR?oc=5",
+   "cerca": "hidrógeno Aragón proyecto electrolizador"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmJKUC1hNkxWRUxOa1hSa2gyU0lMSzdoWUVFVlYxUEF5RWYtUW9BNHd1aFl2cDgtVWVWUEtPM08xdjZhSUE3THRLUk81SG5NT1dLUmlNLUc1NU44a1dmS3JzOXI0NFVuYUJjcXNHekhnVUdOYU9TanFYM2gtdko3X3lyNmxkVE1EZm1aenJidG5KekE4QktwNGdjUVo4dS1pLU9XQ29rLVMzT05zU0NHbDNjZ0RWb2NhVHRqY19Bbk1OMVh6di1n0gHMAUFVX3lxTE5kM1VZTElsNl9ERDVsTWxZTU42YXJqTGx0enpqM214d29BSzhRSkJrZy1TS1pINVEwbHdTSnhrb1UxTXcyWmh6bDk3UWFDLWV2Y05hR1E0X2xmajQ1Uk1TSFdMbWxZUnotaEFWOGtnZUp5dFYtWnNnMDJ0Y2loRVZlRGMyWi0tRHZEUHJjdGlLLVNXY0tLeWtZdkhBb0VhYW16UHRiNVVzSktrRFVFOV8wejJDdnhCT0t1Q25LOHliMmJHNHpVYlZBM3cxcQ?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "OkDiario",
+   "titol": "Repsol y Enagás Renovable construirán en Tarragona su segundo proyecto conjunto de hidrógeno - OkDiario",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmJKUC1hNkxWRUxOa1hSa2gyU0lMSzdoWUVFVlYxUEF5RWYtUW9BNHd1aFl2cDgtVWVWUEtPM08xdjZhSUE3THRLUk81SG5NT1dLUmlNLUc1NU44a1dmS3JzOXI0NFVuYUJjcXNHekhnVUdOYU9TanFYM2gtdko3X3lyNmxkVE1EZm1aenJidG5KekE4QktwNGdjUVo4dS1pLU9XQ29rLVMzT05zU0NHbDNjZ0RWb2NhVHRqY19Bbk1OMVh6di1n0gHMAUFVX3lxTE5kM1VZTElsNl9ERDVsTWxZTU42YXJqTGx0enpqM214d29BSzhRSkJrZy1TS1pINVEwbHdTSnhrb1UxTXcyWmh6bDk3UWFDLWV2Y05hR1E0X2xmajQ1Uk1TSFdMbWxZUnotaEFWOGtnZUp5dFYtWnNnMDJ0Y2loRVZlRGMyWi0tRHZEUHJjdGlLLVNXY0tLeWtZdkhBb0VhYW16UHRiNVVzSktrRFVFOV8wejJDdnhCT0t1Q25LOHliMmJHNHpVYlZBM3cxcQ?oc=5",
+   "cerca": "hidrógeno Aragón proyecto electrolizador"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0hoZW5COEZibGE1dnR4V0pma1dJblpYTUxsbTNDeFRkMEtLQkNrODJ4a0Npck5qajZqUlFCb0ZBaWkxejM1NF92TF9Za1ZrQnYtSnloN25wbzNON1BsazEwZUIzR0ZKd1JsbDMtQXhacTRrX3ZHUE8yZnZ1cXZKUXJUSlNWS0JRWFJjT0xJZVJqdHlKZ0llaWZ2X2VTMXVmUm1aSXowUTVfYzBYTjgyT3VZYkhjWHlmWGdyMHRMOWthc00?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "Europa Press",
+   "titol": "Repsol invertirá 400 millones en un nuevo electrolizador en Tarragona - Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0hoZW5COEZibGE1dnR4V0pma1dJblpYTUxsbTNDeFRkMEtLQkNrODJ4a0Npck5qajZqUlFCb0ZBaWkxejM1NF92TF9Za1ZrQnYtSnloN25wbzNON1BsazEwZUIzR0ZKd1JsbDMtQXhacTRrX3ZHUE8yZnZ1cXZKUXJUSlNWS0JRWFJjT0xJZVJqdHlKZ0llaWZ2X2VTMXVmUm1aSXowUTVfYzBYTjgyT3VZYkhjWHlmWGdyMHRMOWthc00?oc=5",
+   "cerca": "hidrógeno Aragón proyecto electrolizador"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVp2Mml6XzQ1RUt2anJESm55UTNENnRMbGpJcWIwSEY1QjB2T052Yjh3ZGUxMkNvb0FIRVhtbkxuM0pQaUg1Q2c4S2VsTmJ6UmFrWlNVLW9LS2lDMmw3NVpmYWdwSmhuMmw0QVdzRlhNUC15ZDAtY1poUm1pVUZQNXM0ZE5Mb0xLc3NiZ3Rmd3p0N18tRHpfcmNGb1A2VUs3OGhERnZMa01kVjlfM1FYSXE3YWZCeG54YVU2alJGaUlRZlA5ZTZUQTVVQQ?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "Interempresas Media",
+   "titol": "Repsol desarrolla su mayor planta de hidrógeno renovable en Tarragona - Interempresas Media",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVp2Mml6XzQ1RUt2anJESm55UTNENnRMbGpJcWIwSEY1QjB2T052Yjh3ZGUxMkNvb0FIRVhtbkxuM0pQaUg1Q2c4S2VsTmJ6UmFrWlNVLW9LS2lDMmw3NVpmYWdwSmhuMmw0QVdzRlhNUC15ZDAtY1poUm1pVUZQNXM0ZE5Mb0xLc3NiZ3Rmd3p0N18tRHpfcmNGb1A2VUs3OGhERnZMa01kVjlfM1FYSXE3YWZCeG54YVU2alJGaUlRZlA5ZTZUQTVVQQ?oc=5",
+   "cerca": "Corredor del Hidrógeno del Ebro"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXZMVVJWcFo4NG9sTUwxdUM3eFFsLXl2aXhXQm5RbVgtWFU3YWRLendSTnl0RGZjVlE0RHFPTjhLdHVDdFpGWlphaDJLRm13dm5IYktZVGotNE5KanVFdnlmM212RXRnWnBoelhWWGxvRnJHZVEwUC0zVVkyWDE3MndSZFRwWGRlQ09KYzN3TDhGT0dSWnFKbjdNdFVBUUlFZmdTcWhocWpvZWRXQXBpUGNWcmNsSmotd19YNm1KUXdqVW8tblhwX3VJWDdVRkY3ZjdzOEZnVdIB6wFBVV95cUxQRE43dktqVFV5ZXJDQ05KS0dsS2pmZVJ0MHNCWGFnZW1uVUFyQUdrWmg4OEhYakFMbHF1VkpYT2pWTmlsWk1MT1pIaEVBSFlVT3liWVRJYko5RFRmNlNvNW0wSXN3M0wzVmhLb09Jc0YyREpvRGwyNmJDQkVveFdobFg0cnJ0WWt6Y04ydEZhTkNuVGpzT0NiTEQybmZRdE1RUFRGVFlXOXJDdnEyRTFfVGpCUjE4em90bUh2MTlBaEpWQ1M2bG5kNTVtekhiMlM1clVfQ3hKVVJITkJiZGQ1V1EzQm5mUWNhVUhB?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "Cinco Días",
+   "titol": "Repsol invierte 400 millones en el desarrollo de su mayor electrolizador en Tarragona - Cinco Días",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXZMVVJWcFo4NG9sTUwxdUM3eFFsLXl2aXhXQm5RbVgtWFU3YWRLendSTnl0RGZjVlE0RHFPTjhLdHVDdFpGWlphaDJLRm13dm5IYktZVGotNE5KanVFdnlmM212RXRnWnBoelhWWGxvRnJHZVEwUC0zVVkyWDE3MndSZFRwWGRlQ09KYzN3TDhGT0dSWnFKbjdNdFVBUUlFZmdTcWhocWpvZWRXQXBpUGNWcmNsSmotd19YNm1KUXdqVW8tblhwX3VJWDdVRkY3ZjdzOEZnVdIB6wFBVV95cUxQRE43dktqVFV5ZXJDQ05KS0dsS2pmZVJ0MHNCWGFnZW1uVUFyQUdrWmg4OEhYakFMbHF1VkpYT2pWTmlsWk1MT1pIaEVBSFlVT3liWVRJYko5RFRmNlNvNW0wSXN3M0wzVmhLb09Jc0YyREpvRGwyNmJDQkVveFdobFg0cnJ0WWt6Y04ydEZhTkNuVGpzT0NiTEQybmZRdE1RUFRGVFlXOXJDdnEyRTFfVGpCUjE4em90bUh2MTlBaEpWQ1M2bG5kNTVtekhiMlM1clVfQ3hKVVJITkJiZGQ1V1EzQm5mUWNhVUhB?oc=5",
+   "cerca": "Corredor del Hidrógeno del Ebro"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWVlUczdVNHNISTgwQTU0ZXNKdndYNklpMFg4aG9jVUhNU3BabWFPeFhTOGNtcmpla1gwTmZfa0xCQnMtaXFhbnFUN0t6V0FMNkVlc0t0eldldWFWak16M3BUckczalpxWHVEWHRndWR0VmNBZFRPS0xCbi1TUWxDcUE1dVFlSkdyRWxyeEh2OE9oM2VQVl9BeE5kOURkcUtDTFUzN2JHQmVtRVZkWF9yVEpmUEUtdVhDMF9fc0JlR2p5MTgyS2lYVjZfbkpyZGtzaUhmMHNGcmJXNTRYdXpYYQ?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "Industria Química",
+   "titol": "Repsol consigue la aprobación para invertir 400 millones en un electrolizador de 150 MW ubicado en Tarragona - Industria Química",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWVlUczdVNHNISTgwQTU0ZXNKdndYNklpMFg4aG9jVUhNU3BabWFPeFhTOGNtcmpla1gwTmZfa0xCQnMtaXFhbnFUN0t6V0FMNkVlc0t0eldldWFWak16M3BUckczalpxWHVEWHRndWR0VmNBZFRPS0xCbi1TUWxDcUE1dVFlSkdyRWxyeEh2OE9oM2VQVl9BeE5kOURkcUtDTFUzN2JHQmVtRVZkWF9yVEpmUEUtdVhDMF9fc0JlR2p5MTgyS2lYVjZfbkpyZGtzaUhmMHNGcmJXNTRYdXpYYQ?oc=5",
+   "cerca": "T-HYNET Repsol"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeU5JRWJKLTRkbWE4ZFB6czVzeTBJb01MTVpjS3Nha2lGZE1Kd0I1b3RlTzQ1aXRWRzUzUjhkZlZaSWJqdHp3ZkRnUmFsZTBjbk9xYmdRYWlGbEZBSDIwMVRkd3NIZURvWWNONjZEQjhvS3RPek5SRmtPY3dmb2xaMUlKYUFFVDZuSG5tQnFkemVHWU9RUER2am5sSTUtOUZpZ2RhWWJSNm5DSEo2ZmRlZUJrRE8tM043bjdQU05rSkd3djRKaDBmWGVQdUxENjFRVEd1QTlDaVdXMEVfb0c0dDE3OGFibmdNWnp0MnhrWFN4MHVFcGl2R2tR0gHkAUFVX3lxTE53cHFiSzF6ZW1ab1dZQVBLemJUbzlHYkZmYWhQT3QyVEY4N1FOb3BQNHpCS25tVDFLTzhzZzJ0S3RjY2hzTGFpeTJMaWF0eUtFanpTZFBsV0ZIc2wzdEszVWp5eVYzZlRHZGRtUmhKNGx0MVFrc1F0dXNUSmc3MFBMRFRINkNSbl9sdElWSmR4ZkxzZ2M2bUZHcmV6RDZYR3Z5VXlfbVhxeFJRTmV3V1pVQ0pMNkZINWh4ODFJdjh5S2lrOWZIUmRLajhsSzFfRS05b3JnckI5MVZaVFlic2RQblVCVQ?oc=5",
+   "data": "2026-11-12",
+   "tipus": "Notícia",
+   "font": "El Economista",
+   "titol": "Repsol aprueba invertir 400 millones para construir su mayor planta de hidrógeno verde hasta la fecha - El Economista",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeU5JRWJKLTRkbWE4ZFB6czVzeTBJb01MTVpjS3Nha2lGZE1Kd0I1b3RlTzQ1aXRWRzUzUjhkZlZaSWJqdHp3ZkRnUmFsZTBjbk9xYmdRYWlGbEZBSDIwMVRkd3NIZURvWWNONjZEQjhvS3RPek5SRmtPY3dmb2xaMUlKYUFFVDZuSG5tQnFkemVHWU9RUER2am5sSTUtOUZpZ2RhWWJSNm5DSEo2ZmRlZUJrRE8tM043bjdQU05rSkd3djRKaDBmWGVQdUxENjFRVEd1QTlDaVdXMEVfb0c0dDE3OGFibmdNWnp0MnhrWFN4MHVFcGl2R2tR0gHkAUFVX3lxTE53cHFiSzF6ZW1ab1dZQVBLemJUbzlHYkZmYWhQT3QyVEY4N1FOb3BQNHpCS25tVDFLTzhzZzJ0S3RjY2hzTGFpeTJMaWF0eUtFanpTZFBsV0ZIc2wzdEszVWp5eVYzZlRHZGRtUmhKNGx0MVFrc1F0dXNUSmc3MFBMRFRINkNSbl9sdElWSmR4ZkxzZ2M2bUZHcmV6RDZYR3Z5VXlfbVhxeFJRTmV3V1pVQ0pMNkZINWh4ODFJdjh5S2lrOWZIUmRLajhsSzFfRS05b3JnckI5MVZaVFlic2RQblVCVQ?oc=5",
+   "cerca": "valles de hidrógeno ayudas MITECO"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXVTWGMzZldYZzRqRUZrT3hYU1NsZ2FqcmVPc0xWdzdicWpPVHRCVVdod3lEYkZwNHZPT1hGV0Fka3BORWZsVUZfUFhOUlU3MlZIajBxVFRxYmV4ZWZUWWNqN3I3RGxtRC1YZVZick1jd01wSlBDUnNJQ043bFdYU1NUamzSAYoBQVVfeXFMTkVTelpwT09yd0ZzdGd2eHhWM1RXTWlmN3lpTDlMSXEzY1BSZFVFeU5JRzNkcUF0Q0FOMU9KRTBxc2ctY0UtUmo2VGhHamkxNU8xNUpkVHpaVGFwMDVrUHVqLTBGYVpxWXBFcnpzelljMjhoczNSTThjalM3UlJESHREaDA3aGxGWThR?oc=5",
+   "data": "2026-11-11",
+   "tipus": "Notícia",
+   "font": "Hidrogeno verde",
+   "titol": "España inicia los primeros trámites de su red de hidrógeno: 2.600 kilómetros para transformar la indust... - Hidrogeno verde",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXVTWGMzZldYZzRqRUZrT3hYU1NsZ2FqcmVPc0xWdzdicWpPVHRCVVdod3lEYkZwNHZPT1hGV0Fka3BORWZsVUZfUFhOUlU3MlZIajBxVFRxYmV4ZWZUWWNqN3I3RGxtRC1YZVZick1jd01wSlBDUnNJQ043bFdYU1NUamzSAYoBQVVfeXFMTkVTelpwT09yd0ZzdGd2eHhWM1RXTWlmN3lpTDlMSXEzY1BSZFVFeU5JRzNkcUF0Q0FOMU9KRTBxc2ctY0UtUmo2VGhHamkxNU8xNUpkVHpaVGFwMDVrUHVqLTBGYVpxWXBFcnpzelljMjhoczNSTThjalM3UlJESHREaDA3aGxGWThR?oc=5",
+   "cerca": "hidrogen verd Catalunya"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTVqZjFRREZra2hkUFB0cHRvUWNpSFFrdDdXTWp4VlB5SWtxUFIwbmFCMHhpRVdmMUFJdERwY1IzM1EzRUNtTXp2OWZrNGQxeEVocUdCUlYwd1J4Ti14Smt1ZXBSb3ZtT01yN3Fjd2p3aHRLX21TTndZMGwzMjVRSlI3cmtVTUZtMndBVTNhellhNzBuOVc5ZDREQzNZS2RoSFctNXlCLUJ6QnRzRVRBSnUtYjZnRjJQekpRZEUtUk1SREs1bTZIclFn0gGgAUFVX3lxTE5UQy1Sd1NaVVpJMzliQ1JjcGR5VG9EVHNyeXVvOS1DbTJGcl9KN2w1R1laYWZPR19yLXZhTUV3UEp5ck52NDZFa2E4LTVLMGdnalpyRXd2SkpENlFoYkRyRE4xRnpuaFZTdWxrZGw3UHFrYy1JY2xmTnozS2NLYTJMRnFiNG84RlJUYTN4cndtZlRkOWNuczd3Z01IaWlGVGU?oc=5",
+   "data": "2026-11-11",
+   "tipus": "Notícia",
+   "font": "Estrategias de Inversión",
+   "titol": "Apertura al alza de las bolsas europeas en otro día intenso de resultados - Estrategias de Inversión",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTVqZjFRREZra2hkUFB0cHRvUWNpSFFrdDdXTWp4VlB5SWtxUFIwbmFCMHhpRVdmMUFJdERwY1IzM1EzRUNtTXp2OWZrNGQxeEVocUdCUlYwd1J4Ti14Smt1ZXBSb3ZtT01yN3Fjd2p3aHRLX21TTndZMGwzMjVRSlI3cmtVTUZtMndBVTNhellhNzBuOVc5ZDREQzNZS2RoSFctNXlCLUJ6QnRzRVRBSnUtYjZnRjJQekpRZEUtUk1SREs1bTZIclFn0gGgAUFVX3lxTE5UQy1Sd1NaVVpJMzliQ1JjcGR5VG9EVHNyeXVvOS1DbTJGcl9KN2w1R1laYWZPR19yLXZhTUV3UEp5ck52NDZFa2E4LTVLMGdnalpyRXd2SkpENlFoYkRyRE4xRnpuaFZTdWxrZGw3UHFrYy1JY2xmTnozS2NLYTJMRnFiNG84RlJUYTN4cndtZlRkOWNuczd3Z01IaWlGVGU?oc=5",
+   "cerca": "Banco Europeo del Hidrógeno resultados"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFdhWnFMMjh3TFlNSVR4bGN1OHFjTlk0VGJJTTVmQl9TV3NHRWZybWprdXVIV2cyeS13X3hsUWVBemZkS3pXQlV0U21GR1VEMl9OTmlibEk4UWREbGpRT190djJLNk5fX0NGbVBiUm0tNlBfZldhZ1hYR3lNdk5QcWxCR2x2SEppb3ZHOWhBU1NLM29jcVVDWEt5MV9MX2lobnRjdVdKcXhVRGEybkxuZUJVTzkxd2syUC04OHlXUVFGbFhsWjhldnNYY3NtbUR6eE1KRm9GckRBNlBF?oc=5",
+   "data": "2026-11-10",
+   "tipus": "Notícia",
+   "font": "Europa Press",
+   "titol": "Técnicas Reunidas debuta en Suecia con un contrato de una planta de combustibles sintéticos para aviación - Europa Press",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFdhWnFMMjh3TFlNSVR4bGN1OHFjTlk0VGJJTTVmQl9TV3NHRWZybWprdXVIV2cyeS13X3hsUWVBemZkS3pXQlV0U21GR1VEMl9OTmlibEk4UWREbGpRT190djJLNk5fX0NGbVBiUm0tNlBfZldhZ1hYR3lNdk5QcWxCR2x2SEppb3ZHOWhBU1NLM29jcVVDWEt5MV9MX2lobnRjdVdKcXhVRGEybkxuZUJVTzkxd2syUC04OHlXUVFGbFhsWjhldnNYY3NtbUR6eE1KRm9GckRBNlBF?oc=5",
+   "cerca": "hidrógeno verde La Rioja"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ05uZU9ZVU9UWnItemtYZDNIMnZndU1OWDg1Y0Y2ZVhWZ3RJbjVXR2RPd2wxSDZ3Wmt5bFBlQXAyT1pKSk1BVTFZaENfUFhGUEZpZk1maFpyc0lQQXVKQlg3ZnpQbFQtMlBzSXBWbjV0VzFZNVNlOFI0OGZkRUJNOGk2cHJkaHhIeXhMZGtwZDVUNFZYcmdzbTBWWGtnbFN1U0FBSG1GLTl0WFVWZ3hWamp3dklmR2RBNDNyYg?oc=5",
+   "data": "2026-11-10",
+   "tipus": "Notícia",
+   "font": "Diario de Teruel",
+   "titol": "“Teruel tiene que conseguir que la energía que produzca genere empresas y empleo” - Diario de Teruel",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ05uZU9ZVU9UWnItemtYZDNIMnZndU1OWDg1Y0Y2ZVhWZ3RJbjVXR2RPd2wxSDZ3Wmt5bFBlQXAyT1pKSk1BVTFZaENfUFhGUEZpZk1maFpyc0lQQXVKQlg3ZnpQbFQtMlBzSXBWbjV0VzFZNVNlOFI0OGZkRUJNOGk2cHJkaHhIeXhMZGtwZDVUNFZYcmdzbTBWWGtnbFN1U0FBSG1GLTl0WFVWZ3hWamp3dklmR2RBNDNyYg?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1MxdU1FMDBHcGh2OHBIc2pXRUJuSnpJeGFBbThNcWJMRzhSUUhYLXJKSTRaNHg5WjhsWFRZREtfOGdIY29SS2E1N3lBTVV5RGVORVhWQmkxb1RSQ1NpdE5ubnlWZEh1ZGVGcFRoQjl1dXQtbmVUdUVxLWd5dGY4Q3ZuQTlsOWoxVFdQUTlNaENFQTlHWVpJ0gGcAUFVX3lxTE9TLW1ZRmx5YmZES09uRFV3ZmZuTzNiMFE2VHJ0bDZVRnJNZVVyTHJRMVktdWlNRXk0Vll5OXBjRFVEbk5PMGM5NTgycE85bl9qb09TcHg4cUg3MzktYmRhcWVSMEkyVUZ1WTVoUUlsbjZsUkNFLXBvVlRmaU9EWTY3MUppVzRYV0Z3bjhHa3dET0RBdlhsbVpQOVhoaA?oc=5",
+   "data": "2026-11-10",
+   "tipus": "Notícia",
+   "font": "La Comarca",
+   "titol": "El PP defiende que el Nudo Mudéjar de Andorra genere industria y empleo en la provincia de Teruel - La Comarca",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1MxdU1FMDBHcGh2OHBIc2pXRUJuSnpJeGFBbThNcWJMRzhSUUhYLXJKSTRaNHg5WjhsWFRZREtfOGdIY29SS2E1N3lBTVV5RGVORVhWQmkxb1RSQ1NpdE5ubnlWZEh1ZGVGcFRoQjl1dXQtbmVUdUVxLWd5dGY4Q3ZuQTlsOWoxVFdQUTlNaENFQTlHWVpJ0gGcAUFVX3lxTE9TLW1ZRmx5YmZES09uRFV3ZmZuTzNiMFE2VHJ0bDZVRnJNZVVyTHJRMVktdWlNRXk0Vll5OXBjRFVEbk5PMGM5NTgycE85bl9qb09TcHg4cUg3MzktYmRhcWVSMEkyVUZ1WTVoUUlsbjZsUkNFLXBvVlRmaU9EWTY3MUppVzRYV0Z3bjhHa3dET0RBdlhsbVpQOVhoaA?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1lsWjM4VEdrVXJOS2VhT3ZQU1prTTQ2a3JEalBfajQ5UndxWGRrYlVUdmwwUUZ2dkpTUHZrUFIzMnY2Q3BQcHJrd3U4emllcGFoY0FIX3Z6ME9Bcmoyc1RFLVgzQWljRmxQQ3lzM2UzejU2UDN6bXdNaUZWRDd3OFE3QS1LR2pFeEFDOUM1WDVIeDYwbER4N3pUZEY5MDFOQnpyRjAxcTVBZw?oc=5",
+   "data": "2026-11-10",
+   "tipus": "Notícia",
+   "font": "Gizmodo en Español",
+   "titol": "Europa ya produce gas natural sin extraer combustibles fósiles del subsuelo. Una planta situada en Extremadura consigue fabricarlo combinando hidrógeno verde y CO₂ reciclado para inyectarlo directamente en la red energética actual - Gizmodo en Español",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1lsWjM4VEdrVXJOS2VhT3ZQU1prTTQ2a3JEalBfajQ5UndxWGRrYlVUdmwwUUZ2dkpTUHZrUFIzMnY2Q3BQcHJrd3U4emllcGFoY0FIX3Z6ME9Bcmoyc1RFLVgzQWljRmxQQ3lzM2UzejU2UDN6bXdNaUZWRDd3OFE3QS1LR2pFeEFDOUM1WDVIeDYwbER4N3pUZEY5MDFOQnpyRjAxcTVBZw?oc=5",
+   "cerca": "Banco Europeo del Hidrógeno resultados"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTEtR1NaUEg4VVRnNENNWXFxNlhDVkpqTEZEVFhEWnMweXVHUkdNRGhxUmdVQjNPZ09zUm1MNHdQeVBkSnJ3RWRxdHRWOUhMNXczdDdzSmNvOU5HRDVVejRxMFFIN2VxZ1BQVkFwLUxjbVpQaHFDR1FEcnViSVBmVlVvTDdHOXl4MC12cW1oVUVvbnNlS0sxZHFnUUREWGptMkU5MjlYSWNsMVVNYklMXzc2eXFUdw?oc=5",
+   "data": "2026-11-09",
+   "tipus": "Notícia",
+   "font": "Heraldo de Aragón",
+   "titol": "Un agricultor muere al volcar su tractor en Andorra - Heraldo de Aragón",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTEtR1NaUEg4VVRnNENNWXFxNlhDVkpqTEZEVFhEWnMweXVHUkdNRGhxUmdVQjNPZ09zUm1MNHdQeVBkSnJ3RWRxdHRWOUhMNXczdDdzSmNvOU5HRDVVejRxMFFIN2VxZ1BQVkFwLUxjbVpQaHFDR1FEcnViSVBmVlVvTDdHOXl4MC12cW1oVUVvbnNlS0sxZHFnUUREWGptMkU5MjlYSWNsMVVNYklMXzc2eXFUdw?oc=5",
+   "cerca": "proyecto Catalina hidrógeno Andorra Teruel"
+  }
+ ],
+ "vistos": [
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWZkMUVDMEs0dEJXd0NLRUxWTDEwV3dRQ2MxaEJ0bEJaZmp4OXhTZHFKWGlWV2NPWkhEeWJhbUxPUExzWG5HRjZIcDlnT2lrLVJINlhNbFoyLTBiQThSa3J6M3BfZXhoS0h5T01wd2dvWWFBZWhpMlo4a3BzNnFscElTc3FlQTRk?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVVXRjBjTVRQbzFKbjZxekgyNURyT0lyY2lucG1xUFRlTWIyNHRpZFBGY00wX000ZHItNll3WU9ncDk4RTJRamZZM3c4TThySWdtT0Y1MFZZaWVPN0pyUF9qcnBvazgwY25xQzRndXNkcGtTbzczMmFkVTd1RnVnbFZ6Vk5MeFI4cUtVQU1jQVh3MnJMckFod21EcG9xZWN2OUpSWmpFcU9pMlI0dHc?oc=5",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSm9lZGpfY2dxbXVUUHVnOEVNdDZjeHJuZ29XOXNLb0NWemtrSTl4a3BIbUZuamI0aTJkQjlqakhVS2xRbjRSeGduWl9LbTBPN2tOSXFrVHRPRnJtbDRQTWpiX3VETVR0TERhNzk3Yk96Xzh4N2lQUWJKaktyUVdHWkp0WF9zVW1xMnVGaFhDVHBNLVUyUVdGSGxMOUNsZjVFWHZJSWd4aWRRWjVPTmdWWjlOcWNNaTlaUHhKaWdoLVNnTlXSAcgBQVVfeXFMTUNUd0V3YjZldjcwMEx1b09jbms2U1czMVdjVF8zNGd3WWd1RDlKM2F4bUJ0SUs4UXRhMWR5dUZxenZhZ0VKNHEydjNqQmVibFhaUG43Tmlxc1lFcml4aXR0a3VhQUlyTkZfVDNZTmRPRnRwY2VJUTNjLU50c1kzNEVBWk1IN0IycGpqNy0wUEN6V29xSzFsNjB3aUlOeXJqWWprNFpyQzh2enNHa3BDbmkwVzJmMFhvU01KQzJtSVY5bk05WmtLa3c?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmZhQmM4NmZWcDFkMDI1WXF6UUcxbTZjdkNFTHBxUnZDVjluTDNlRWNWOEQxV05IejlQVmJBdHd5UnJlTE9mcWlyZ0k2WjFnYS1uV0JDVnJhN2VVRU5xQU5EZ2pHc0c5SmlpXzN5T1lMQk01WE4tM1RxTlJXeFliQTFzZV9XTkw5NEFyMnBoT2Vsc3lfd1d0MXZ5SzdNTkJtdk0tT0I0c1MwbnEtY2pZaXdVRDB3RW1aaWtkLXA3bmlrZ2lTNzNXZENxTUZmbUtUZ2lleHhiVnhmR3BZeEd6aA?oc=5",
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ0J0clRJOWlDeXpld21uSUd2a052ZGU2bFVOY1FJWUpLRDMtUWhvSDMtTnNkNU9QQm0xMTVFajhVRng4S1IxM3I4a09GZ3pXTnVYcXdjOGVjbm9hY0stZmtPU3l2NlZ1SU1KZWxvU3p3U3J1WlB5MFFZNHpBWjcwcmpRNHNHUk5KcEFWV2JsZFBIZ196OWZIeHkzeGNqT2l2Qzkxb2lkMXVFM0o4R1VZSUNiVWZKRE1XekZDeUFaZkpQZEdlVTZfd2RBOUUzUS1BQl91WA?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmJKUC1hNkxWRUxOa1hSa2gyU0lMSzdoWUVFVlYxUEF5RWYtUW9BNHd1aFl2cDgtVWVWUEtPM08xdjZhSUE3THRLUk81SG5NT1dLUmlNLUc1NU44a1dmS3JzOXI0NFVuYUJjcXNHekhnVUdOYU9TanFYM2gtdko3X3lyNmxkVE1EZm1aenJidG5KekE4QktwNGdjUVo4dS1pLU9XQ29rLVMzT05zU0NHbDNjZ0RWb2NhVHRqY19Bbk1OMVh6di1n0gHMAUFVX3lxTE5kM1VZTElsNl9ERDVsTWxZTU42YXJqTGx0enpqM214d29BSzhRSkJrZy1TS1pINVEwbHdTSnhrb1UxTXcyWmh6bDk3UWFDLWV2Y05hR1E0X2xmajQ1Uk1TSFdMbWxZUnotaEFWOGtnZUp5dFYtWnNnMDJ0Y2loRVZlRGMyWi0tRHZEUHJjdGlLLVNXY0tLeWtZdkhBb0VhYW16UHRiNVVzSktrRFVFOV8wejJDdnhCT0t1Q25LOHliMmJHNHpVYlZBM3cxcQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWVlUczdVNHNISTgwQTU0ZXNKdndYNklpMFg4aG9jVUhNU3BabWFPeFhTOGNtcmpla1gwTmZfa0xCQnMtaXFhbnFUN0t6V0FMNkVlc0t0eldldWFWak16M3BUckczalpxWHVEWHRndWR0VmNBZFRPS0xCbi1TUWxDcUE1dVFlSkdyRWxyeEh2OE9oM2VQVl9BeE5kOURkcUtDTFUzN2JHQmVtRVZkWF9yVEpmUEUtdVhDMF9fc0JlR2p5MTgyS2lYVjZfbkpyZGtzaUhmMHNGcmJXNTRYdXpYYQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVjdDdDdEZjBHMWgzNVVJcVRVM3hFbWpBOS1QbnlSYUhlN2VlU0RGT3hBallva0VTY1lqc1hsb2pUcTV0VzY1dk9UbG9XSFVMTnd2ZmJFRGZrc3dWZU0zejdobzFoNWJ0THNsa1c3UHhxa2hUTFdmV0ZvbUVHNjg1aUZnV0N0RkR6RncwVTRvTkQwYVFCeWhXTWpRa1F5d01hQmQ0WWxnQjI4MmNwZFpCeVJYRXhCd0IzTHNpRdIBwgFBVV95cUxPSGYtYW5pNmZ0c1VITkc2ZzAwVXhBcWt3LVlvaXpGWi1xM0lsVjZvLWw1VTFBb05LN3BSb0lkR0w0ZzJ4aTF1UjFyZkt4NUdvVU55bXVDd1hmM3BWMkVuS0p5NjlVZ1RFcjZzSDdDZ0Y4S2E0aG9jR3AzTm5SakZ3NEtKbXpKemlneWZ6QzdYdHBibmlnakw2U2VRUU9pb3ZsVE5MUkdocDRib3k0VkhJOHFtTXNjN2g5TzJjOFY5NjNjZw?oc=5",
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONzBzcHZ2dVdodjkwM2F5ZU1CTXhwNklPM1pwZFlFaHFfSHZtYUhiR3pvTTgxaHNwM3RxNHpGcUFUc05WeVRpNU1TX0NOLUxycEtlR25OandiaTRkVVdCUTVzYU53RWNZNFFyWWlEbDFJcGI5eWNTTHFNMWRGeVNQOXpxZFFtUVdSOWhnaXhId1JKcjd4bnNfbldEVmtOTVk2cmhwdjliN0t3bkJ3bU1RVzNhWjJ2X1QtVnBjNU5aNFk2bndBQWhTRXFtVU9vMG44VTBGYnZWejdRRjI0aHc?oc=5",
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeU5JRWJKLTRkbWE4ZFB6czVzeTBJb01MTVpjS3Nha2lGZE1Kd0I1b3RlTzQ1aXRWRzUzUjhkZlZaSWJqdHp3ZkRnUmFsZTBjbk9xYmdRYWlGbEZBSDIwMVRkd3NIZURvWWNONjZEQjhvS3RPek5SRmtPY3dmb2xaMUlKYUFFVDZuSG5tQnFkemVHWU9RUER2am5sSTUtOUZpZ2RhWWJSNm5DSEo2ZmRlZUJrRE8tM043bjdQU05rSkd3djRKaDBmWGVQdUxENjFRVEd1QTlDaVdXMEVfb0c0dDE3OGFibmdNWnp0MnhrWFN4MHVFcGl2R2tR0gHkAUFVX3lxTE53cHFiSzF6ZW1ab1dZQVBLemJUbzlHYkZmYWhQT3QyVEY4N1FOb3BQNHpCS25tVDFLTzhzZzJ0S3RjY2hzTGFpeTJMaWF0eUtFanpTZFBsV0ZIc2wzdEszVWp5eVYzZlRHZGRtUmhKNGx0MVFrc1F0dXNUSmc3MFBMRFRINkNSbl9sdElWSmR4ZkxzZ2M2bUZHcmV6RDZYR3Z5VXlfbVhxeFJRTmV3V1pVQ0pMNkZINWh4ODFJdjh5S2lrOWZIUmRLajhsSzFfRS05b3JnckI5MVZaVFlic2RQblVCVQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGFna2w4S3hkQ2FSRkR4dU9ubmdRNGJ4UEQtSE13U2tqLWJrTnFNNmJfclVXWkNlNjdrVmR1YlduRzJWNm9ld21VeC1seDNlZTVUSlprWlpKQjRvY09sYVlGTUR0dDVEWHhYelBBVDFEZlE1dzVZalAtRlFENk9aaGVvZmN0djZ3czZZTE4xbWk5RzAwcnBWYU5UclQ3RVZmZ3FXVVVDbVVBaE04eXQxbzlDYk9oUVcyRFA0cU1fUXprdw?oc=5",
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0hoZW5COEZibGE1dnR4V0pma1dJblpYTUxsbTNDeFRkMEtLQkNrODJ4a0Npck5qajZqUlFCb0ZBaWkxejM1NF92TF9Za1ZrQnYtSnloN25wbzNON1BsazEwZUIzR0ZKd1JsbDMtQXhacTRrX3ZHUE8yZnZ1cXZKUXJUSlNWS0JRWFJjT0xJZVJqdHlKZ0llaWZ2X2VTMXVmUm1aSXowUTVfYzBYTjgyT3VZYkhjWHlmWGdyMHRMOWthc00?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2pLaDRXSGFZY0ZRd19ibkUwSXpRcEVKbDFHVlRtZEZOcVltRE4tdEtvWFFIb2RKUW0yWlZTZUhPWUc5ZG9KeHBXS0QwbmJ3WmEyOEtiUzZWVHFiTWNzdWZhQ0JUdGRkMDc4RHMzM1FJbzY2SnE0dmMxSnk1RW9GMGJkX0pfeUxlN3BBSzRZM3JVU1p2WWxjNUgyRmVSNDJmTWZtTENnMGJfLWR6YnpuaDkzb0lUd9IBuwFBVV95cUxQcmNoR2lvcWhPUlg2WnN2WGRUOWgzd0dtWkxzMVl0OHh1bGs0c1U1VEp5RGt4eHBLX3NiTzYtb0R1MUtBRlJpejA3bXIybFJOaEpfcEhENmNibXZVanlORTdzOXlIcFpHeThnTjdfRXg2dHVUUDdrRF94aHdLYUI0aG9kcFFXcjNhSFJYb3B6U1ZmT0NZbWNkUU5xam1KWFRpYjhEMV9Qb1l6RFpZNWlET0txbWZjaWI5MGxz?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0tRWmZ0X3ZnMFlFQkdseUVDVW1UT2VfS183LU1nRWN4X21xTk12TXlmSWhCLS0xWWFYZ2p1S2lvbUtrdS1ndlh1OXM4dDdzZzBCZlVjUnE1a0ZHMUtDTWNmelE2aW5rMkd5QjZJMDRUZ0Ffd2RpaXJtZnFKMFgwM3NYTXFrQlZIQlg3X0tuQnZETUpzMGM3T2FuSDRrbXhhcHfSAacBQVVfeXFMUHg1QUJINmozYldYTlU2V3dodDFabnlCalUwV0E3RlRHSXdUdllaQ1paR3kxM1FibC1ldGZCaUYxVDQyc1R3bk53TklqeE85OWVlVS1BLS0tMlZJd1RGeC1hNmpJRHVZalFXeDB5c2dsOGNfZFEzYU9KVk9wYmVGNFZ6Z2kxbGIwT1MwUjhVMjN3bnVaVmpoQzlZekFtbVQ3NndlZFYwdDg?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1c3RERvN2lFb3VxR2ZXNTF0bWhkMWw0Y0xkLU40dThQVkFrZmxHS2VFMmFZblBxNUp6MEtzTEZkaTZIMmxBQ25kQUtRdGNVSWtwSkpiaFVwLWFMZzUtQWFGVkNGQ0RnMlpjSUxsU2RPcDJQalFTZnl1UmFuOXpfZE9lVE1ldk5pQ20yRU11Q2Q1U3ZQR0ppNlp0VkZWX2xSNnlaZURUUWszUnMy0gGyAUFVX3lxTFBiMGoyTEtscWN6SmZ2WDk3VGZDU0ZtalQ0R1R3VFBpMkdzWnRQNVc0U3VsdFpmWWQ1YWZQaG1tdUhZT3U1R1RJU2VsdDBkdHpYZVpXT2hDVFE3eVFkWG1nN2NtZmc0QWprQXhvT3I3QThJV3pvVnZ2MXJvZzBycjlMNUV4ZlQ4UGZWLTdjQTN2bWoyYnM0SzlHWVZGcG4wMThXZEQ1ZWZhOWNhcnlTMzliUHc?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnRINDJKN2NQTU1lSzFnVzdaSjJLa2RvVDkxeGJKX2E3dVAtcGxWV0JSb0hjdTJpelU1OVVnbk5sT3RLUm9aY3dmNXFKOGExVVFxenlVdklHZ21JWElqQkRGUHBFU0loVkQ3cTBkdml2LWdORWpPQ29BZUpXeXVFZV82eklLN29ScW16N1BWZEFBQ0w3ckc5TTdqU3F0d3U0Z3lsbE4xR2JHZG5KQ2hBZFZJaU5fUlUzUmpjY19IVG12RElsdlY0?oc=5",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm5DRlVBVlVid2d1a3NHRGdPR2FiMGlkZDJxblBBc2xLdllYb1BpemVpUUE3bjlRUWl1TFVoVWRXM09Ra3E4R0xmQTh0NGlzamFKWC1yU0lYMlhVVURvUWhrYkJHVTNfbFF1Z1FWVWhhLUsyZWFldS1vVjBkbFpBbU14Ukx0Qy1hN2tZYmpIQXduZ9IBlwFBVV95cUxPdWsxNFA0RmtadDkxd2hEOHpJcW80bzJ4UHRSZkdKbEZUclB6UVpZWFU1d2hZMVMzQ0xIUTNMOGdHSWp5LWF3OHhIcnBWRmZSWU5jb3Y5RXhuTkFEVC1sTzItUzJub3R2STlUQ2h3NGhlcGc2Wmd4MG1TUTRXR29uWWlFUFJUNEtHZWxKZHQ5Uk9HUkFmc1Rn?oc=5",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONi1OWGtmOG9yNU9wdEtidkZIYVkxUjl1UUQwdkgtQWZWUTZvei0wZFZDQWNCeW9RbkVwbmkxRUU3cG9VTTlocmNGRWloNE9jeUJoY01JWFVTX0VnMThjU0tYVk9kZnBKZFFyZU1VVDdWRHdQNUZjX1hqSHdaaUFuamtCd1VjOHdOaTlITWNlckYzMzZUQmkwUHZUMFNQWUZ4MTBGQjF6Rzlpdw?oc=5",
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOGJkZUFrWF9kNDlWcDBGa19IOGJXNEc3ZFA5S08tMTFFeE5SU18yRXJjVnc1cnFFMnFNaGFlY0F0WFRVNzg4ZzJFYkt0cml6Y3pDSmU0N1hrSUJYY19GT05HQjB0V2QxNTZzUW1JZ1BlS1VvTVJrdTZnVzEyVVFEZmFSS0NmbFE5eGFDUy1yQTkxVkpDbzU2NjQ5TTctWFl5c3NaeGhGeDJZdjgxQmM2WTNYN2RaeWlqYTFRSXJ4MDE4dV80Mm5BYXlPenBReFNPdmNBS2NVaHRFdGpiaVhib0V5MkJqRG5tOEhNNkw4eGdSVkFW?oc=5",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXVTWGMzZldYZzRqRUZrT3hYU1NsZ2FqcmVPc0xWdzdicWpPVHRCVVdod3lEYkZwNHZPT1hGV0Fka3BORWZsVUZfUFhOUlU3MlZIajBxVFRxYmV4ZWZUWWNqN3I3RGxtRC1YZVZick1jd01wSlBDUnNJQ043bFdYU1NUamzSAYoBQVVfeXFMTkVTelpwT09yd0ZzdGd2eHhWM1RXTWlmN3lpTDlMSXEzY1BSZFVFeU5JRzNkcUF0Q0FOMU9KRTBxc2ctY0UtUmo2VGhHamkxNU8xNUpkVHpaVGFwMDVrUHVqLTBGYVpxWXBFcnpzelljMjhoczNSTThjalM3UlJESHREaDA3aGxGWThR?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUktEcm9QVG1CanBvYmlBMVpPR3BKRVlnY3lTZ0NoMmxId2lYUjJxdElXRjg2eTdpNi1fdHdET1VPNGY4c2ROWUNhUWdYblNTT29iVWRkN3ozN0dQNXptWm8wblFsellYb2NDOGNMdk5qYk0tYkhYMml4TzV2QkJuV1hDQ2plTFVsNnJDUlV2SzhEWS10MEloNm05U0s3a2JuQXE0dHdfbXV4U2Vy?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdGI4Zl92UTExVUpZVlNHelV2R2RpaUF1MTJnVW40SThhWWIzN3Q2VE5Qa29OcTd3Y3BoVGhJMHRyT0JFRFFhU2ptUEJ4dmdsMXFPOEVnYkVpS3ZyeFduMFNLX3owMjFmbWhvWVNaVWlOald3eUN0SHdVVEFMaExrazh4NV93cG5QdGRjMVBjX3UxYW14bnJtT1V4T1lNM1pfdXpiaWpOdENmRHlLYlUtQ3JrZUk?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTVqZjFRREZra2hkUFB0cHRvUWNpSFFrdDdXTWp4VlB5SWtxUFIwbmFCMHhpRVdmMUFJdERwY1IzM1EzRUNtTXp2OWZrNGQxeEVocUdCUlYwd1J4Ti14Smt1ZXBSb3ZtT01yN3Fjd2p3aHRLX21TTndZMGwzMjVRSlI3cmtVTUZtMndBVTNhellhNzBuOVc5ZDREQzNZS2RoSFctNXlCLUJ6QnRzRVRBSnUtYjZnRjJQekpRZEUtUk1SREs1bTZIclFn0gGgAUFVX3lxTE5UQy1Sd1NaVVpJMzliQ1JjcGR5VG9EVHNyeXVvOS1DbTJGcl9KN2w1R1laYWZPR19yLXZhTUV3UEp5ck52NDZFa2E4LTVLMGdnalpyRXd2SkpENlFoYkRyRE4xRnpuaFZTdWxrZGw3UHFrYy1JY2xmTnozS2NLYTJMRnFiNG84RlJUYTN4cndtZlRkOWNuczd3Z01IaWlGVGU?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVjcWZJNjFKQ2VFZGVnN3R3YThJNDRHZzlFTlBiZjEyQ2RGVlFvM2NhRUJGTzhYN2NvLUNYNndfSzRtVGpEZm04RU1qWGJ0SzVpQ19QSGNYUmtielc3LW96eEs3TW9zSzhwTExhX0NaWUdFdGhrNzJhTXVIRU9DT3Q0aVdoUHQyZXBGOGxSOUhGU2IxWFgwanIxaGQzRlk0QldPbDBwRFcxU3ZFUmsybGRoa0g?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1MxdU1FMDBHcGh2OHBIc2pXRUJuSnpJeGFBbThNcWJMRzhSUUhYLXJKSTRaNHg5WjhsWFRZREtfOGdIY29SS2E1N3lBTVV5RGVORVhWQmkxb1RSQ1NpdE5ubnlWZEh1ZGVGcFRoQjl1dXQtbmVUdUVxLWd5dGY4Q3ZuQTlsOWoxVFdQUTlNaENFQTlHWVpJ0gGcAUFVX3lxTE9TLW1ZRmx5YmZES09uRFV3ZmZuTzNiMFE2VHJ0bDZVRnJNZVVyTHJRMVktdWlNRXk0Vll5OXBjRFVEbk5PMGM5NTgycE85bl9qb09TcHg4cUg3MzktYmRhcWVSMEkyVUZ1WTVoUUlsbjZsUkNFLXBvVlRmaU9EWTY3MUppVzRYV0Z3bjhHa3dET0RBdlhsbVpQOVhoaA?oc=5",
+  "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRXcxWGFjVUVYS3pVaHBjUTJHMEZlRHpPcURLR1ZuaWZHY1F1VkFwTTg3MTMxNGxTWWRKMmluZUgyV3hMSVhIUXVrRXJEMGNsX0tqVFFQeG54cDl4MG9BN0ZFbXNNTXhBMnFFUFZmM2xSbVhmY3pQTDN1aEZEa1hUSnR5OVQ0YlZEZ29peDNnekRWeUxKeUpuZ0QyRW9NbnNoSkNuc19FYk9lMWNLdU9OY1RZU1NDc0tJY05QZ2ZHSDdFYXBCNUFuZjZsMU1xUGxjOFYtRHJmWVNVY2trVEw4dnJJdnhvRVFXRzVrQ3BXWXVYX2lhdWtLNTBVRVBVWEJY0gHrAUFVX3lxTFBQbGV3bjJ1dWFfanlFVURwMFl2YlZydXdreHNQUnJIaWFXRGgydEx5Qnl5RVhxbkcxUnNjNkRZb3dlZlU3SWlRTnJpb0dKTHhZWjMyWF90dFBQWWpMcGlFaGJqN3NjY2RFUXdWWmhfblJlZ0o2VVFDQjEyZE50N2d1dUl6eExxbmV5ajd5VE9xbzdzOUU0dFRuZ3Zqak5aZlZPMWdxM29TSW1TeTNqTjJiTUhqNGdUMWd4cHJZNXB2N2lwTFF6d3l6QV8wODdpSGRUX1hkaVNPWVk1ZGg5REU4ZzJvcTZqdHVmQ0E?oc=5",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVmZ2U0ZzZHBhUDRlT1p0QW16bDVEa2FuZDRIaFVhRFNMWWtUUUZ3bW1QcEFqcFA4Zi0wR2lreUVwVlYzT1p5NVJOeWNRNDA5WFE3S0ZROVZEcDlINVZSNmtXQVJxY3hXZ3hCX1dMMVpoX2VNS2RaVURrMjQ2bHlwbWJaX0RYZkpsRDliakkxMER4Q0l1cEZ5djVScDhldlMzLW9Ra2xralJQRXhSWkRpVmZ2b3NxR0FITHJpVUN6X28tVXViTnZaVk1lcUFZalU?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXZMVVJWcFo4NG9sTUwxdUM3eFFsLXl2aXhXQm5RbVgtWFU3YWRLendSTnl0RGZjVlE0RHFPTjhLdHVDdFpGWlphaDJLRm13dm5IYktZVGotNE5KanVFdnlmM212RXRnWnBoelhWWGxvRnJHZVEwUC0zVVkyWDE3MndSZFRwWGRlQ09KYzN3TDhGT0dSWnFKbjdNdFVBUUlFZmdTcWhocWpvZWRXQXBpUGNWcmNsSmotd19YNm1KUXdqVW8tblhwX3VJWDdVRkY3ZjdzOEZnVdIB6wFBVV95cUxQRE43dktqVFV5ZXJDQ05KS0dsS2pmZVJ0MHNCWGFnZW1uVUFyQUdrWmg4OEhYakFMbHF1VkpYT2pWTmlsWk1MT1pIaEVBSFlVT3liWVRJYko5RFRmNlNvNW0wSXN3M0wzVmhLb09Jc0YyREpvRGwyNmJDQkVveFdobFg0cnJ0WWt6Y04ydEZhTkNuVGpzT0NiTEQybmZRdE1RUFRGVFlXOXJDdnEyRTFfVGpCUjE4em90bUh2MTlBaEpWQ1M2bG5kNTVtekhiMlM1clVfQ3hKVVJITkJiZGQ1V1EzQm5mUWNhVUhB?oc=5",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmRrc192ZHAwdXBraDVubXJ1ZWVwLVd1T0MwR25JcE1JeXdETTIzMkpMTkZfSVh0ckl2cFN2eGRCNDZERzQ4WExmdkJYOFRvRlR2dGVuS1ptOW0wcmtaT2c1d044TWRxV3RjUTZHRXY2bDFFZ1djYzBwWkZRVkloeHQ1UTd2bGN0WW5UVmMxWnZPLVNCZjV0Q0ctR25CS2JtVV9iVFdZbU9BcVFXaFl0aA?oc=5",
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObGM2N2c4VjE3WUtTQ2dDcEEwelNSNE9nN0lUcndjeEEtU19TYlZENnNnZ0RfUGUtbUI5Vm13ZGp3aDJDeFBBYV84UkRtX3FXWDdyRkpCSUpiSTlEdnVFN0hBYmlFX0k0RDNMTEx2cTNCcEZhQjdqSFNFRXJFWi1YUEUyQTE3TGVWVi04YUtXS0EzcGN3MUwzT1JWcmpCTkY5WWxYQkdNVk9SeEVTbDNaeDBpZmF6eWtydmFaZi1OMDZXTWRjLUZQdDRDbWhhTlA1V0pjRF9YY2ROWkZaRmhiQ1hLN3c0NDVF0gHuAUFVX3lxTE1teVlhcTh0R1NUWTJjVXZDZ1Z0WDFESVYwdnVCZHZyZUk5MmhTRGFKeVNxcTZFVEpLSG5YdEJuNUE2MEJmemJWRkVnQlJ2WmRLSWJoemxmdEJwcWVWTE54b3Z4d21DWFBzT2oyOTcwSjlzTFdwNXAyU0FUNUV6OXZsWFdXX0VjcENZeTZnMGphZnZ6b09RRFNFb0xHczhUM2JjUV80RTRYVjJ4cDNXcVRyWFBYTDFBUWdjMUV0cVJoZ3MyTjBEcW1pWndPd0IxWHV3MTFBbnJWa2FzWFYyQWdfWDVaYXE5STBwNnhYSVE?oc=5",
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYll3dHNXSjVGaG9qRmRvRFRSS1AtLWh2cFBpUlZqc2hKTEZtdjNlZEIzUzdURWpIeXpxZmpCN2ZHdDB0T19UaDhwaHA1Wlp1VkFKdVl5U1FLS2ZBbFdFdmZvZjQydXUyMHZMbDVwLTdSdVptRnAyaXlqdlgxcTEtQjhacUMzTEhESG1acV9ITzBmSEw3b2t5ZlUzcDZrWDRxQkRVRV9DSlFhRDA5VUltZXhkbnNOdVNjYURFdVB0RkVvZVlKckZwdmtYWmY2TGcxOF9TSENKcV94WVlrM1JGX1JTMWFoY2tBVHhfSWNR?oc=5",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVdUbUkwNEtYTzVhSmZTZHJVa2ljeDluOEhNdVp1OXl2X0EzRldiemxqRFpMc0lGZU1ma1ZfdFZNa0ZoTHp2N1FPejBvbHFKM1dCdFc3b2hWZGFDLUE4UzNfaHRGVE1zQkFaNnNRQjlhTlo0LWlYU3Z5VEpYY2dHZTFBVmdzQ3k5YUtGOXA4UXJVRDBMQzdwNUhnNUhTcmszQktmMkpydWtSYko4UmFIR1ZzZVJkNGh2YnhoMDFRTWJvazFvTEU4NUNqWdIBogFBVV95cUxQdHRJQ01RbU9vbm42Rm15YXF4aExGclUzdmlxOGdpdnprM191WUFMSzNfQm4taER0MUdMVWlpZXhMaFRiN19oRWZxWUp6N241NGNhaE1wcWNvd1ZIWlBYMnNNbm54ZWpnMFhITnpDYlYyQ3l6RkxocnNlZzB4RFd5U0Z3U0tUYWRtUHlRLWg5Q29CU0ViekhXd3EyWHpPSU9SMkE?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGVOejNMZW1FUGJNQnVkYU9oMlF0TXNMSlNGNFdaQm9qX0hJYldlTzdncGhEQ1M4QktSOXVCNnI1cUMtRmtPSWhfR2p2Y2VoenFrdnYzZ05aTnVTTi1OVkZaX0RqbjJhSUR2LS1Nd1FqYnVMbU5iay02eHIydE9pQ3FlN2VDTFNsN3NMOVFqRVpadC1LZFFxWmlwTUk5WHRYOGfSAacBQVVfeXFMUE4xSEdqYk83SllaWUoxZlhxQWdBTWhOTFFBM0dZTzRJREtnOVNyZlNnMmQ4RWhKN1ZPbFBtLV9xaU1hcnVnSDdVeVY5TlVnZ1BtSjRQa0taT0lhcEpCbnl0dHlqdmNjaXVqVEN4R2hyU00yOVlxRVZfLW1Wek5NLThTN0ppeGNZVjV3R3dNMy1PaDNqTjJGSnpsbzFsTUhGbnowaWNEVUE?oc=5",
+  "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjdjLU9hN0xzRzdUUk03X1NtSTJ3VTB3QnVsaDBrX1ZVSkRDZlladWxPZ05IR25VcDlVLTBBWm5xN1F3aDdEQ05OR0V5a1dJZHZJcjFIV2tNU193ZWpLRFVnVzN3cXEzX0FSWnc5OHdlUVk2ekZpbjlqS2xyaHNoZlltSF95dXZEeVBsM3ZOeUZzcWVseFM4bmNPMVlGaEx4V2hWNnMxdzdPcXhqeVFnSU1NRHFZakhjMEw3Vng4aXNWUGREV2dXWXdqVm5CcXppN3ZPaldIT2o1SzNuajhyTkdRSEo4djFmTTY1Xzk3TXZWNlFWRHd5d3VPeHNXSFhGN2h4Z2Q1cG9qUVFjczNIOHV6aE5BUdIBgAJBVV95cUxPX2ZGeEUzazktQm01dk13RFFJbDdpbmUtZDVjVkpjZ3pzN0s3Nl90dlhyN1o1bF9nN2pMdm5LN1dwakFUZUItX0ctQ0VYWVRMTEttaWdEWXhDNWgwM3hxMTE2ZW8tUTNlY1dUWkN0TVRibUV2SmNPYlk0MkRwelY0YjNEUk16R09Lai1TSzE0c0F5YVdVMkRWUE43RngxYi1pbkJnOVh0OFJ1cEJtU0hKNnhIM05qeVJXVW1rbFpNVGFoMjhBdVY2TERPdUtKalpEY21VQXcyRGUwanNzbGM2VTA3and5OXRKa1ZOU0thT0RPOXg2YWg2SkFTUTUzMjFo?oc=5",
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNelFBOWM0VEd6MHROODd2UkY1RWVhdm0zdlY3NGhBaUNqd1NOMTFfZ29QTW9LcWJBNTZnUDhHZkduTlg1MXpxRVVSTkhJTFBjY3l1d1d2THl0WE56cU1QLXpiQTlxQlVBeHQ5VjFNWGR4MHNKWVpjdnl0VmR5eE1hNS1XeHJxWkFpX3NIRTRBV3p3SWg5UmozWk5ZWDJOb2ZfZGFWTE8zVmhEYzF2Rmc1U1hZeFl1SUd2UmRuTVRDZGZsdkQwaTNtS0I5QnlHMDl0NXh5Q3JKQjAxNWE4V0E?oc=5",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFdWU0FDVzM1OUNiaWhfR0pxZnlPdjBoMnRLTmxrbHcwaV9XYnBQS2tITDcwTFJlT3o3TmhIRDd4ZFhycC0yVUdUWTM5Z1Rzc1NHM29tWEo0TENDN3BQbFgzR0ZHUG55OVNNRGlwWHNvb3FQN0l2ZXA4em05VFBVMnlRV3Y4cUw5WU5SOEl6YzRSZkJjX2QzU1F6dlFGbnQyZk12aGs3MXQ5ajBmbjlNMw?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ05uZU9ZVU9UWnItemtYZDNIMnZndU1OWDg1Y0Y2ZVhWZ3RJbjVXR2RPd2wxSDZ3Wmt5bFBlQXAyT1pKSk1BVTFZaENfUFhGUEZpZk1maFpyc0lQQXVKQlg3ZnpQbFQtMlBzSXBWbjV0VzFZNVNlOFI0OGZkRUJNOGk2cHJkaHhIeXhMZGtwZDVUNFZYcmdzbTBWWGtnbFN1U0FBSG1GLTl0WFVWZ3hWamp3dklmR2RBNDNyYg?oc=5",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNG5xdW9FSjV3Rm1sOUowWGZMb2hRUWdXek4tR2VjbHEyZ2JSQnlkZHFrLWxMcTE0cWhtZDM2Qk9wckI0TW1wUDlMY1BaeFYzVkU3eVpneC1GRzNsdzdPdC0zLVYxXzAwdlFQX0RNalpHLXdrbHBWWUhBbUU1Ym9TcUhvc05IUHQ5Q3NaRTh0WlpxWFVDTG9WMlRSaEl1TENJS1pfNjRJb2VHSlc0MVZvdjZ3Yk16LUI0STZFbFdySUlwS0xJOTJ3WDBZSWJpQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkV213Tm12U2xfVnA3REZvVFdrRThWOTNVU1ZWUlk4UVdxWEVrU09SZFZLQTB5ZEF3anJJejBBSGpFTjc4Z09vakc2UHhfMk1qbmVUUVZ4MjF0akRqMkhabVRNdWxhc010STZSNkN0eXVYU0xrRkE?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPbTFQYzRiV0QyWk9XZDQ1RkxNNmQ5VXpNNklBQVkwUTZhbW9kelJnbUp3eUJVY2hOaEZ6NU1sc2o5bjJ6LUppRnhyNFFFaGZSMXhUbTl2Qjc5YXpGaXRmMzh3WnREUXJtYWhQbGhZdjBtaUhTU1dSQklzdDItbXNhVnpjOUxJem12emE5dU1tbTFGZlYwYVRiOFRyZW95eUZOcDd5OGR1MTYwaDNuV2ktYTV5dHlzLVJkY2U4OTkzM1lENTR5ZHpGY0liTF9SNmdfQjlfYjA2d1IySlBobFFsQTBoX05tdF8yZE44VlZycHR6TGtaUWpIRXRmYkVLS29vaFhHN2hDajFhOVFZTmJBdzJja0dNLXFpZldiNFdJa1hucDlBMjBKbkNRQWwxWXIxeUxjVThRbHhzb1NTRU9icEFvOE41UHg5Um02a3NTQkFCZ1JLNVM40gHXAkFVX3lxTE5lZmtVX1RwUWQ2ODY5UDJxM0s1eVg0WnoxVENTVVZ5YWNJMmdYdEdNWE5oenJtYWU4Q3dYa3UxM2JFZm5ZdG5LckFfVHJZMGNva0xtZi1QeDV3OW4tZGZ1MlB3QXJuc2poREhDb1FSV3A4eDBINjlheU1fQ01OQldJVTR2ZWFPT1dUYVpmYWpqb2Y5WHdpMHdTODN6cWRrcUpPMXllbEM5UUoyLW5BQ3h4dF85bkotSnl4R0xqMDlyRGNndHFXcVlDV2YzYm0zSDZVcnRSMHBpb1RrNzdCc1FIbWN1LTZ4YTBReTFSMFgwYVRlWVNKU2VDeTluWmdWREZFeVFWQ0V4Z3JzMjFzaWs2WmtJR1hFY0xGYWFaTjVSSy1QczY5WEU4NExaR3RqYUtuS3R6RDV6TnNkdUhWaExPdWsyeEhhYXh0dHJiWldBMUpwOW1xZlk?oc=5",
+  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSUc2ejBXMDJPOVZuLVhWZ2g1bVJLZnBCQ2FuYWZYOXhEbWhPWGZGVHBlMDdQUHBSWVRGaVdabk00WXR3MzUzQWptZHVCUFhBaFg5RERNRUpRMUhObEdhOXdYNEVxc2haRDJvWkpscG1FcjJqbEVUbUUzOEJjV3dkTUZOS3J4aDJNWkRLY0RKRlpycGM0cjlJX1ViRTczczU0UWZaajRMUHVqaEFGOHl0OHhvODdONGFkZkptb0M2d01WNnVPT3BKNThhSmt3RXNxME54TktTR2tKWVJqNHRnT2xzdGNna3lIOUFTX1F1TDRoZ9IBhgJBVV95cUxNTUtyT2xoaFBscTRDZlkzYjdxM2liWENRdVF1Tms3ZEpmNDY1b2s1OXVTemhkTEtlX2ItQ19TOUFYOXRnblB6SFZ0dTFhWW5GeXU4R0pYYlBsMEFNckQwam5tQXVEbzU1NHVCb0gzMi1qLUw5OENzZ3dFQWdmUzBiRGltRzIxdkxUQkFUZDR6N3pQY0Z0cHhUWTdDWG5SZmR0d0JuUVN0RmZsTVZmX1d4cXd1a2RoZkUxQ2JfUWNsZi1idDZ1VE5odk4xSEZlSDJ6NlVNRTJGYUlVN0tkcnJyMlhmcHFaSm5xRWFpNHJkR19NdmJxZG5ZOFlJUVFBUlVMNlNDR3FR?oc=5",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1lsWjM4VEdrVXJOS2VhT3ZQU1prTTQ2a3JEalBfajQ5UndxWGRrYlVUdmwwUUZ2dkpTUHZrUFIzMnY2Q3BQcHJrd3U4emllcGFoY0FIX3Z6ME9Bcmoyc1RFLVgzQWljRmxQQ3lzM2UzejU2UDN6bXdNaUZWRDd3OFE3QS1LR2pFeEFDOUM1WDVIeDYwbER4N3pUZEY5MDFOQnpyRjAxcTVBZw?oc=5",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEEyRlJuZTU5X25UbUlDdkxZY1dZMHRVWjY1T09RcmRQdEZUVERvLWliNGZOZXY2ZDhCeGpKRmhhOHlPNmxkSzVPRXVmNVc5ZVM0NkpOWlFjSnNNYVd5VmdhcHZEWUlaYWNyanZNcmhuVHhKdG4zWEpJckJub1AzWDZ4ZkpLRUNDZHRyZzFfNm8yaG5mV0ExTW9NVjdFa2NLa3hGZFl6VzTSAagBQVVfeXFMTVdEZDlCRGN5OEhhTmRxdDFmN0ZhXzBWVnJfVlEtek43RDhKU1hwMWtvMHp4RkxzM3pJWmJFYmt4S0RjTzN0ZHBsaGhpQ01wT3FoX3BDdWE3a1p4aVQyZXFadFdGb3BpSFo4ZEZRN0pQT0NLT0hZWEotNTg1NGdMQ3N5N2J3c1U2TXlRbGc5RjNpWUVMX0h3QkpBRUExVTF5dTFYTmtDTTVt?oc=5",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWNPTDRuSWlsSnl1VUd4UHRlbTZWekhpbWMydTBUOTVqWUU2TVF0VE9vbVgwdUd6c1F2RVpHUVNwaV9NeGJzeGthcnU2bmdrSGxpLXBOQmJCTjZ2cEhpeDRTMThNUUFxZS0zRUk0REFMNm4zaHpmd3JxQXhhM1JUbkVNa1hXZlpEWDI0a0Z3MjJpRGFQYVgxeENxMVpFcjJjNGc0azNMekI?oc=5",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVp2Mml6XzQ1RUt2anJESm55UTNENnRMbGpJcWIwSEY1QjB2T052Yjh3ZGUxMkNvb0FIRVhtbkxuM0pQaUg1Q2c4S2VsTmJ6UmFrWlNVLW9LS2lDMmw3NVpmYWdwSmhuMmw0QVdzRlhNUC15ZDAtY1poUm1pVUZQNXM0ZE5Mb0xLc3NiZ3Rmd3p0N18tRHpfcmNGb1A2VUs3OGhERnZMa01kVjlfM1FYSXE3YWZCeG54YVU2alJGaUlRZlA5ZTZUQTVVQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRVViaEczVlMwMXVRMGZZYWoyM0tCRDd3VzE1U2hWMU1IY0p4LWw5T3B4cVlIcHp6Uk9BSDRmTWlOUGx4emlBOFBBZFJIWWFzc1VNRlczM0owVmNMMjk4U2g4dV82SXZ6MHpLMThPOTJVR2pac3BFOHNrUkd0MlVySVdhN0t3WTcyVEZGS2FhNlRuVnpJZ1l1THM4MXVzTk5WUlhjWUYwYUlfZ3JzeWdsM2s0Q3dGUlNDRVdHbnhlSXp6cmN2TjhaZHRB0gHeAUFVX3lxTFBQaFJaUFpUY0pqVTlRb2tKTXBDOVV1Z2xRbHdEZDVpYmVHdjlSRV9CRlFXdkZ0SEpQam1qQ0hsdnJDWkpPRWc0ZnhyTHdVNXJRb3RxVlNRa0hicTJFZzRIQ0pFT2xjbGcyNTNrM1hrR2JCeC1vMVFOUG5wMEduMmtzb08yLXNVSFBBWEdZRHVtZGlYNWswemhNdFhKVUl5VWw0M0UyZExsWVlwZnpyWW9wSUdsU0gtSDFwMjlDU2xVQXVfMDdQZ1hhLWlDQlM5ekxYNHFtZGVkdFotWmd6dw?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOG9uRjduSmppajBYbzVWS05aTFVicHIyVVd4QlA0N3FRcnM4TEpoQW1ZR290TG5yd0JZT2dZd2lRWVhXTkVDeHBWSG1fdUxkVTBuZzdrTi10cjJqaUhHbFd4NnN1QUJLckZYZEtMV0NHNVI1VGtnXzkwM1hNVmNuMmRiR2w2RmtuWjVWVS1FckxQSjU1QUdnZGtYaEVOYTJxbzVheWRRR250REtOQ2tFdWR6eWFTbjVqdExNODZHZFllZTBFNTVlS016Y0tIMW5sOXBpdU5mc29fUC1ENFBQcg?oc=5",
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSGRhaHVYRThOSWhLVGxiOUxvbGN6RUVrYzA5VzdNUWJXc2hJX2Z0eUdIdWhzQk15RUNMWV92czliWHFib1NQWUh1UjdwXzgxTWp5ejlyRnZ5T2ROZWNOYlpneHhqQTRfcHoxQ1QxR3BQS0RGQ3gtREZGU2ZsRU41U2xxYnBKZTBYbklPQV9UN2pYQ2hKMU13RDBGOEpGMzVsbUFqZHIxNmNlYWlBZWJjaTBiMl9tOENuYjZTemMyb0pWOHdzNmJxN3kxVF9LUjcwOHkwbzF5eUVLbU3SAcYBQVVfeXFMUHJTcFVNV242ZmxybFNPdGlIaWNKOE9YNFdtYnBjWnU5WXBhUTc2X1kxb3BsdDBMVzRhTEt1RG9SeVh0enZHeXBQeFQzSDhUOUU4UVlYYjdpZDBvWUdhdWtGWmpqenlpYjVnRUl0MGhIYjJyb3ZTOXRVbTVnMjd1ODAwREMwckVsNU1rNUhINHRXaW9FVjI3YUJuQTNBM0RrNUN0ZklPeU16NHJmOVQ4VzNWSktLaVBQc3pKQU1uakFxTTRKR2J3?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZV9HelBFb19XU2NaSVk1bzBaeGFRUWxpQ0FBcUc3cThXd3lPbGJHMnpWVXJjSGliNWJMQXVOeGlZNmFjU0pQQW93NERZTzBiaXpHdTFCWU5fSVZBUHpPTllDaVRvZXJWS3dKX283U1FEaEhLSlpmem10aGFFMnRaLUo0SFUtVDNTYlBONGVfZ2xQVHRQSlZ0ckxPZlpqa1Zt?oc=5",
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZFdhWnFMMjh3TFlNSVR4bGN1OHFjTlk0VGJJTTVmQl9TV3NHRWZybWprdXVIV2cyeS13X3hsUWVBemZkS3pXQlV0U21GR1VEMl9OTmlibEk4UWREbGpRT190djJLNk5fX0NGbVBiUm0tNlBfZldhZ1hYR3lNdk5QcWxCR2x2SEppb3ZHOWhBU1NLM29jcVVDWEt5MV9MX2lobnRjdVdKcXhVRGEybkxuZUJVTzkxd2syUC04OHlXUVFGbFhsWjhldnNYY3NtbUR6eE1KRm9GckRBNlBF?oc=5",
+  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSlVNNWF2WjdDUm5Wb2x1a2IyRGZ6ZlhmSy0zckdGRDJGWmxxMnI5YUZwUl9JaU1YTHVzaWZiYXpDcmRxX2lQNUM3MjFYaS1hSmNVRFNVWDBLcV9udG50OWFIaWhuSXUwalhoelQ3c0tJMVNBUElvN1lyNTZNaGFMWTRoSHRHMV9aWlg0R2RJb2NUUXdDNWdKS2dGN3JSNGdJMi1iVzFmSDRqcGdmMldWcDJqX2xJX3lYOFNva19rSld3eG1MTElYUVhlbHcxODdzc0lOMWNUMDRhMFVYdXhmYXdaQjVxSW1GaEUzMjVLX1Y4SDZrM2xFY0dZSm5FZWs?oc=5",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTEtR1NaUEg4VVRnNENNWXFxNlhDVkpqTEZEVFhEWnMweXVHUkdNRGhxUmdVQjNPZ09zUm1MNHdQeVBkSnJ3RWRxdHRWOUhMNXczdDdzSmNvOU5HRDVVejRxMFFIN2VxZ1BQVkFwLUxjbVpQaHFDR1FEcnViSVBmVlVvTDdHOXl4MC12cW1oVUVvbnNlS0sxZHFnUUREWGptMkU5MjlYSWNsMVVNYklMXzc2eXFUdw?oc=5",
+  "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV2FBbUFya2l3U1gwanRYaU9RSmFNUUhpYXVqS1JtRlh5Ym5uRTR2dmNkU0s5Y3ozWE9LNmN6LXRlR3pRQWdNTHBrWVpGMnpvVkMtRF9QTFM1WXluREhYNlhabDBTa0xoZWlVbkNtOXFfanVwcTZrZ2ItVEtYbHpHbmY3LW5KYUhZRWJVQ2NtbFpuTWpXNFhsMVFEckZveWRIWUUyZTFibFdvN21jbXpVTjEzVjRvSUp1bExaZ0FHUmtkNFBwcC1KVEx6eEJHUTNIRmdjR1BVOVNUZjVVdk5tbDNmYzJhYWtObkxTSTZPSHE3Y0lvNDZjeXd0UTJMUdIBgwJBVV95cUxQRkNZTVZNcjUyVlNiemhhNE8xYUhrdElieXJsYkxkTTQ5N2hWQ2x0U1dlN0RKaGY1eU14ay1YWnVtZG9oN0lGaV9hMTBsSjVUTkhMRlRSaVo3eWxST0xtN29YYnhISkdZejk3d0xwb0dOV3ZLM2dFeXJKaXloWHFVQWZ4bTQwQmpDOUdCWU5kaXFRV1JaMjdULV9kbzNQakRRemtVdk9hVXp5SmNYeHlrTXVGd0IxSzNrc2RBOGI1UG9wNHVMbHFZeGx5d2xWYnBhT3psTW5xNkM1ODRDYWEwYjBPVTJ0RXc1Y3ZGVG5oUXcyR1RoQ3JIVnVsdFVRVVAyMmpn?oc=5",
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd0ktdW5xY040bUdpOG5YcWNlbWc0RlJ5UEVWUWFmQW9JSDNIQXlfSHZNSUlVSWR5Sng4aWtZOHp4cks4RVZOdkZNdEZHRlJwOFQzQ1V0dE1xdkRuT1ZuemhxcDBtdklfcU9PajFFR0t6VFl0T0JjTEctTWVBeTF5R09XRHlsU0JLM2NVdm44QUlNdEVvNUQtTjdETXN3MXRxSjhBeVBmSERHeWY5MFBxNUk2cF85VVpOaV9NVk92Rk4tY19FUFNKRkN0eFFQdWZ2UVRBZ2h2dGpXeHl4NWhrNm5jN25IZXMzTVFiNlZPSdIB2gFBVV95cUxPdjJqQzZObW1BUnctUFQxcTREamF5OTVOcnlNY09QaWp0RkZ0aXAxQXlRMmlaMlllakpWaGl3Z1RMUjhXVTgzbERCRGNtOHlWZ0hUakozREV3QmhHZUpFc0hiUzR4T3pWSkt4Q2RsdG40SDNscy1SRzl6akd1djJBTDRUdV8tdHBCNXZfNjRxcGp3QU5zMHNhNks3Wi1UN1RFSlRRaTZZRXBaS1VDMnM2S2x2RFluNWxkek9PRlNrUzJseXFycGtMRDFmMnF6b2hQVk9lQ2RTYkJ2UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeEprUUxpVTdsZE1hUkhaSk1mQU11R21DS09kZTJGaE4wSnVTREVob3cyNXB1MlRCbVFvcC0xNm11YTB5TzAxZlZIMDVhTGZiN2hxZ1N6a2cxM1B4ZDlzUGN0emNnZjFxUnRRNjlJQlIzaTRjSFNxcGhySHFTRjl1SERmT3hOOEoxM05pdWNJbEx2NlFVX2hvLWdtREh1SkwzcHdHcDVGUEJ6RmNscWY5VjZPbzNGc2hsOEE5U204dERFUlN0Y3l5dXZwRXpjd9IB0wFBVV95cUxPRU1ocGJhOEUwejdFUDJvcUVzZXJiRFhSTWZGZDFPSDVkUl9LTWJnd05XdFN0WXJfOU9fZE81dktzd2hMRnYwUWpDT3N2RlExaWlwak9DbDhfZ0szUzZCS3l6VnFQQnJfZTNrTms5bWFvN2c5U09vSXg3SmhaU01idllJWV9EODgxckZscklsS2ZlWmhUd3N6X2wxTlR4aWVfeVFYY25SU0tpV3pGbjV3UTBsSF9PSS1kTktaQ1FKRkFremk1MF9HbmdTWHVhdTlWbUlv?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnFURFpOaXpyUDhhcHVSdUpORURqTzdBU2tQWl9fcHN4YldnWTBJREl5SzRrVmFNZ1VVYlowSC1iNnlhUWRFc2RmVFpYZTltbmJ2dGt6RGFuWF9CV0RKcW1iMDg0WjNMNmJXakV1WVJzYy1JMUQ3V2hKT1VVMWlDcUpqSkpWNWhYR1M4a2hKcmp2MjU1M3k0S3VDWDdLeU1uUjVlZ3R4a2lEdW1CVjZyS01ZaWRlcThhWlRwTl9PU2lBUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbGVKRkI0VEpnLXRhUjlkZUpDLUJLckFZdnVlbjl5UDF3bVRISHNKN29Nc0VIQ2QyMXdSNVVXRThIQndBTWpEVmJNb1RoNTJmS3JLeFBQMFdyS0lCajNpMkZZUTlOUWl4QXVPS05nNmViVHp6a1dIaGJoSmlUS2R2d1NPWFdXTlpqaEpKQXN4UG9LQWxKYnRBeEZUX2VBZmlvNG9LTWtsaE83WDYzcTQ4dUNQMERKQUdFOHoxa2x1SkNLVWVpam1SZGtkazktUWU2MGlIcEM4cGtxS2NlSEtmY0pJeUxveGVHR1ZBLTEteFZQSzB1Mk5mUEg0VDZqd1ZmN0ttbTRnVWt3QnVi?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFFnZzhuYkpSU09LNm1STG01WXFhbVVGSWREOG9wem40N05KaWN1bHdPdGdNT1VTcTVxVWtLSkNZYjU4a3VVRkJ3ODN3ZG9BeXBMN1ZRVWJoS3JZZGNBREN2UTduUV9iWlJhYWFrUkIyeTd2cWRfV2pacWQ2eU03c0RXSjQ0ZlNmOGVEMFBTRnZ5R01qLUNJaWVGVUJQUDN2WkE2eEVGOGhodXpqYm4wYW5tZ0c?oc=5",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVy1Gel82V2JpVG5MQmdCQzU0SDFDclpLMFpwX3EzVDVBTkJUREtyZWZqLW92bzQ3dktOZVo4b1NvV09MUGFSUWQzWVRiNndYZE9xV0R3VXlNYWRseUt6UU41ZVdDbmM2REo5M2FsNWM5ejhqSG4tZS1hN2JGSkVsZ19hbjZjV1piRnhyZFlzZG1fMjZUYjRHbw?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajBkN21Rci0xcGtMbHZJVEg0QnRYZXpfZG9mTUlEUlY1aE84LUdkNVQzNjZwLTk3bXBid2RILWRLWk9xSUFlY1RqazZaREVqZ01tV3ZHSk9NV3dpdTE3cndNMFlmX3k2UFNnbHd2cEtOVWpiUEJrVDVJVTFGN1MtMXpTUlEyOHpWM0hlVjg5Z1pIOFk1MzVmTmQwbVlYaUJmaUQ1T1ZLdEdYNGNoczUyazRxYk9WZ1QtQ0tHN3JLUUVpZw?oc=5",
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSWxNTVBLdXhMVWRyRzE3NEdkd2JvRzJJNjNxbkpNb09BY0FQeFVSTDBrdm9vVFAya2JzR2JQaFRaN2JXTEdodkVRRWU2WkJDVnZCNm5Jcm9qUExUNC1MTmM4Zll0Q3ZhM2NGM0RGeFJnNUtYcDdUS2hOSTFxUjI3WU1yc1BIQ2t4aXdTb2FSdEVDYm5DVF9BU1BkcHBYNTl5MDNON3k5UU1oZV82WktIYTJ4cmtJVFRYbW1oYU9uN0tBRmI0aWJhcndwal96Q3pkOGlzb0Y4dllUdjA1OGJKcmFMa0NEVXJFc21XaVJR0gHzAUFVX3lxTE9EX0JwbV95VmNnWmpsMy1PNlJtRTgxS3l2U2ZZX1BleW1WTDVEdW04R041b3RmbGpucWQ2N2cxWnowcENnbGhFUHZBV1p4MGFpR3hyTTM1ajIxQ3NoQjZQWkUxSkJQQmU5ZEdrdDNidmIxNDY1ZDhKcHVCN3plT2FsWXBGdmVhNURfdTJ3LWg5SHZ2MnpVSkhaR3BuQm9sOUU2QU5IQXU0Rkh3U3lQdmdrYWRmdkZ2UmZ3RS1UdmtfVTdoVGE2YUZSMVFVMjd1VUFiQUt5cEFYUkRZSzl3S2RqaUY2b3U3NmF4cnZjclgxQnBsZw?oc=5"
+ ]
+}
