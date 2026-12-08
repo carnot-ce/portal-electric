@@ -23,6 +23,18 @@ def normalitza(t):
     return t.lower()
 
 
+LIMIT_ISSUE = 60000  # GitHub no accepta cossos d'issue de més de 65.536 caràcters
+
+
+def retalla(text, limit=LIMIT_ISSUE):
+    """Escurça l'informe perquè càpiga en una issue, tallant per línies."""
+    if len(text) <= limit:
+        return text
+    nota = "\n\n> L'informe era massa llarg per a una issue i s'ha escurçat. La llista completa és a data/ del repositori.\n"
+    tall = text[: limit - len(nota)].rsplit("\n", 1)[0]
+    return tall + nota
+
+
 def obte(url, accept="application/json"):
     req = urllib.request.Request(url, headers={**UA, "Accept": accept})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -214,7 +226,7 @@ def main():
             linies.append(f"- [ ] **{dt.date.fromisoformat(t['data']):%d/%m}** · [{t['titol']}]({t['url']}) _({t['font']}{org})_")
     if errors:
         linies.append("\n> Avisos de fonts: " + "; ".join(errors))
-    open(a.informe, "w", encoding="utf-8").write("\n".join(linies) + "\n")
+    open(a.informe, "w", encoding="utf-8").write(retalla("\n".join(linies) + "\n"))
 
     sortida = os.environ.get("GITHUB_OUTPUT")
     if sortida:

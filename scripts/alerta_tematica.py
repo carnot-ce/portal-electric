@@ -14,6 +14,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import normativa as N  # reutilitza la descàrrega i el filtre del BOE
 
 ARREL = N.ARREL
+MAX_PER_CERCA = 8      # notícies com a màxim per cerca de Google News
+MAX_A_INFORME = 80     # elements com a màxim a l'informe de la issue
 
 
 def noticies(consulta, desde, errors):
@@ -25,7 +27,7 @@ def noticies(consulta, desde, errors):
         errors.append(f"Google News «{consulta}»: {e}")
         return []
     out = []
-    for it in arrel.findall(".//item"):
+    for it in arrel.findall(".//item")[:MAX_PER_CERCA]:
         titol = (it.findtext("title") or "").strip()
         enllac = (it.findtext("link") or "").strip()
         try:
@@ -73,7 +75,7 @@ def main():
             continue
         ids.add(t["id"]); titols.add(clau_t)
         novetats.append(t)
-    novetats.sort(key=lambda t: (t["tipus"] != "BOE", t["data"]), reverse=False)
+    novetats.sort(key=lambda t: t["data"], reverse=True)
 
     nou = {
         "actualitzat": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -88,8 +90,12 @@ def main():
 
     L = [f"Període revisat: **{desde:%d/%m/%Y} – {avui:%d/%m/%Y}** · {len(novetats)} novetats\n",
          f"Revisa si alguna canvia l'estat, la potència o l'ajut d'un projecte del panell «{cfg.get('panell', a.seccio)}».\n"]
+    llista = [t for t in novetats if t["tipus"] == "BOE"] + [t for t in novetats if t["tipus"] != "BOE"]
+    if len(llista) > MAX_A_INFORME:
+        L.append(f"_Se'n mostren les {MAX_A_INFORME} primeres (primer el BOE i després les notícies més recents); la resta queden marcades com a vistes._\n")
+        llista = llista[:MAX_A_INFORME]
     for tipus, nom in (("BOE", "Disposicions al BOE"), ("Notícia", "Notícies")):
-        grup = [t for t in novetats if t["tipus"] == tipus]
+        grup = [t for t in llista if t["tipus"] == tipus]
         if not grup:
             continue
         L.append(f"\n### {nom}\n")
@@ -97,7 +103,7 @@ def main():
             L.append(f"- [ ] **{dt.date.fromisoformat(t['data']):%d/%m}** · [{t['titol']}]({t['url']}) _({t['font']})_")
     if errors:
         L.append("\n> Avisos de fonts: " + "; ".join(errors[:10]))
-    open(a.informe, "w", encoding="utf-8").write("\n".join(L) + "\n")
+    open(a.informe, "w", encoding="utf-8").write(N.retalla("\n".join(L) + "\n"))
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a") as fh:
