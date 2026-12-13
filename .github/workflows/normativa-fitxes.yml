@@ -1,0 +1,32 @@
+name: Fitxes noves de l'Observatori normatiu
+
+# Cada dilluns: afegeix a l'Observatori les disposicions d'energia publicades al BOE la darrera setmana.
+on:
+  schedule:
+    - cron: "35 7 * * 1"
+  workflow_dispatch:
+    inputs:
+      dies:
+        description: "Quants dies enrere s'ha de revisar el BOE"
+        default: "7"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dades-repositori
+  cancel-in-progress: false
+
+jobs:
+  actualitza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisa el BOE
+        run: python scripts/actualitza_normativa.py --dies "${{ github.event.inputs.dies || '7' }}"
+      - name: Desa els canvis
+        run: bash scripts/desa_canvis.sh "Observatori normatiu"

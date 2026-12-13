@@ -1,0 +1,115 @@
+{
+ "acer": {
+  "title": "Sample · Acer i hidrogen a Catalunya",
+  "description": "Projectes de Celsa i del Hub de Descarbonització sobre l'ús d'hidrogen i la captura de CO₂ a la siderúrgia, recollits a mà amb la font de cada fila.",
+  "updated": {
+   "at": "2026-12-07T20:21:36+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "base": {
+  "title": "Mapa base de províncies",
+  "description": "Contorns simplificats de les províncies de Catalunya, Aragó, Navarra i La Rioja (es-atlas, IGN) i dels països veïns (Natural Earth via world-atlas).",
+  "updated": {
+   "at": "2026-12-07T19:38:28+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  },
+  "fixed": true
+ },
+ "cavitats": {
+  "title": "Sample · Estudis i projectes de cavitats salines",
+  "description": "Estudis geològics i projectes d'emmagatzematge d'hidrogen en sal rellevants per a la zona, recollits a mà amb la font de cada fila.",
+  "updated": {
+   "at": "2026-12-07T20:21:36+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "ccu": {
+  "title": "Sample · Projectes de CO₂ a la zona",
+  "description": "Recopilació manual de projectes de reutilització, captura i emmagatzematge de CO₂ a Catalunya i l'Aragó, amb la font de cada fila; ubicacions aproximades per municipi.",
+  "updated": {
+   "at": "2026-12-07T20:05:24+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "durades": {
+  "title": "Sample · Durada, rendiment i cost de l'emmagatzematge",
+  "description": "Comparació manual de bateries de liti, aire comprimit, bombeig hidràulic i hidrogen (dipòsits i cavitats salines): hores de descàrrega, rendiment d'anada i tornada i cost orientatiu per kWh, a partir de PNNL (2022) i BNEF (2025).",
+  "updated": {
+   "at": "2026-12-08T02:00:00+01:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "electrolitzadors": {
+  "title": "Sample · Electrolitzadors per tecnologia a la zona",
+  "description": "Recopilació manual de projectes, fabricació i recerca de cada tecnologia a Catalunya i l'Ebre, amb la font de cada fila; quan la font no diu la tecnologia, s'indica la del fabricant.",
+  "updated": {
+   "at": "2026-12-07T20:21:36+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "infraestructura": {
+  "title": "Sample · Xarxa troncal d'hidrogen i BarMar",
+  "description": "Trams de la xarxa troncal prevista d'Enagás per comunitat, BarMar i xarxa confinada de Tarragona, amb km i estat; els traçats del mapa són esquemàtics, dibuixats a mà.",
+  "updated": {
+   "at": "2026-12-07T19:38:28+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "nuclear": {
+  "title": "Sample · Calendari nuclear i normes de l'hidrogen baix en carboni",
+  "description": "Dates de tancament d'Almaraz, Ascó i Vandellòs i fites de l'acte delegat europeu, recollides a mà de premsa i del Parlament Europeu.",
+  "updated": {
+   "at": "2026-12-07T20:21:36+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "projectes": {
+  "title": "Sample · Projectes d'hidrogen de Catalunya i l'Ebre",
+  "description": "Recopilació manual de projectes amb promotor, ubicació, MW, t/any, ajut, fase i font de cada fila; quan dues fonts discrepen es prenen les xifres de la resolució oficial.",
+  "updated": {
+   "at": "2026-12-07T19:38:28+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "referencies": {
+  "title": "Sample · Objectius i xifres de context",
+  "description": "Objectiu d'electròlisi del PNIEC, totals de les valls d'hidrogen, Corredor de l'Ebre i xarxa troncal, recollits a mà de fonts oficials i d'Enagás.",
+  "updated": {
+   "at": "2026-12-07T19:38:28+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "skids": {
+  "title": "Sample · Unitats pilot del Hub de Descarbonització",
+  "description": "Tecnologia, capacitat i indústria objectiu de les quatre unitats pilot, transcrites de la presentació d'Eurecat aportada per l'usuari.",
+  "updated": {
+   "at": "2026-12-07T20:05:24+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "subhastes": {
+  "title": "Sample · Subhastes del Banc Europeu de l'Hidrogen",
+  "description": "MW i milions adjudicats i signats i rang de primes €/kg de les tres subhastes europees, recollits a mà de HydroNews i H2UB.",
+  "updated": {
+   "at": "2026-12-07T19:38:28+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "tecnologies": {
+  "title": "Tecnologies d'electròlisi",
+  "description": "Rendiment, maduresa (TRL), quota de fabricació mundial i temperatura de cada tecnologia, segons l'Observatori Tecnològic de l'Hidrogen d'Enagás (desembre del 2025).",
+  "updated": {
+   "at": "2026-12-07T20:21:36+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "vectors": {
+  "title": "Molècules vectors de l'hidrogen",
+  "description": "Densitat energètica de cada vector (Wikipedia) i H₂ i CO₂ per tona calculats per estequiometria amb el codi adjunt.",
+  "updated": {
+   "at": "2026-12-07T20:05:24+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ }
+}

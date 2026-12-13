@@ -1,0 +1,185 @@
+{
+ "actualitzacio": {
+  "title": "Estat d'actualització de les fonts",
+  "description": "Per a cada font: període que cobreixen les dades, freqüència de revisió, darrera revisió, darrer canvi i propera revisió. L'escriu la tasca programada mensual.",
+  "updated": {
+   "at": "2026-12-13T22:04:00+01:00",
+   "by": "Tasca programada horària"
+  }
+ },
+ "centrals": {
+  "title": "Centrals de generació",
+  "description": "Centrals de Catalunya de l'inventari obert powerplantmatching (PyPSA), amb tecnologia, potència, any d'alta i municipi on cauen les coordenades.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "comarques_geo": {
+  "title": "Límits de les comarques",
+  "description": "Contorn de les 43 comarques, obtingut unint els límits municipals d'es-atlas segons la taula de codis de municipi i comarca d'Idescat.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "electricitat": {
+  "title": "Generació elèctrica per tecnologia, 2010–2024",
+  "description": "Producció bruta d'electricitat a Catalunya (GWh), ICAEN via Idescat.",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "emm_diari": {
+  "title": "Bombeig hidràulic peninsular diari",
+  "description": "Turbinació, consum de bombeig i saldo d'emmagatzematge del sistema peninsular (MWh per dia), del balanç elèctric de l'API REData de Red Eléctrica. Red Eléctrica encara no hi separa les bateries.",
+  "updated": {
+   "at": "2026-12-08T01:50:00+01:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "final_font": {
+  "title": "Consum final per fonts, 1990–2023",
+  "description": "Consum d'energia final de Catalunya agrupat per font (ktep), sumant els sectors de la taula de l'ICAEN publicada per Idescat.",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "final_matrix": {
+  "title": "Consum final per sector i font",
+  "description": "Consum final (ktep) de cada sector per font i any, agrupat a partir de la taula de l'ICAEN publicada per Idescat.",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "final_sector": {
+  "title": "Consum final per sectors, 1990–2023",
+  "description": "Consum d'energia final de Catalunya per sector (ktep), ICAEN via Idescat.",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "gen_diaria": {
+  "title": "Generació peninsular diària per tecnologia",
+  "description": "Estructura de la generació diària del sistema peninsular (MWh) dels darrers dies validats, de l'API REData de Red Eléctrica; turbines, motors, residus i biocombustibles sumats a Altres.",
+  "updated": {
+   "at": "2026-12-06T00:06:00+01:00",
+   "by": "Tasca programada horària"
+  }
+ },
+ "infra_linies": {
+  "title": "Sample · Línies planificades i interconnexió",
+  "description": "Recopilació manual dels eixos de la Planificació 2030 i de la interconnexió amb França; traçats simplificats a mà.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "infra_punts": {
+  "title": "Sample · Subestacions noves, Planificació 2030 i hidrogen",
+  "description": "Recopilació manual de subestacions posades en servei després del 2018, de les de la Planificació 2030 i de projectes d'hidrogen, a partir de Red Eléctrica, BOE, Generalitat i premsa; coordenades aproximades.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "linies_transport": {
+  "title": "Línies de transport de 400 i 220 kV",
+  "description": "Traçats de la xarxa de transport dins i al voltant de Catalunya, de l'extracte GridKit del mapa d'ENTSO-E distribuït amb PyPSA-Eur v0.8.0.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "mensual": {
+  "title": "Indicadors energètics mensuals de Catalunya",
+  "description": "Sèrie mensual de l'ICAEN (dades obertes de la Generalitat, conjunt j7xc-3kfh): producció elèctrica del règim ordinari per tecnologia, règim especial, saldo i demanda (GWh), consum elèctric per sectors fins al maig del 2021, demanda de gas natural (GWh) i carburants (milers de tones).",
+  "updated": {
+   "at": "2026-12-03T14:20:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "mix2025": {
+  "title": "Estructura de la generació elèctrica 2025",
+  "description": "Percentatge de cada tecnologia en la generació de Catalunya el 2025, incloent-hi l'autoconsum, segons Red Eléctrica.",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "municipis": {
+  "title": "Límits municipals",
+  "description": "Contorn simplificat dels municipis de Catalunya (es-atlas, TopoJSON a partir de l'IGN) amb la comarca segons Idescat. Tres municipis molt petits no tenen forma en aquesta resolució.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "primaria": {
+  "title": "Energia primària per fonts, 1990–2023",
+  "description": "Consum d'energia primària de Catalunya per font (ktep), ICAEN via Idescat; les tres solars sumades.",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "renovables": {
+  "title": "Parcs eòlics i plantes fotovoltaiques",
+  "description": "Projectes eòlics i fotovoltaics de terra en servei, autoritzats, en tràmit o descartats, per municipi i comarca. Dades obertes de la Generalitat (conjunts dh5g-4nit i ggx8-jkp4), estats agrupats; coordenades del centre del municipi.",
+  "updated": {
+   "at": "2026-12-03T13:45:00+01:00",
+   "by": "Tasca programada mensual"
+  }
+ },
+ "subestacions": {
+  "title": "Subestacions de transport",
+  "description": "Subestacions de 400 i 220 kV de l'extracte GridKit del mapa d'ENTSO-E (PyPSA-Eur v0.8.0), amb el municipi on se situen.",
+  "updated": {
+   "at": "2026-12-03T13:20:00+01:00",
+   "by": "Claude"
+  },
+  "fixed": true
+ },
+ "temps_real": {
+  "title": "Demanda peninsular en temps real",
+  "description": "Demanda real, prevista i programada del sistema elèctric peninsular (MW, valors horaris del dia), de l'API REData de Red Eléctrica.",
+  "updated": {
+   "at": "2026-12-13T22:04:00+01:00",
+   "by": "Tasca programada horària"
+  }
+ },
+ "xarxa": {
+  "title": "Xarxa de transport en xifres",
+  "description": "Demanda 2025, quilòmetres de línia, posicions, transformació i emmagatzematge (Red Eléctrica) i objectius de la Planificació 2030 per a Catalunya (MITECO).",
+  "updated": {
+   "at": "2026-12-03T12:40:00+01:00",
+   "by": "Claude"
+  }
+ },
+ "emm_xifres": {
+  "title": "Sample · Xifres d'emmagatzematge",
+  "description": "Xifres agregades d'emmagatzematge a Catalunya, l'Aragó i Espanya (MW autoritzats i en tràmit, permisos d'accés, objectius), recollides a mà de la Generalitat, Red Eléctrica, el MITECO i la premsa, amb la data i la font de cada xifra.",
+  "updated": {
+   "at": "2026-12-08T01:10:00+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ },
+ "emmagatzematge": {
+  "title": "Sample · Emmagatzematge: bombeig hidràulic i bateries",
+  "description": "Recull manual de centrals de bombeig i projectes de bateries de Catalunya i la vall de l'Ebre (Aragó), amb estat, MW, promotor, coordenades aproximades i la font de cada fila. No és exhaustiu: la Generalitat no publica el llistat dels més de 150 projectes de bateries en tràmit.",
+  "updated": {
+   "at": "2026-12-08T01:10:00+00:00",
+   "by": "Claude, a petició d'Adolf Iglesias"
+  }
+ }
+}
