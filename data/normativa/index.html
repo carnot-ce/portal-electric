@@ -1,0 +1,326 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Observatori normatiu elèctric · Portal Elèctric</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: capçalera tipus "bus de barres", tira d'alarma, filtres enganxosos, fitxes en una columna */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#16212c; --muted:#5b6876; --line:#d9dfe6;
+  --accent:#c2551d; --accent-soft:#f7e6dc;
+  --ue:#2f4fb3; --ue-soft:#e4e9fa; --es:#a8303d; --es-soft:#f7e2e4; --cat:#9a6a00; --cat-soft:#fbf0d2;
+  --ok:#1f7a4c; --warn:#a36200; --off:#7a828c;
+  --f-display:"Archivo",system-ui,sans-serif; --f-body:"IBM Plex Sans",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f151b; --surface:#17202a; --ink:#e6ebf0; --muted:#9aa7b4; --line:#2a3642;
+  --accent:#f08a4b; --accent-soft:#3a2418;
+  --ue:#8fa7ff; --ue-soft:#1c2650; --es:#f2818c; --es-soft:#43191e; --cat:#f0c14b; --cat-soft:#3b2e0c;
+  --ok:#5fd19a; --warn:#f0b34b; --off:#8a939c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f151b; --surface:#17202a; --ink:#e6ebf0; --muted:#9aa7b4; --line:#2a3642;
+  --accent:#f08a4b; --accent-soft:#3a2418;
+  --ue:#8fa7ff; --ue-soft:#1c2650; --es:#f2818c; --es-soft:#43191e; --cat:#f0c14b; --cat-soft:#3b2e0c;
+  --ok:#5fd19a; --warn:#f0b34b; --off:#8a939c; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;flex-direction:column;gap:6px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--f-display);font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0;text-wrap:balance}
+.lede{color:var(--muted);margin:0;max-width:62ch}
+.bus{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--ink);margin-top:8px}
+.bus div{padding:8px 10px 0;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.bus div:first-child{border-left:0;padding-left:0}
+.bus b{font-family:var(--f-display);font-size:24px;font-variant-numeric:tabular-nums}
+.bus span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.alarm{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.alarm h2{font-family:var(--f-display);font-size:16px;margin:0;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.alarm h2 small{font-family:var(--f-mono);font-weight:400;font-size:12px;color:var(--muted)}
+.alarm p{margin:0;color:var(--muted);font-size:14px}
+.newlist{display:flex;flex-direction:column;gap:6px;margin:0;padding:8px 10px;list-style:none;height:180px;overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:5px;background:var(--bg)}
+.newlist:empty{display:none}
+.newlist li{display:flex;gap:8px;align-items:baseline;font-size:14px}
+.newlist button.link{background:none;border:0;padding:0;color:var(--ink);text-align:left;font:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.search{width:100%;box-sizing:border-box;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:500 13px var(--f-body);padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select{font:inherit;font-size:13px;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);min-width:0;flex:1 1 140px}
+.count{font-size:13px;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card.flash{outline:2px solid var(--accent)}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px}
+.amb{font:600 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:3px}
+.amb.UE{background:var(--ue-soft);color:var(--ue)} .amb.Estat{background:var(--es-soft);color:var(--es)} .amb.Catalunya{background:var(--cat-soft);color:var(--cat)}
+.rang{color:var(--muted)}
+.date{font-family:var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.estat{margin-left:auto;font-weight:600;display:inline-flex;align-items:center;gap:5px}
+.estat::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.e-Vigent{color:var(--ok)} .e-Modificada{color:var(--ok)} .e-Derogada{color:var(--off)} .e-tram{color:var(--warn)}
+.card h3{font-family:var(--f-display);font-weight:700;font-size:16.5px;line-height:1.3;margin:0;text-wrap:balance}
+.card p{margin:0;font-size:14px}
+.rel{font-size:13px;color:var(--muted);border-left:2px solid var(--line);padding-left:10px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:12px;padding:2px 8px;border-radius:3px;background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.tag.f{border-style:dashed}
+.foot{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.foot a{color:var(--accent);font-weight:600;font-size:14px;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.new{font:600 11px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);background:var(--accent-soft);padding:2px 7px;border-radius:3px}
+.ref{background:none;border:0;padding:0;font:inherit;color:var(--accent);cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+.backrefs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
+.backrefs .ref{font:500 12px var(--f-body);text-decoration:none;border:1px solid var(--line);border-radius:3px;padding:2px 8px;background:var(--bg)}
+.toplink a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}.toplink a:hover{color:var(--ink)}
+.goback{position:fixed;z-index:30;right:max(16px,calc(env(safe-area-inset-right,0px) + 16px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 16px;font:600 13px var(--f-body);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sources{border-top:3px solid var(--ink);padding-top:12px;display:flex;flex-direction:column;gap:12px}
+.sources h2{font-family:var(--f-display);font-size:18px;margin:0}
+.sources p{margin:0;font-size:13px;color:var(--muted)}
+.srcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.srcgrid h3{font:600 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:var(--muted)}
+.srcgrid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.srcgrid a{color:var(--accent);text-decoration:none;font-size:14px}
+.srcgrid a:hover{text-decoration:underline}
+.srcgrid small{display:block;color:var(--muted);font-size:12px}
+.btn{font:500 13px var(--f-body);padding:5px 10px;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{color:var(--muted);padding:24px 0;text-align:center}
+.note{font-size:12px;color:var(--muted)}
+.row:has(.ms){position:relative}
+.ms{position:static;flex:1 1 150px;min-width:0}
+.ms summary{list-style:none;cursor:pointer;font-size:13px;padding:7px 28px 7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative}
+.ms summary::-webkit-details-marker{display:none}
+.ms summary::after{content:"";position:absolute;right:11px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:translateY(-70%) rotate(45deg)}
+.ms[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.ms.on summary{border-color:var(--ink);font-weight:600}
+.ms summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ms .panel{position:absolute;z-index:20;top:calc(100% + 4px);left:0;right:0;box-sizing:border-box;max-height:300px;overflow-y:auto;overscroll-behavior:contain;background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.14);padding:6px}
+.ms label{display:flex;gap:8px;align-items:center;font-size:13px;padding:6px 8px;border-radius:4px;cursor:pointer}
+.ms label:hover{background:var(--bg)}
+.ms input{accent-color:var(--accent);margin:0;flex:none}
+.ms .cnt{margin-left:auto;padding-left:10px;font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.ms .clr{width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;color:var(--accent);font:500 12px var(--f-body);padding:8px 8px 4px;cursor:pointer;margin-top:4px}
+.countrow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.reset{border:0;background:none;color:var(--accent);font:500 13px var(--f-body);cursor:pointer;padding:0}
+@media (max-width:480px){.estat{margin-left:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <nav class="toplink"><a href="../">← Portal Elèctric</a></nav>
+  <header>
+    <div class="eyebrow">UE · Estat · Catalunya</div>
+    <h1>Observatori normatiu elèctric</h1>
+    <p class="lede">Normes del sistema elèctric i energètic: generació, transport (Redeia/REE), distribució, comercialització, autoconsum, comunitats, nuclear, renovables, gas i hidrogen. Una tasca setmanal de GitHub Actions hi afegeix les novetats del BOE i dels diaris oficials.</p>
+    <div class="bus" aria-label="Resum">
+      <div><b id="nTotal">–</b><span>Normes</span></div>
+      <div><b id="nNoves">–</b><span>Per revisar</span></div>
+      <div><b id="nTram">–</b><span>En tramitació</span></div>
+    </div>
+  </header>
+
+  <section class="alarm" aria-labelledby="alarmTitle">
+    <h2 id="alarmTitle">Recull de novetats <small id="alarmDate">carregant…</small></h2>
+    <p id="alarmText">Les novetats de cada setmana apareixeran aquí.</p>
+    <ul class="newlist" id="newList"></ul>
+  </section>
+
+
+
+  <section class="filters" aria-label="Filtres">
+    <input id="q" class="search" type="search" placeholder="Cerca: autoconsum, PO 7.4, 2019/944, Almaraz…" autocomplete="off">
+    <div class="row" id="ambits" role="group" aria-label="Àmbit"></div>
+    <div class="row">
+      <details class="ms" data-key="subsectors" data-label="Subsector"><summary></summary><div class="panel"></div></details>
+      <details class="ms" data-key="fonts" data-label="Font d'energia"><summary></summary><div class="panel"></div></details>
+      <details class="ms" data-key="rang" data-label="Rang"><summary></summary><div class="panel"></div></details>
+      <details class="ms" data-key="estat" data-label="Estat"><summary></summary><div class="panel"></div></details>
+    </div>
+    <div class="countrow"><div class="count" id="count"></div><button class="reset" id="reset" hidden>Neteja els filtres</button></div>
+  </section>
+
+  <section class="list" id="list"><div class="empty" id="loading">Carregant les normes…</div></section>
+
+  <section class="sources" aria-labelledby="srcT">
+    <h2 id="srcT">Fonts consultades</h2>
+    <p>Portals oficials on es verifiquen les fitxes. La tasca setmanal revisa el BOE i els feeds configurats.</p>
+    <div class="srcgrid">
+      <div><h3>Unió Europea</h3><ul><li><a href="https://eur-lex.europa.eu/oj/direct-access.html" target="_blank" rel="noopener">EUR-Lex · DOUE ↗</a><small>Directives, reglaments i codis de xarxa</small></li><li><a href="https://energy.ec.europa.eu/" target="_blank" rel="noopener">Comissió Europea · Energia ↗</a><small>Propostes legislatives i paquets</small></li><li><a href="https://www.consilium.europa.eu/en/press/press-releases/" target="_blank" rel="noopener">Consell de la UE ↗</a><small>Acords provisionals i adopcions</small></li><li><a href="https://www.acer.europa.eu/" target="_blank" rel="noopener">ACER ↗</a><small>Codis de xarxa i metodologies</small></li><li><a href="https://www.entsoe.eu/network_codes/" target="_blank" rel="noopener">ENTSO-E ↗</a><small>Codis de xarxa europeus</small></li></ul></div>
+      <div><h3>Estat</h3><ul><li><a href="https://www.boe.es/diario_boe/" target="_blank" rel="noopener">BOE · Sumari diari ↗</a><small>Disposicions generals i resolucions</small></li><li><a href="https://www.boe.es/buscar/legislacion.php" target="_blank" rel="noopener">BOE · Legislació consolidada ↗</a><small>Textos vigents i versions anteriors</small></li><li><a href="https://www.miteco.gob.es/es/energia/estrategia-normativa/planificacion/planificacion-electrica.html" target="_blank" rel="noopener">MITECO · Planificació elèctrica ↗</a><small>Planificació de la xarxa de transport</small></li><li><a href="https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia" target="_blank" rel="noopener">CNMC · Circulars d'energia ↗</a><small>Peatges, retribució, accés i connexió</small></li><li><a href="https://www.cnmc.es/sectores-que-regulamos/energia/resoluciones-de-desarrollo-de-circulares-rdc" target="_blank" rel="noopener">CNMC · Resolucions de desenvolupament ↗</a><small>Especificacions de detall</small></li><li><a href="https://www.ree.es/es/sala-de-prensa" target="_blank" rel="noopener">Redeia · REE ↗</a><small>Operació del sistema, subestacions</small></li><li><a href="https://www.omie.es/" target="_blank" rel="noopener">OMIE ↗</a><small>Regles del mercat diari i intradiari</small></li><li><a href="https://www.csn.es/" target="_blank" rel="noopener">CSN ↗</a><small>Seguretat nuclear</small></li><li><a href="https://www.congreso.es/" target="_blank" rel="noopener">Congrés dels Diputats ↗</a><small>Convalidació de reials decrets llei</small></li></ul></div>
+      <div><h3>Catalunya</h3><ul><li><a href="https://dogc.gencat.cat/" target="_blank" rel="noopener">DOGC ↗</a><small>Decrets llei, decrets i ordres</small></li><li><a href="https://portaljuridic.gencat.cat/" target="_blank" rel="noopener">Portal Jurídic de Catalunya ↗</a><small>Textos consolidats</small></li><li><a href="https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/" target="_blank" rel="noopener">Govern obert · Normativa en tràmit ↗</a><small>PLATER i projectes de decret</small></li><li><a href="https://icaen.gencat.cat/" target="_blank" rel="noopener">ICAEN ↗</a><small>PROENCAT i estratègia energètica</small></li><li><a href="https://www.parlament.cat/" target="_blank" rel="noopener">Parlament de Catalunya ↗</a><small>Convalidació de decrets llei</small></li></ul></div>
+    </div>
+  </section>
+  <p class="note">© Adolf M. Iglesias i Estradé · <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank" style="color:inherit">CC BY-ND 4.0</a>. Resum orientatiu, no és assessorament jurídic. Consulteu sempre el text consolidat oficial (BOE, EUR-Lex, Portal Jurídic de Catalunya).</p>
+</div>
+
+<button class="goback" id="goback" hidden></button>
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  let all=[], canWrite=true;
+  const sel={ambit:new Set(),subsectors:new Set(),fonts:new Set(),rang:new Set(),estat:new Set()};
+  const MS=[...document.querySelectorAll(".ms")];
+  const AMB=["Tots","UE","Estat","Catalunya"];
+  const fmt=d=>{if(!d)return"";const[y,m,dd]=d.split("-");return dd+"/"+m+"/"+y;};
+  const isTram=e=>e==="En tramitació"||e==="En revisió";
+
+  function syncAmbits(){[...$("ambits").children].forEach(c=>{const a=c.textContent;c.setAttribute("aria-pressed",a==="Tots"?sel.ambit.size===0:sel.ambit.has(a));});}
+  AMB.forEach(a=>{const b=document.createElement("button");b.className="chip";b.textContent=a;b.onclick=()=>{if(a==="Tots")sel.ambit.clear();else if(sel.ambit.has(a))sel.ambit.delete(a);else sel.ambit.add(a);if(sel.ambit.size===3)sel.ambit.clear();syncAmbits();render();};$("ambits").appendChild(b);});
+  syncAmbits();
+  $("q").addEventListener("input",render);
+  // --- referències entre normes ---
+  const KRX="Reial decret llei|Reial decret legislatiu|Reial decret|RDLeg|RDL|RD|Decret llei|DL|Directiva|Dir\\.|Reglament|Reg\\.|Llei|Circular|Orden [A-Z]{3}|Ordre [A-Z]{3}";
+  const ALIAS=[["Planificació Horitzó 2030","es-planif-2030"],["Planificació 2030","es-planif-2030"],["Pla 2021-2026","es-planif-2021-2026"],["PLATER","cat-plater"],["PROENCAT 2050","cat-proencat-2050"],["PROENCAT","cat-proencat-2050"],["PNIEC","es-pniec"],["RED III","ue-dir-2023-2413"],["PO 7.4","ree-po-7-4"],["Paquet europeu de xarxes","ue-paquet-xarxes"]];
+  const ABBR={rdl:"RDL",rdleg:"RDLeg",rd:"RD",dl:"DL",dir:"Dir.",reg:"Reg.",l:"Llei",circ:"Circular",o:"Orden TED/"};
+  const escRx=x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  const RX=new RegExp("("+ALIAS.map(a=>escRx(a[0])).join("|")+")|\\b("+KRX+")\\s*(?:\\((?:UE|CE)\\)\\s*)?\\/?((?:\\d{1,4}\\s+a\\s+)?\\d{1,4}\\/\\d{2,4})((?:(?:\\s*,\\s*|\\s+i\\s+)\\d{1,4}\\/\\d{2,4})*)","g");
+  const TOK=/(\d{1,4})\s+a\s+(\d{1,4})\/(\d{2,4})|(\d{1,4})\/(\d{2,4})/g;
+  function kindOf(t){t=t.toLowerCase();if(/^(reial decret llei|rdl$)/.test(t))return"rdl";if(/^(reial decret legislatiu|rdleg)/.test(t))return"rdleg";if(/^(reial decret|rd$)/.test(t))return"rd";if(/^(decret llei|dl$)/.test(t))return"dl";if(/^dir/.test(t))return"dir";if(/^reg/.test(t))return"reg";if(/^llei/.test(t))return"l";if(/^circular/.test(t))return"circ";if(/^ord/.test(t))return"o";return null;}
+  let IDX={}, BACK={}, LABEL={};
+  function tokens(str){ // [{text, key|null, id|null}]
+    const out=[];let last=0;RX.lastIndex=0;let m;
+    while((m=RX.exec(str))){
+      if(m.index>last)out.push({text:str.slice(last,m.index)});
+      if(m[1]){const a=ALIAS.find(x=>x[0]===m[1]);out.push({text:m[1],id:a&&a[1]});}
+      else{
+        const k=kindOf(m[2]),whole=m[0];let p=0;TOK.lastIndex=0;let t;
+        while((t=TOK.exec(whole))){
+          if(t.index>p)out.push({text:whole.slice(p,t.index)});
+          if(t[1]){out.push({text:t[1],key:k+":"+t[1]+"/"+t[3]});out.push({text:t[0].slice(t[1].length,t[0].length-(t[2]+"/"+t[3]).length)});out.push({text:t[2]+"/"+t[3],key:k+":"+t[2]+"/"+t[3]});
+            for(let x=+t[1]+1;x<+t[2];x++)out.push({text:"",key:k+":"+x+"/"+t[3],hidden:true});}
+          else out.push({text:t[0],key:k+":"+t[4]+"/"+t[5]});
+          p=t.index+t[0].length;
+        }
+        if(p<whole.length)out.push({text:whole.slice(p)});
+      }
+      last=m.index+m[0].length;
+    }
+    if(last<str.length)out.push({text:str.slice(last)});
+    out.forEach(o=>{if(o.key&&!o.id)o.id=IDX[o.key]||null;});
+    return out;
+  }
+  function buildIndex(){
+    IDX={};BACK={};LABEL={};
+    all.forEach(n=>{RX.lastIndex=0;const m=RX.exec(n.titol||"");
+      if(m&&m[2]&&m.index<3){TOK.lastIndex=0;const t=TOK.exec(m[0]);if(t&&t[4]){const k=kindOf(m[2])+":"+t[4]+"/"+t[5];if(!IDX[k])IDX[k]=n.id;LABEL[n.id]=(kindOf(m[2])==="o"?m[2].replace(/^Orden/,"Ordre")+"/":ABBR[kindOf(m[2])]+" ")+t[4]+"/"+t[5];}}
+      if(!LABEL[n.id]){const t=n.titol||"";LABEL[n.id]=t.length>42?t.slice(0,40)+"…":t;}});
+    all.forEach(n=>{if(!n.relacions)return;new Set(tokens(n.relacions).map(o=>o.id).filter(Boolean)).forEach(id=>{if(id!==n.id)(BACK[id]=BACK[id]||[]).push(n.id);});});
+  }
+  const stack=[];
+  function showBack(){const b=$("goback");if(!stack.length){b.hidden=true;return;}const id=stack[stack.length-1];b.textContent="← Torna a "+(LABEL[id]||"la norma anterior");b.hidden=false;}
+  function scrollToCard(id){requestAnimationFrame(()=>requestAnimationFrame(()=>centerCard(id)));}
+  function centerCard(id){const t=$("n-"+id);if(t){
+      const f=document.querySelector(".filters"),cs=getComputedStyle(f);
+      const stickTop=parseFloat(cs.top)||0, band=stickTop+f.offsetHeight;
+      const vh=window.visualViewport?window.visualViewport.height:window.innerHeight;
+      const avail=vh-band, h=t.offsetHeight;
+      const gap=h<avail-24?(avail-h)/2:12;
+      const y=t.getBoundingClientRect().top+window.scrollY-band-gap;
+      window.scrollTo({top:Math.max(0,y),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),2000);}}
+  function goTo(id,from){if(!all.some(n=>n.id===id))return;if(from)stack.push(from);if(stack.length>20)stack.shift();clearAll();scrollToCard(id);showBack();}
+  $("goback").onclick=()=>{const id=stack.pop();if(id){clearAll();scrollToCard(id);}showBack();};
+  function refLink(text,id,from){const b=el("button","ref",text);b.type="button";b.title="Ves a: "+((all.find(n=>n.id===id)||{}).titol||"");b.onclick=()=>goTo(id,from);return b;}
+  function relNode(n){
+    const d=el("div","rel");
+    tokens(n.relacions).forEach(o=>{if(o.hidden)return;if(o.id&&o.id!==n.id)d.appendChild(refLink(o.text,o.id,n.id));else d.appendChild(document.createTextNode(o.text));});
+    return d;
+  }
+
+  function clearAll(){Object.values(sel).forEach(x=>x.clear());$("q").value="";syncAmbits();MS.forEach(d=>buildMs(d));render();}
+  $("reset").onclick=clearAll;
+  MS.forEach(d=>d.addEventListener("toggle",()=>{if(d.open)MS.forEach(o=>{if(o!==d)o.open=false;});}));
+  document.addEventListener("click",e=>{MS.forEach(d=>{if(d.open&&!d.contains(e.target))d.open=false;});});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")MS.forEach(d=>{if(d.open){d.open=false;d.querySelector("summary").focus();}});});
+
+  function summaryText(d){const k=d.dataset.key,n=sel[k].size,l=d.dataset.label;d.classList.toggle("on",n>0);
+    d.querySelector("summary").textContent=n===0?l+": tots":n===1?[...sel[k]][0]:l+" ("+n+")";}
+  function buildMs(d){
+    const k=d.dataset.key,p=d.querySelector(".panel");p.textContent="";
+    let vals=uniq(k);if(k==="fonts")vals=vals.filter(x=>x!=="Totes");
+    [...sel[k]].forEach(v=>{if(!vals.includes(v))sel[k].delete(v);});
+    vals.forEach((v,i)=>{
+      const lab=el("label");const cb=document.createElement("input");cb.type="checkbox";cb.id="ms-"+k+"-"+i;cb.checked=sel[k].has(v);
+      cb.onchange=()=>{cb.checked?sel[k].add(v):sel[k].delete(v);summaryText(d);render();};
+      lab.appendChild(cb);lab.appendChild(document.createTextNode(v));
+      lab.appendChild(el("span","cnt",String(all.filter(n=>[].concat(n[k]||[]).includes(v)).length)));
+      p.appendChild(lab);
+    });
+    const c=el("button","clr","Desmarca-ho tot");c.type="button";c.onclick=()=>{sel[k].clear();buildMs(d);render();};p.appendChild(c);
+    summaryText(d);
+  }
+  function uniq(key){const s=new Set();all.forEach(n=>{const v=n[key];(Array.isArray(v)?v:[v]).forEach(x=>x&&s.add(String(x)));});return[...s].sort((a,b)=>a.localeCompare(b,"ca"));}
+
+  function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+
+  function card(n){
+    const c=el("article","card");c.id="n-"+n.id;
+    const m=el("div","meta");
+    m.appendChild(el("span","amb "+(["UE","Estat","Catalunya"].includes(n.ambit)?n.ambit:""),n.ambit));
+    m.appendChild(el("span","rang",n.rang||""));
+    m.appendChild(el("span","date",fmt(n.data)));
+    if(n.revisar)m.appendChild(el("span","new","Nova"));
+    const es=el("span","estat "+(isTram(n.estat)?"e-tram":"e-"+(n.estat||"").replace(/\s/g,"")),n.estat||"");
+    m.appendChild(es);c.appendChild(m);
+    c.appendChild(el("h3",null,n.titol||""));
+    if(n.resum)c.appendChild(el("p",null,n.resum));
+    if(n.relacions)c.appendChild(relNode(n));
+    const bk=BACK[n.id];
+    if(bk&&bk.length){const w=el("div","backrefs");w.appendChild(el("span",null,"Hi fan referència:"));bk.forEach(id=>w.appendChild(refLink(LABEL[id],id,n.id)));c.appendChild(w);}
+    const t=el("div","tags");
+    (n.subsectors||[]).forEach(s=>t.appendChild(el("span","tag",s)));
+    (n.fonts||[]).forEach(s=>t.appendChild(el("span","tag f",s)));
+    c.appendChild(t);
+    const f=el("div","foot");
+    if(typeof n.url==="string"&&n.url.startsWith("https://")){const a=el("a",null,"Text oficial ↗");a.href=n.url;a.target="_blank";a.rel="noopener";f.appendChild(a);}
+    if(n.revisar&&canWrite){const b=el("button","btn","Marcar com a revisada");b.onclick=()=>markReviewed(n.id,b);f.appendChild(b);}
+    if(f.children.length)c.appendChild(f);
+    return c;
+  }
+
+  function render(){
+    const q=$("q").value.trim().toLowerCase();
+    const any=(set,vals)=>set.size===0||vals.some(v=>set.has(v));
+    const res=all.filter(n=>{
+      if(sel.ambit.size&&!sel.ambit.has(n.ambit))return false;
+      if(!any(sel.subsectors,n.subsectors||[]))return false;
+      if(sel.fonts.size&&!(n.fonts||[]).includes("Totes")&&!any(sel.fonts,n.fonts||[]))return false;
+      if(!any(sel.rang,[n.rang]))return false;
+      if(!any(sel.estat,[n.estat]))return false;
+      if(q){const h=[n.titol,n.resum,n.relacions,n.rang,(n.subsectors||[]).join(" "),(n.fonts||[]).join(" ")].join(" ").toLowerCase();if(!h.includes(q))return false;}
+      return true;
+    }).sort((a,b)=>(b.data||"").localeCompare(a.data||""));
+    const L=$("list");L.textContent="";
+    if(!res.length){L.appendChild(el("div","empty",all.length?"Cap norma coincideix amb els filtres.":"Encara no hi ha normes. L'alarma setmanal i la càrrega inicial les afegiran aquí."));}
+    res.forEach(n=>L.appendChild(card(n)));
+    $("count").textContent=res.length+" de "+all.length+" normes";
+    $("reset").hidden=!(q||Object.values(sel).some(x=>x.size));
+    $("nTotal").textContent=all.length;
+    $("nNoves").textContent=all.filter(n=>n.revisar).length;
+    $("nTram").textContent=all.filter(n=>isTram(n.estat)).length;
+    const nl=$("newList");nl.textContent="";
+    all.filter(n=>n.revisar).sort((a,b)=>(b.data||"").localeCompare(a.data||"")).forEach(n=>{
+      const li=el("li");li.appendChild(el("span","amb "+n.ambit,n.ambit));
+      const b=el("button","link",n.titol);b.onclick=()=>{clearAll();scrollToCard(n.id);};
+      li.appendChild(b);nl.appendChild(li);
+    });
+  }
+
+  async function getJSON(u){const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}
+  (async()=>{
+    canWrite=false;
+    try{
+      const [normes,alarmes]=await Promise.all([getJSON("data/normes.json"),getJSON("data/alarmes.json").catch(()=>[])]);
+      all=normes;
+      buildIndex();
+      MS.forEach(d=>{const o=d.open;buildMs(d);d.open=o;});
+      render();
+      const d=[...alarmes].sort((a,b)=>(b.data||"").localeCompare(a.data||""))[0];
+      if(!d){$("alarmDate").textContent="cap encara";}
+      else{$("alarmDate").textContent=fmt(d.data)+(d.fonts?" · "+d.fonts:"");$("alarmText").textContent=d.resum||"";}
+    }catch(e){$("list").textContent="";$("list").appendChild(el("div","empty","No s'han pogut carregar les dades ("+(e&&e.message||"desconegut")+")."));$("alarmDate").textContent="no disponible";}
+  })();
+})();
+</script>
+
+</body></html>
