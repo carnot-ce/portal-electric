@@ -1,1 +1,1171 @@
-{"actualitzat": null, "novetats": 0, "errors": [], "historic": [], "vistos": []}
+{
+ "actualitzat": "2026-12-13T22:47:53+00:00",
+ "periode": [
+  "2026-12-07",
+  "2026-12-13"
+ ],
+ "novetats": 74,
+ "errors": [],
+ "historic": [
+  {
+   "id": "BOE-A-2026-25712",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Novasol Invest La Isla, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación La Isla», de 16,5 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «La Isla», de 157,5 MW de potencia instalada, en Alcalá de Guadaíra (Sevilla).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25712",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic",
+    "almacenamiento"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25713",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Octante, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Octante y sus infraestructuras de evacuación, en la provincia de Huesca.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25713",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25714",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Canopus, SL, de autorización administrativa previa de la instalación fotovoltaica Canopus, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25714",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25715",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Delta, de 14 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Delta, de 114,976 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba, Valluércanes y Cerezo de Río Tirón (Burgos).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25715",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25716",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa para el parque eólico Agrupación Maira Gamma, de 63 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con la instalación solar fotovoltaica FV Agrupación Maira Gamma, de 140,127 MW de potencia instalada, situado en Quintanilla San García, Vallarta de Bureba y Briviesca (Burgos).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25716",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25722",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+   "titol": "Resolución de 4 de diciembre de 2026, de la Dirección General del Tesoro y Política Financiera, por la que se disponen determinadas emisiones de Bonos y Obligaciones del Estado en el mes de diciembre de 2026 y se convocan las correspondientes subastas.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25722",
+   "claus": [
+    "subasta"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25738",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "UNIVERSIDADES",
+   "titol": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Graduado o Graduada en Ingeniería de la Energía/Bachelor in Energy Engineering.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25738",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25749",
+   "data": "2026-12-07",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "UNIVERSIDADES",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Universidad Europea de Canarias, por la que se publica la modificación del plan de Máster Universitario en Energías Renovables.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25749",
+   "claus": [
+    "energia",
+    "renovable"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25812",
+   "data": "2026-12-08",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25812",
+   "claus": [
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25815",
+   "data": "2026-12-08",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+   "titol": "Resolución de 27 de noviembre de 2026, de la Dirección General de Ordenación del Juego, por la que se publica la Adenda de prórroga al Convenio con la Comunidad Autónoma de Cantabria, para la interconexión automatizada de los correspondientes registros de interdicción de acceso al juego a través de una integración funcional y organizativa.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25815",
+   "claus": [
+    "interconexion"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25817",
+   "data": "2026-12-08",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "titol": "Resolución de 30 de noviembre de 2026, del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., por la que se publica el Convenio con la Comunidad de Madrid, para la realización de la fase de formación en empresa u organismo equiparado de los alumnos de los grados D y E de Formación Profesional.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25817",
+   "claus": [
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25822",
+   "data": "2026-12-08",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "CONSEJO DE SEGURIDAD NUCLEAR",
+   "titol": "Resolución de 30 de noviembre de 2026, del Consejo de Seguridad Nuclear, por la que se publica la Adenda de modificación y prórroga del Convenio con el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., Enusa Industrias Avanzadas, Universidad de Sevilla y Tecnatom, para el desarrollo del proyecto de I+D «Estudio de Técnicas Analíticas para la determinación de emisores alfa por espectrometría de masas y otros métodos de ensayo. Aplicación a la dosimetría de la exposición interna mediante bioensayos y a la vigilancia de área en el lugar de trabajo» (ALMAS).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25822",
+   "claus": [
+    "energetic",
+    "energetica",
+    "nuclear"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25903",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 5 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Maia, SL, de autorización administrativa previa de las modificaciones, autorización administrativa de construcción y declaración, en concreto, de utilidad pública para el parque eólico Maia, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25903",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25904",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa y declaración de impacto ambiental del módulo eólico «Almendrales II», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25904",
+   "claus": [
+    "energetic",
+    "energetica",
+    "renovable",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25905",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa y declaración de impacto ambiental del módulo eólico «Almendrales III», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25905",
+   "claus": [
+    "energetic",
+    "energetica",
+    "renovable",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25906",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Baten, SL, de autorización administrativa previa de la instalación fotovoltaica Baten, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25906",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25907",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energías Renovables de la Región de Murcia, SA, de autorización administrativa previa y autorización administrativa de construcción de la instalación solar fotovoltaica Almendros II, de 27,83 MW de potencia instalada, para su hibridación con el parque eólico existente Almendros II, de 28 MW, y de su infraestructura de evacuación, en la provincia de Murcia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25907",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "renovable"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25908",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se acepta el desistimiento formulado por Iberdrola Renovables Aragón, SAU, de la solicitud de autorización administrativa previa del módulo eólico «Almendrales I», de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Zaragoza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25908",
+   "claus": [
+    "energetic",
+    "energetica",
+    "renovable",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25909",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Bianca, SL, de autorización administrativa previa de la instalación fotovoltaica Bianca, de 49,5 MW de potencia instalada, y de su infraestructura de evacuación, en la provincia de Huesca.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25909",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25910",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Leonis, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Leonis, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25910",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25911",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la nueva subestación Zuzones 400 kV, en La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25911",
+   "claus": [
+    "electric",
+    "energetic",
+    "energetica",
+    "red electrica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25912",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la línea aérea de transporte de energía eléctrica, de doble circuito a 400 kV, de entrada y salida en la subestación Zuzones 400 kV, de la línea Mudarra-Almazán, en Langa de Duero (Soria) y La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25912",
+   "claus": [
+    "electric",
+    "energia",
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25913",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción para la línea aérea de transporte de energía eléctrica a 400 kV, de doble circuito, que conectará la subestación de transporte Zuzones 400 kV con la subestación de distribución ST Zuzones, en La Vid y Barrios (Burgos), y se declara, en concreto, su utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25913",
+   "claus": [
+    "electric",
+    "energia",
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25914",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Solaria Promoción y Desarrollo Fotovoltaico, SLU, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías Agrupación Maira Gamma, de 44,998 MW de potencia instalada, para su hibridación con la instalación fotovoltaica Agrupación Maira Gamma, de 140,127 MW de potencia instalada, y su infraestructura de evacuación, en Briviesca (Burgos).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25914",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic",
+    "almacenamiento"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25917",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO DE CULTURA",
+   "titol": "Orden CLT/1350/2026, de 27 de noviembre, por la que se ejercita el derecho de tanteo sobre el lote n.º 54, subastado por la sala La Suite, en Barcelona.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25917",
+   "claus": [
+    "subasta"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25922",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "titol": "Resolución de 30 de noviembre de 2026, del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., por la que se publica el Convenio con la Comunidad de Madrid, para la realización de la fase de formación en empresa u organismo equiparado de los alumnos de los grados D y E de Formación Profesional.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25922",
+   "claus": [
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25924",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+   "titol": "Resolución de 30 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1358/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25924",
+   "claus": [
+    "electric",
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40300",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE DEFENSA",
+   "titol": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos del CG de la Comandancia Gral. de Melilla. Objeto: Suministro material electricidad e iluminación para diversas Unidades de la Comandancia General de Melilla. Expediente: 2026/ETSAE0287/00001655E.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40300",
+   "claus": [
+    "electric",
+    "electricidad"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40339",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "titol": "Anuncio de licitación de: INSS-Dirección provincial de Pontevedra. Objeto: Servicio de mantenimiento preventivo y correctivo de las instalaciones y equipos eléctricos, puertas automáticas y fontanería, mantenimiento correctivo de instalaciones de voz y datos y pequeñas reparaciones (lote 1) y mantenimiento sistemas climatización y aire acondicionado (lote 2) en edificio sede DP INSS de Pontevedra y sus centros dependientes. Expediente: 36/VC-305/26/SE/PA.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40339",
+   "claus": [
+    "electric"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40348",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+   "titol": "Resolución de la Dirección General de Trabajo por la que se anuncia el depósito de la desvinculación de la organización sindical denominada Asociación de Técnicos y Profesionales del Sector de la Energía - Colectivo Cuadros, en siglas ATYPE-CC, con número de depósito 99004904 (antiguo número de depósito 8150), de la organización sindical denominada Confederacion de Cuadros y Profesionales, en siglas CCP, con número de depósito 99002742.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40348",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40352",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titol": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por la instalación fotovoltaica San Lorenzo B, de 39,288 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo B, de 39,375 MW, y para una parte de su infraestructura de evacuación, en los términos municipales de Castromonte, Peñaflor de Hornija y Torrelobatón en la provincia de Valladolid.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40352",
+   "claus": [
+    "fotovoltaic",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40353",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titol": "Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Huelva, por el que se somete a información pública la Solicitud de Autorización Administrativa y Aprobación del Proyecto de Ejecución \"Anexo a los gasoductos Huelva-Sevilla y Desdoblamiento Huelva-Sevilla. 3.ª línea para EM G-1000 de la posición F-02\", en el término municipal de Palos de la Frontera (Huelva). Expediente 182_2026.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40353",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40376",
+   "data": "2026-12-09",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Jaén, por la que se acuerda la remisión de expediente administrativo al Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla - Sala de lo Contencioso- Administrativo de Granada y se emplaza a los terceros interesados en el recurso contencioso - administrativo. (Proced. Ordinario 1276/2026).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40376",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25982",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 20 de octubre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de la aprobación de tipo de aparatos radiactivos de los equipos generadores de rayos X de la marca Dylog Italia SpA, para incluir el modelo Dymond DSV.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25982",
+   "claus": [
+    "energetic",
+    "energetica",
+    "radiactiv"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25983",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 11 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de la aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X de la marca Heuft, para modificar el rango de operación del modelo InLine II IX.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25983",
+   "claus": [
+    "energetic",
+    "energetica",
+    "radiactiv"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25984",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 12 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X marca Mettler Toledo Safeline X-Ray Inspection System, para incluir los modelos X13 y X53.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25984",
+   "claus": [
+    "energetic",
+    "energetica",
+    "radiactiv"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25985",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energías Renovables de la Región de Murcia, SA, de autorización administrativa previa y autorización administrativa de construcción de la instalación fotovoltaica Reventones, de 22,918 MW de potencia instalada, para su hibridación con el parque eólico existente Reventones, de 34 MW, y para su infraestructura de evacuación, en la provincia de Murcia.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25985",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "renovable"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25986",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Global Shaula, SLU, de autorización administrativa previa del parque eólico Las Viñas, de 85,18 MW, y su infraestructura de evacuación, en las provincias de Palencia y Burgos.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25986",
+   "claus": [
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25987",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Menkar, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Menkar, de 28 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja y Sariñena (Huesca), y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25987",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25988",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Mensa, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Mensa, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Lanaja (Huesca), y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25988",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25989",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Segin, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para parque eólico Segin, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en las provincias de Huesca y Barcelona, y la declaración en concreto de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25989",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-25990",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 20 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Planta Solar OPDE Extremadura 2, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «OPDE Miramundo», de 24,04 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Miramundo», de 49,98 MW de potencia instalada, que conforman una instalación de 50 MW de potencia instalada, en Puerto Real (Cádiz).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25990",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic",
+    "almacenamiento"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40397",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE DEFENSA",
+   "titol": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos del Mando de Apoyo Logístico. Objeto: Adquisición combustible granel aviación LOTE 11. Expediente: 2026/ETSAE0906/00005232E.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40397",
+   "claus": [
+    "combustible"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40412",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE DEFENSA",
+   "titol": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos del Mando de Apoyo Logístico. Objeto: Adquisición de prendas de uniformidad, coordinación, almacenamiento, preparación, distribución y logística inversa de las peticiones de los suministros AM 2532E/23 (LOTE 4, Articulos complementarios campaña). Expediente: 2026/ETSAE0906/00004660E.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40412",
+   "claus": [
+    "almacenamiento"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40428",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DEL INTERIOR",
+   "titol": "Anuncio de licitación de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Contratación del suministro de equipos y material de seguridad para la manipulación de vehículos eléctricos, con destino a los Destacamentos de Material Móvil de la Guardia Civil. Expediente: M/0130/A/26/6.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40428",
+   "claus": [
+    "electric"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40444",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Anuncio de licitación de: Dirección General del Instituto para la Diversificación y Ahorro de la Energía (IDAE). Objeto: Servicio de formación y apoyo a agentes cualificados en la atención a la pobreza energética y del transporte en el marco de la RED-ACTÚA. Expediente: CONTR/2026/042.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40444",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40449",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "titol": "Anuncio de licitación de: Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias. Objeto: Servicio de mantenimiento preventivo y correctivo de las instalaciones eléctricas de media tensión de la sede en tierra (LOTE 1); de las instalaciones de media tensión ubicadas en piedra santa (LOTE 2); y del centro de transformación de la plataforma offshore (LOTE 3) del Consorcio PLOCAN. Expediente: L-CPS-PA-6-2026.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40449",
+   "claus": [
+    "electric"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40452",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "titol": "Anuncio de formalización de contratos de: INSS-Dirección Provincial de Burgos. Objeto: Suministro de gas natural canalizado para calefacción en los centros dependientes de la Dirección Provincial del Instituto Nacional de la Seguridad Social de Burgos, no sujetos a gastos compartidos, para el periodo de 1 de enero a 31 de diciembre de 2027. Expediente: 09/UC-31/26.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40452",
+   "claus": [
+    "gas natural"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40456",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "titol": "Anuncio de formalización de contratos de: TGSS-Dirección provincial de Burgos. Objeto: Suministro de gas natural canalizado para calefacción en los edificios de la TGSS en Burgos y provincia (período 01/01/2027 a 31/12/2027). Expediente: 2026/090108.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40456",
+   "claus": [
+    "gas natural"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40477",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Anuncio de la Subdirección General de Energía Eléctrica por el que se da publicidad a la Resolución de la Dirección General de Política Energética y Minas por la que se acuerda la apertura del trámite de audiencia a los interesados en la elaboración de la propuesta de orden por la que se aprueba el reparto de las cantidades a financiar relativas al bono social y al coste del suministro de electricidad de los consumidores a que hacen referencia los artículos 52.4.j) y 52.4.k) de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, correspondientes al año 2027.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40477",
+   "claus": [
+    "electric",
+    "electricidad",
+    "energia",
+    "energetic"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40479",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «Paso a SF6 en CD 55398 Ur.Suspiro.Moro y cierre en M.T. con LAMT+LSMT 20Kv hacia CD 55388 J.Navarro conductores 47 AL1/8ST-1A y RH5Z1 240AL 18/30 KV, sito en Urbanización Suspiro del Moro», en el término municipal de Otura (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40479",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40480",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Granada, por el que se convoca el levantamiento de actas previas a la ocupación de los bienes y derechos afectados por el proyecto de instalación eléctrica denominado «Cierre de L.A.M.T Gualchos-Rubite entre apoyos A609937 y CD 52195 Cortijillos, sita en parajes Umbría de Chinchilla, Barranco de Doña Ana, Los García y Los Espinares», en el término municipal de Lújar (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40480",
+   "claus": [
+    "electric",
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40481",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Málaga, por la que se declara, en concreto, la utilidad pública del proyecto de la planta solar fotovoltaica denominada \"PSF Ronda3\" y de la línea subterránea de alta tensión 30 kV, para la conexión de la citada planta fotovoltaica con la SET Ronda Promotores FV (220/30KV), en el término municipal de Cañete La Real (Málaga), formulada por Cobra Concesiones, S.L. (expediente CG-870).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40481",
+   "claus": [
+    "energia",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26099",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se modifica la de 15 de julio de 2024, por la que se amplían los plazos aprobados para la tecnología biomasa en la Resolución de 18 de julio de 2022, por la que se convoca la tercera subasta para el otorgamiento del régimen económico de energías renovables al amparo de lo dispuesto en la Orden TED/1161/2020, de 4 de diciembre.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26099",
+   "claus": [
+    "energia",
+    "renovable",
+    "biomasa",
+    "subasta"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26100",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 23 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X marca Tomra, para incluir la serie Tomra 5X, modelos 1000 y 570.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26100",
+   "claus": [
+    "energetic",
+    "energetica",
+    "radiactiv"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26101",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Harbour Maestrat 3, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para la instalación fotovoltaica Valentia Edetanotum FV5, de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en Llombai y Catadau (Valencia), y la declaración, en concreto, de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26101",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26102",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Filabres Energy, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Filabres, de 153 MW de potencia instalada, y su infraestructura de evacuación, en Tabernas, Tahal, Senés y Lucainena de las Torres (Almería).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26102",
+   "claus": [
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40501",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "titol": "Anuncio de formalización de contratos de: Consejo de Administración del Patrimonio Nacional. Objeto: Suministro de combustible para calefacción en dependencias del Consejo de Administración del Patrimonio Nacional. Expediente: 202620PA0281.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40501",
+   "claus": [
+    "combustible"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40545",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+   "titol": "Anuncio de formalización de contratos de: Subdirección General de Análisis Presupuestario y Gestión Financiera del Instituto de Mayores y Servicios Sociales . Objeto: Suministro de gas natural en los Servicios Centrales y Centros del IMSERSO . Expediente: 473/2026.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40545",
+   "claus": [
+    "gas natural"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40550",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - A. Contratación del Sector Público",
+   "organisme": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "titol": "Anuncio de formalización de contratos de: Secretaría General del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (CIEMAT). Objeto: Suministro de material eléctrico para CIEMAT-MONCLOA. Expediente: 306769.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40550",
+   "claus": [
+    "electric",
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40560",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "titol": "Anuncio de la Autoridad Portuaria de Motril por el que se somete a información pública la solicitud de concesión administrativa presentada por la mercantil MOEVE COMERCIAL SAU, de instalación de suministro de combustible situada en el Muelle de Poniente del puerto pesquero de Motril.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40560",
+   "claus": [
+    "combustible"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40563",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titol": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha sobre información pública de la solicitud de Autorización Administrativa Previa y Declaración de Impacto Ambiental de la Planta Solar Fotovoltaica \"Los Nevados\", de 99,99 MW, de potencia instalada y 140,08 MWp de potencia pico, así como su infraestructura de evacuación, en los términos municipales de Socuéllamos, en la provincia de Ciudad Real, y, Villarrobledo, en la provincia de Albacete, cuyo peticionario es AMR 4 ENERGÍAS RENOVABLES, S.L. [Expediente: PFot-1021].",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40563",
+   "claus": [
+    "energia",
+    "renovable",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40564",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titol": "Corrección de errores de la Resolución de la Delegación del Gobierno en Aragón por la que se convoca el levantamiento de actas previas a la ocupación de las fincas afectadas por el proyecto PEol-253, que comprende la línea eléctrica a 400kV para la evacuación de la instalación eólica Cabezuelas, en los términos municipales de Bordalba, Embid de Ariza, Bubierca, Castejón de las Armas, Ateca y Terrer en la provincia de Zaragoza.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40564",
+   "claus": [
+    "electric",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40565",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+   "titol": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Castellón por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y de autorización administrativa de construcción para las plantas de almacenamiento de energía mediante baterías ALM JULBEN SOLAR, de 61,5 MW, y ALM VADUX SOLAR, de 55 MW, y su infraestructura de evacuación, en el término municipal de la Vall d¿Uixó, provincia de Castellón. Expediente acumulado: SGIISE/ALM-029 AC.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40565",
+   "claus": [
+    "energia",
+    "almacenamiento",
+    "bateria"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40596",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Anuncio de la Delegación Territorial en Sevilla de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación de la Junta de Andalucía en Sevilla por el que se convoca para el levantamiento de actas previas a la ocupación de determinadas fincas afectadas por la construcción de las infraestructuras eléctricas de evacuación asociada a la instalación de generación de energía eléctrica denominada \"línea eléctrica aérea de alta tensión 66 kV doble circuito entrada salida en S.E.T. \"Puebla Cazalla\" desde LAAT 66 kV simple circuito \"Osuna-Marchena\", ubicada en los términos municipales de Marchena y La Puebla de Cazalla (Sevilla).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40596",
+   "claus": [
+    "electric",
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40597",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «proyecto de ejecución nueva línea aérea de alta tensión D/C 132 kV a subestación \"Altiplano\" desde LAAT S/C 132 kV \"Baza-Pozo Alcón\"», en el término municipal de Baza (Granada).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40597",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40598",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+   "titol": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Jaén, sobre la Admisión Definitiva de la solicitud del Permiso de Investigación \"El Zurreón\" núm. 16.289, en los términos municipales de Alcaudete y Martos (Jaén).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40598",
+   "claus": [
+    "energia"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40599",
+   "data": "2026-12-11",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD DE MADRID",
+   "titol": "Resolución de 3 de noviembre de 2026, de la Dirección General de Transición Energética y Economía Circular por la que se convoca para el levantamiento de Actas Previas a la Ocupación de las fincas afectadas por el proyecto de una aéreo-subterránea de 66kV de doble circuito entre la línea Tres Cantos-Venteros- El Águila de 66kV y la subestación ST Fuente Hito (ISE274), en los términos municipales de San Sebastián de los Reyes y Alcobendas. EXE 07/26.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40599",
+   "claus": [
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26161",
+   "data": "2026-12-12",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 10 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Bajoz Eólica, SLU, modificación de la declaración, en concreto, de utilidad pública, para la instalación solar fotovoltaica San Lorenzo C, de 27,829 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo C, de 28,125 MW, y sus infraestructuras de evacuación, en Castromonte, Torrelobatón y Peñaflor de Hornija (Valladolid).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26161",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26162",
+   "data": "2026-12-12",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Merak, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Merak, de 42 MW de potencia instalada, y sus infraestructuras de evacuación, en Alcubierre y Lanaja (Huesca), y la declaración, en concreto, de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26162",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26163",
+   "data": "2026-12-12",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 16 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Energía Inagotable de Rasalas, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Rasalas, de 35 MW de potencia instalada, y sus infraestructuras de evacuación, en Alcubierre y Lanaja (Huesca), y la declaración, en concreto, de utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26163",
+   "claus": [
+    "energia",
+    "energetic",
+    "energetica",
+    "eolic"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26164",
+   "data": "2026-12-12",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 20 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Red Eléctrica de España, SAU, autorización administrativa previa y autorización administrativa de construcción de la modificación de la línea aérea de transporte de energía eléctrica a 400 kV, Compostilla-Herrera, comprendida entre los apoyos T-452 y T-456, en Calahorra de Bohedo, Páramo de Boedo y Herrera de Pisuerga (Palencia), y se declara, en concreto, su utilidad pública.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26164",
+   "claus": [
+    "electric",
+    "energia",
+    "energetic",
+    "energetica"
+   ]
+  },
+  {
+   "id": "BOE-A-2026-26165",
+   "data": "2026-12-12",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Mulhacén Solar, SLU, la declaración, en concreto, de utilidad pública, para el parque fotovoltaico Mulhacén Solar, y su infraestructura de evacuación, en Numancia de la Sagra y Esquivias (Toledo).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26165",
+   "claus": [
+    "energetic",
+    "energetica",
+    "fotovoltaic"
+   ]
+  },
+  {
+   "id": "BOE-B-2026-40375",
+   "data": "2026-12-09",
+   "ambit": "CAT",
+   "font": "BOE",
+   "seccio": "V. Anuncios. - B. Otros anuncios oficiales",
+   "organisme": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "titol": "Resolución TER/.. /2026, de 25 de noviembre de la Dirección General de Energía por la cual se otorga a la empresa Astendong SL., la modificación de la autorización administrativa previa y de construcción y la declaración de utilidad pública del proyecto de la planta solar fotovoltaica denominada PSFV Aubals de 9,87 MW sobre terreno en suelo no urbanizable y su infraestructura de evacuación, en los términos municipales de Garcia y Móra la Nova, en la comarca de la Ribera d¿Ebre. (Expediente de la planta autorizada: FUE-2022-02838211; Referencia 02600; Expediente de la modificación: FUE-2026-05021873).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40375",
+   "claus": [
+    "energia",
+    "fotovoltaic"
+   ]
+  }
+ ],
+ "vistos": [
+  "BOE-B-2026-40597",
+  "BOE-A-2026-25715",
+  "BOE-A-2026-26100",
+  "BOE-A-2026-25722",
+  "BOE-A-2026-25914",
+  "BOE-B-2026-40412",
+  "BOE-A-2026-25917",
+  "BOE-A-2026-25924",
+  "BOE-B-2026-40375",
+  "BOE-A-2026-25812",
+  "BOE-A-2026-25815",
+  "BOE-B-2026-40449",
+  "BOE-B-2026-40352",
+  "BOE-B-2026-40481",
+  "BOE-A-2026-25990",
+  "BOE-B-2026-40550",
+  "BOE-A-2026-25912",
+  "BOE-B-2026-40348",
+  "BOE-A-2026-25984",
+  "BOE-A-2026-25714",
+  "BOE-B-2026-40397",
+  "BOE-A-2026-25713",
+  "BOE-A-2026-25907",
+  "BOE-B-2026-40339",
+  "BOE-A-2026-25988",
+  "BOE-A-2026-26102",
+  "BOE-A-2026-26162",
+  "BOE-B-2026-40545",
+  "BOE-B-2026-40564",
+  "BOE-A-2026-26161",
+  "BOE-A-2026-25903",
+  "BOE-A-2026-25911",
+  "BOE-A-2026-25906",
+  "BOE-A-2026-25989",
+  "BOE-A-2026-25910",
+  "BOE-A-2026-25982",
+  "BOE-A-2026-26099",
+  "BOE-B-2026-40501",
+  "BOE-A-2026-25738",
+  "BOE-B-2026-40428",
+  "BOE-B-2026-40479",
+  "BOE-A-2026-26101",
+  "BOE-A-2026-25822",
+  "BOE-B-2026-40444",
+  "BOE-A-2026-25712",
+  "BOE-A-2026-26163",
+  "BOE-B-2026-40565",
+  "BOE-A-2026-25716",
+  "BOE-B-2026-40353",
+  "BOE-B-2026-40376",
+  "BOE-B-2026-40563",
+  "BOE-A-2026-25749",
+  "BOE-A-2026-26165",
+  "BOE-B-2026-40456",
+  "BOE-A-2026-25986",
+  "BOE-A-2026-25922",
+  "BOE-B-2026-40477",
+  "BOE-B-2026-40480",
+  "BOE-B-2026-40598",
+  "BOE-A-2026-25905",
+  "BOE-A-2026-25987",
+  "BOE-B-2026-40300",
+  "BOE-A-2026-26164",
+  "BOE-B-2026-40452",
+  "BOE-A-2026-25913",
+  "BOE-A-2026-25983",
+  "BOE-A-2026-25904",
+  "BOE-A-2026-25985",
+  "BOE-B-2026-40560",
+  "BOE-A-2026-25908",
+  "BOE-B-2026-40596",
+  "BOE-A-2026-25909",
+  "BOE-A-2026-25817",
+  "BOE-B-2026-40599"
+ ]
+}
