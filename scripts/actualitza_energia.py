@@ -94,6 +94,21 @@ def num(x):
         return None
 
 
+def num_coma(x):
+    """Nombres de les dades obertes de la Generalitat amb coma decimal: «21,71» o «1.234,5»."""
+    if x is None:
+        return None
+    s = str(x).strip().replace(" ", "")
+    if s == "":
+        return None
+    if "," in s:
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
 def r2(x):
     return None if x is None else round(x, 2)
 
@@ -336,12 +351,15 @@ def renovables():
             aer = None
             if cAer:
                 try:
-                    aer = int(float(f[cAer]))
+                    aer = int(num_coma(f[cAer]))
                 except (TypeError, ValueError):
                     aer = None
-            rows.append({"id": len(rows) + 1, "tecnologia": tec, "projecte": (f[cNom] or "").strip(), "mw": num(f[cMw]),
+            rows.append({"id": len(rows) + 1, "tecnologia": tec, "projecte": (f[cNom] or "").strip(), "mw": num_coma(f[cMw]),
                          "municipi": g["municipi"] if g else mun, "comarca": (f[cCom] or "").strip(), "estat": e, "estat_original": orig,
                          "aerogeneradors": aer, "ine": g["ine"] if g else None, "lat": g["lat"] if g else None, "lon": g["lon"] if g else None})
+    massa = [r for r in rows if (r["mw"] or 0) > 1000]
+    if massa:
+        raise RuntimeError(f"Potències impossibles ({massa[0]['projecte']}: {massa[0]['mw']} MW): no se substitueix el fitxer")
     anterior = llegeix("renovables")["rows"]
     if len(rows) < 0.8 * len(anterior):
         raise RuntimeError(f"Només s'han rebut {len(rows)} projectes (abans {len(anterior)}): no se substitueix el fitxer")
