@@ -1,306 +1,26 @@
 [
  {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2025-06-03",
-  "estat": "Derogada",
-  "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Decret llei",
-  "relacions": "Substituït pel DL 22/2025.",
-  "resum": "Declarava d'interès públic superior les renovables. El Parlament no el va convalidar el 17/07/2025.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Emmagatzematge"
-  ],
-  "titol": "Decret llei 12/2025, mesures urgents per augmentar la resiliència del subministrament elèctric",
-  "url": "",
-  "id": "cat-dl-12-2025"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2019-11-26",
-  "estat": "Modificada",
-  "fonts": [
-   "Solar FV",
-   "Eòlica"
-  ],
-  "origen": "inventari",
-  "rang": "Decret llei",
-  "relacions": "Modificat substancialment pel DL 22/2025.",
-  "resum": "Marc català de tramitació de parcs solars i eòlics.",
-  "revisar": false,
-  "subsectors": [
-   "Generació"
-  ],
-  "titol": "Decret llei 16/2019, mesures urgents per a l'emergència climàtica i l'impuls a les energies renovables",
-  "url": "https://portaljuridic.gencat.cat/eli/es-ct/dl/2019/11/26/16",
-  "id": "cat-dl-16-2019"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2025-10-28",
-  "estat": "Vigent",
-  "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Decret llei",
-  "relacions": "Convalidat pel Parlament (Resolució 462/XV, 24/11/2025). Substitueix l'intent del DL 12/2025.",
-  "resum": "Reforma la normativa catalana de renovables, regula per primer cop les bateries i les comunitats energètiques, i simplifica instal·lacions de 100 a 500 kW.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Comunitats energètiques",
-   "Autoconsum",
-   "Planificació",
-   "Emmagatzematge"
-  ],
-  "titol": "Decret llei 22/2025, per augmentar la resiliència del subministrament elèctric a Catalunya",
-  "url": "https://portaljuridic.gencat.cat/eli/es-ct/dl/2025/10/28/22",
-  "id": "cat-dl-22-2025"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2017-08-01",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "",
-  "resum": "Objectius climàtics catalans i transició cap a un model energètic renovable.",
-  "revisar": false,
-  "subsectors": [
-   "Planificació"
-  ],
-  "titol": "Llei 16/2017, del canvi climàtic",
-  "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2017/08/01/16",
-  "id": "cat-l-16-2017"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2008-12-23",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "",
-  "resum": "Obligacions de qualitat de servei de les distribuïdores a Catalunya.",
-  "revisar": false,
-  "subsectors": [
-   "Distribució",
-   "Consumidors"
-  ],
-  "titol": "Llei 18/2008, de garantia i qualitat del subministrament elèctric",
-  "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2008/12/23/18",
-  "id": "cat-l-18-2008"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2026-07-30",
-  "estat": "En tramitació",
-  "fonts": [
-   "Eòlica",
-   "Solar FV"
-  ],
-  "origen": "inventari",
-  "rang": "Pla territorial sectorial (projecte de decret)",
-  "relacions": "Desenvolupa el PROENCAT 2050 i s'aplica amb el DL 22/2025. El Govern preveu una nova informació pública i l'aprovació definitiva cap a l'estiu del 2027. Fort rebuig municipal (prop de 290 municipis adherits a un manifest en contra).",
-  "resum": "Instrument de la Generalitat que ordena on es poden implantar els parcs eòlics i fotovoltaics per complir els objectius del PROENCAT 2050. La primera informació pública es va tancar el 30/07/2026 amb moltes al·legacions.",
-  "revisar": true,
-  "subsectors": [
-   "Generació",
-   "Planificació"
-  ],
-  "titol": "Pla Territorial Sectorial per a la Implantació de les Energies Renovables a Catalunya (PLATER)",
-  "url": "https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/ter/en-tramit/decret-plater",
-  "id": "cat-plater"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Catalunya",
-  "data": "2023-01-01",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Pla",
-  "relacions": "Marc de referència del DL 22/2025.",
-  "resum": "Full de ruta cap a la neutralitat climàtica en l'àmbit energètic.",
-  "revisar": false,
-  "subsectors": [
-   "Planificació"
-  ],
-  "titol": "Prospectiva energètica de Catalunya (PROENCAT 2050)",
-  "url": "https://icaen.gencat.cat/ca/energia/estudis/prospectiva/",
-  "id": "cat-proencat-2050"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2021-01-20",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Circular CNMC",
-  "relacions": "Desenvolupada per les especificacions de detall de capacitat d'accés de la demanda (2025-2026).",
-  "resum": "Criteris tècnics per avaluar la capacitat d'accés de generació i demanda.",
-  "revisar": false,
-  "subsectors": [
-   "Transport",
-   "Distribució"
-  ],
-  "titol": "Circular 1/2021 de la CNMC, metodologia i condicions d'accés i connexió",
-  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
-  "id": "cnmc-circ-1-2021"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2025-01-28",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Circular CNMC",
-  "relacions": "Modifica la Circular 3/2020.",
-  "resum": "Actualitza la metodologia de càlcul dels peatges d'accés a les xarxes elèctriques que paguen els consumidors.",
-  "revisar": false,
-  "subsectors": [
-   "Transport",
-   "Distribució",
-   "Consumidors"
-  ],
-  "titol": "Circular 1/2025 de la CNMC, que modifica la Circular 3/2020 de metodologia de peatges de transport i distribució",
-  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
-  "id": "cnmc-circ-1-2025"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2019-11-20",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Circular CNMC",
-  "relacions": "",
-  "resum": "Base perquè la CNMC aprovi els procediments d'operació de REE i les regles del mercat d'OMIE.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Operació del sistema"
-  ],
-  "titol": "Circular 3/2019 de la CNMC, metodologies del mercat majorista i de l'operació del sistema",
-  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
-  "id": "cnmc-circ-3-2019"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2020-01-15",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Circular CNMC",
-  "relacions": "Modificada per la Circular 1/2025.",
-  "resum": "Estructura dels peatges d'accés que paguen els consumidors.",
-  "revisar": false,
-  "subsectors": [
-   "Transport",
-   "Distribució",
-   "Consumidors"
-  ],
-  "titol": "Circular 3/2020 de la CNMC, metodologia de peatges de transport i distribució",
-  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
-  "id": "cnmc-circ-3-2020"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2025-12-22",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Circular CNMC",
-  "relacions": "Aprovada amb les circulars de taxa de retribució financera (6,58 %) i de transport.",
-  "resum": "Retribució de les distribuïdores per al període 2026-2031, amb inversions fins al 0,13 % del PIB.",
-  "revisar": false,
-  "subsectors": [
-   "Distribució"
-  ],
-  "titol": "Circular 8/2025 de la CNMC, metodologia de retribució de la distribució elèctrica",
-  "url": "https://www.cnmc.es/prensa/circulares-retribucion-electrica-20251222",
-  "id": "cnmc-circ-8-2025"
- },
- {
   "afegit": "2026-12-07",
   "ambit": "Estat",
-  "data": "2026-12-03",
+  "data": "2026-12-07",
   "estat": "En tramitació",
   "fonts": [
    "Totes"
   ],
   "origen": "alarma",
-  "rang": "Circular CNMC",
-  "relacions": "Modificarà la Circular informativa 5/2021, de 2 de juny, i es relaciona amb el RD 88/2026. Informació pública del 3/12/2026 al 5/01/2027.",
-  "resum": "La CNMC vol obligar les comercialitzadores a reportar periòdicament productes, contractació, facturació, temps de canvi i cobertura de riscos, i a avisar amb antelació de les vendes de cartera de clients. Alhora modifica la circular informativa del mercat minorista de gas natural.",
+  "rang": "Projecte d'ordre",
+  "relacions": "Desenvolupa l'article 7 del RD 148/2021 i substituirà l'Ordre TED/1524/2025, vigent per al 2026. Audiència i informació pública del 7 al 15/12/2026.",
+  "resum": "Fixa per al 2027 els preus dels càrrecs, els dels punts de recàrrega d'accés públic, els unitaris per finançar els pagaments per capacitat, les anualitats de desajust i el sobrecost de la generació no peninsular. També recull l'exempció de càrrecs de les instal·lacions d'electròlisi d'hidrogen renovable i la retribució provisional d'OMIE.",
   "revisar": true,
   "subsectors": [
-   "Comercialització",
    "Consumidors",
+   "Comercialització",
    "Mercat",
-   "Regulador"
+   "Operació del sistema"
   ],
-  "titol": "Proposta de circular informativa de petició d'informació als comercialitzadors sobre el mercat minorista d'electricitat i de modificació de la Circular informativa 5/2021 (expedient CIR/DE/004/26)",
-  "url": "https://www.cnmc.es/consultas-publicas/energia/circular-informativa-minorista-mercado-gas-natural",
-  "id": "cnmc-circ-inf-004-2026"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2025-12-22",
-  "estat": "Vigent",
-  "fonts": [
-   "Gas natural"
-  ],
-  "origen": "inventari",
-  "rang": "Circular CNMC",
-  "relacions": "Juntament amb la modificació de la Circular 5/2019 (transport) aprovada el 16/12/2025.",
-  "resum": "Fixa la taxa de retribució financera de les xarxes en el 6,58 % per al període 2026-2031.",
-  "revisar": false,
-  "subsectors": [
-   "Transport",
-   "Distribució"
-  ],
-  "titol": "Circular de la CNMC de taxa de retribució financera 2026-2031 (electricitat i gas)",
-  "url": "https://www.cnmc.es/prensa/circulares-retribucion-electrica-20251222",
-  "id": "cnmc-circ-trf-2025"
+  "titol": "Proposta d'ordre que estableix els preus dels càrrecs del sistema elèctric i diversos costos regulats per a l'exercici 2027",
+  "url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-879.html",
+  "id": "es-po-carrecs-2027"
  },
  {
   "afegit": "2026-12-07",
@@ -327,24 +47,25 @@
  {
   "afegit": "2026-12-07",
   "ambit": "Estat",
-  "data": "2026-12-01",
+  "data": "2026-12-03",
   "estat": "En tramitació",
   "fonts": [
    "Totes"
   ],
   "origen": "alarma",
-  "rang": "Resolució",
-  "relacions": "Aplica la Circular 3/2020, modificada per la Circular 1/2025, en el marc de les circulars de retribució 2026-2031. Informació pública de l'1 al 16/12/2026.",
-  "resum": "Fixa els peatges d'accés a les xarxes elèctriques aplicables el 2027, amb la memòria i el model d'assignació publicats. És l'aplicació anual de la metodologia de peatges de la CNMC.",
+  "rang": "Circular CNMC",
+  "relacions": "Modificarà la Circular informativa 5/2021, de 2 de juny, i es relaciona amb el RD 88/2026. Informació pública del 3/12/2026 al 5/01/2027.",
+  "resum": "La CNMC vol obligar les comercialitzadores a reportar periòdicament productes, contractació, facturació, temps de canvi i cobertura de riscos, i a avisar amb antelació de les vendes de cartera de clients. Alhora modifica la circular informativa del mercat minorista de gas natural.",
   "revisar": true,
   "subsectors": [
-   "Transport",
-   "Distribució",
-   "Consumidors"
+   "Comercialització",
+   "Consumidors",
+   "Mercat",
+   "Regulador"
   ],
-  "titol": "Proposta de resolució de la CNMC que estableix els valors dels peatges d'accés a les xarxes de transport i distribució d'electricitat per al 2027 (expedient RAP/DE/009/26)",
-  "url": "https://www.cnmc.es/consultas-publicas/energia/propuesta-resolucion-peajes-acceso-2027",
-  "id": "cnmc-res-peatges-2027"
+  "titol": "Proposta de circular informativa de petició d'informació als comercialitzadors sobre el mercat minorista d'electricitat i de modificació de la Circular informativa 5/2021 (expedient CIR/DE/004/26)",
+  "url": "https://www.cnmc.es/consultas-publicas/energia/circular-informativa-minorista-mercado-gas-natural",
+  "id": "cnmc-circ-inf-004-2026"
  },
  {
   "afegit": "2026-12-07",
@@ -368,560 +89,114 @@
   "id": "csn-ple-2026-12-02"
  },
  {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2026-01-28",
+  "afegit": "2026-12-07",
+  "ambit": "UE",
+  "data": "2026-12-02",
   "estat": "En tramitació",
-  "fonts": [
-   "Hidrogen i gasos renovables"
-  ],
-  "origen": "inventari",
-  "rang": "Avantprojecte de llei",
-  "relacions": "Ha de transposar la Dir. (UE) 2024/1788 i adaptar la Llei 34/1998. Complementa el RD 611/2026 (garanties d'origen de gasos renovables) i les ajudes al Banc Europeu de l'Hidrogen (RD 535/2025).",
-  "resum": "Llei anunciada pel MITECO per donar marc legal al mercat d'hidrogen, impulsar-ne la inversió i adaptar els mercats als gasos renovables.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Mercat",
-   "Transport"
-  ],
-  "titol": "Avantprojecte de llei de l'hidrogen i dels gasos renovables",
-  "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/enero/sara-aagesen-anuncia-un-anteproyecto-de-ley-para-afianzar-el-hid.html",
-  "id": "es-avl-hidrogen"
- },
- {
-  "afegit": "2026-12-08",
-  "ambit": "Estat",
-  "data": "2026-03-05",
-  "estat": "En tramitació",
-  "fonts": [
-   "Hidràulica",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Consulta pública prèvia",
-  "relacions": "Consulta del 5/03 a l'1/04/2026, ja tancada. Afectaria el RD 1183/2020 (accés i connexió) i el text refós de la Llei d'Aigües (RDLeg 1/2001), i lliga amb l'objectiu de 22,5 GW d'emmagatzematge el 2030.",
-  "resum": "Prepara un reial decret que crearia un procediment únic i coordinat per a les autoritzacions, els permisos i la concessió d'aigua de les centrals hidroelèctriques reversibles (bombeig). La competència estatal s'aplicaria a partir de 50 MW o quan el projecte afecti més d'una comunitat.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Generació"
-  ],
-  "titol": "Consulta pública prèvia sobre el reial decret de procediment coordinat per a centrals hidroelèctriques reversibles",
-  "url": "https://www.miteco.gob.es/va/energia/participacion/2026/detalle-participacion-publica-k-811.html",
-  "id": "es-cpp-rd-centrals-reversibles-2026"
- },
- {
-  "afegit": "2026-12-08",
-  "ambit": "Estat",
-  "data": "2021-02-09",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries",
-   "Hidràulica",
-   "Hidrogen i gasos renovables"
-  ],
-  "origen": "inventari",
-  "rang": "Pla",
-  "relacions": "Desenvolupa el PNIEC. Els seus objectius d'emmagatzematge els recullen el PNIEC 2023-2030 i les convocatòries d'ajuts (Ordre TED/1177/2022, Ordre TED/535/2025).",
-  "resum": "Full de ruta de l'emmagatzematge d'energia a Espanya, aprovada pel Consell de Ministres. Preveu disposar d'uns 20 GW d'emmagatzematge el 2030 i 30 GW el 2050 (bombeig, bateries, emmagatzematge tèrmic i hidrogen), amb 66 mesures sobre mercat, regulació, tecnologia i cadena de valor.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Planificació"
-  ],
-  "titol": "Estratègia d'Emmagatzematge Energètic (MITECO, 2021)",
-  "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2021/02/el_gobierno_apruebalaestrategiadealmacenamientoenergeticoclavepa.html",
-  "id": "es-estrategia-emmagatzematge-2021"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2005-03-09",
-  "estat": "Modificada",
-  "fonts": [
-   "CO₂ i emissions"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "Modificada pel RDL 41/2026, de 20 de novembre.",
-  "resum": "Transposició del sistema europeu de drets d'emissió.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Mercat"
-  ],
-  "titol": "Llei 1/2005, règim del comerç de drets d'emissió de gasos d'efecte hivernacle",
-  "url": "https://www.boe.es/eli/es/l/2005/03/09/1/con",
-  "id": "es-l-1-2005"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "1980-04-22",
-  "estat": "Modificada",
-  "fonts": [
-   "Nuclear"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "",
-  "resum": "Funcions del CSN, regulador de la seguretat nuclear i la protecció radiològica.",
-  "revisar": false,
-  "subsectors": [
-   "Regulador"
-  ],
-  "titol": "Llei 15/1980, de creació del Consell de Seguretat Nuclear",
-  "url": "https://www.boe.es/eli/es/l/1980/04/22/15/con",
-  "id": "es-l-15-1980"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2013-12-26",
-  "estat": "Modificada",
   "fonts": [
    "Totes"
   ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "Modificada moltes vegades (RDL 23/2020, RDL 7/2026, RDL 18/2026, entre d'altres); l'article 9.1 ha estat modificat pel RDL 41/2026. Desenvolupada pel RD 1955/2000, el RD 88/2026, el RD 1065/2026, etc.",
-  "resum": "Llei marc del sistema elèctric: activitats, règim econòmic, accés i connexió, autoconsum i comunitats d'energia.",
+  "origen": "alarma",
+  "rang": "Proposta legislativa",
+  "relacions": "Modificaria els Reg. (UE) 2019/942 i 2024/1789 i derogaria els Reg. (UE) 2017/1938 i 2019/941. Procediment 2026/0374(COD), presentada per la Comissió el 2/12/2026 (IP/26/2596).",
+  "resum": "Fusiona en un sol marc transversal els règims separats de seguretat de subministrament de gas i de preparació davant riscos elèctrics, amb escenaris de crisi i avaluacions de risc i d'adequació conjunts. Reforça la cooperació transfronterera, les obligacions de resiliència de les infraestructures crítiques i el paper de l'ACER.",
   "revisar": true,
   "subsectors": [
-   "Generació",
+   "Operació del sistema",
+   "Mercat",
    "Transport",
-   "Distribució",
-   "Comercialització",
-   "Consumidors",
-   "Mercat",
-   "Autoconsum",
-   "Comunitats energètiques"
+   "Regulador",
+   "Emmagatzematge"
   ],
-  "titol": "Llei 24/2013, del Sector Elèctric",
-  "url": "https://www.boe.es/eli/es/l/2013/12/26/24/con",
-  "id": "es-l-24-2013"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "1964-04-29",
-  "estat": "Modificada",
-  "fonts": [
-   "Nuclear"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "",
-  "resum": "Règim d'autoritzacions d'instal·lacions nuclears, responsabilitat civil i gestió de residus.",
-  "revisar": false,
-  "subsectors": [
-   "Generació"
-  ],
-  "titol": "Llei 25/1964, sobre energia nuclear",
-  "url": "https://www.boe.es/eli/es/l/1964/04/29/25/con",
-  "id": "es-l-25-1964"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2013-06-04",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "",
-  "resum": "Funcions de la CNMC com a regulador energètic: circulars, procediments d'operació i supervisió.",
-  "revisar": false,
-  "subsectors": [
-   "Regulador"
-  ],
-  "titol": "Llei 3/2013, de creació de la Comissió Nacional dels Mercats i la Competència",
-  "url": "https://www.boe.es/eli/es/l/2013/06/04/3/con",
-  "id": "es-l-3-2013"
+  "titol": "Proposta de reglament sobre el reforç de la seguretat energètica en els sectors de l'electricitat i el gas (COM(2026) 1150)",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A1150%3AFIN",
+  "id": "ue-com-2026-1150"
  },
  {
   "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2014-12-22",
-  "estat": "Vigent",
+  "ambit": "UE",
+  "data": "2026-12-02",
+  "estat": "En tramitació",
   "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Llei",
-  "relacions": "Desenvolupada pel RD 244/2016 i, per a instruments concrets, per l'Ordre ICT/155/2020.",
-  "resum": "Marc legal del control metrològic dels instruments de mesura, inclosos els comptadors d'energia.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Distribució"
-  ],
-  "titol": "Llei 32/2014, de Metrologia",
-  "url": "https://www.boe.es/eli/es/l/2014/12/22/32/con",
-  "id": "es-l-32-2014"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "1998-10-07",
-  "estat": "Modificada",
-  "fonts": [
-   "Gas natural",
    "Petroli",
-   "Hidrogen i gasos renovables"
+   "Hidrogen i gasos renovables",
+   "Biomassa i biogàs"
   ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "Pendent d'adaptar a la Dir. (UE) 2024/1788.",
-  "resum": "Marc del gas natural, gasos renovables i productes petrolífers.",
-  "revisar": false,
+  "origen": "alarma",
+  "rang": "Proposta legislativa",
+  "relacions": "Derogaria la Directiva 2009/119/CE i la Dir. d'execució (UE) 2018/1581. Procediment 2026/0373(COD), presentada el 2/12/2026.",
+  "resum": "Converteix el règim europeu d'existències mínimes de petroli en un reglament directament aplicable i l'amplia als combustibles líquids en general. Respon al tancament de refineries i al pes creixent dels combustibles renovables i hipocarbònics, i converteix el grup de coordinació del petroli en grup de coordinació de combustibles.",
+  "revisar": true,
   "subsectors": [
-   "Transport",
-   "Distribució",
-   "Comercialització",
    "Mercat",
    "Emmagatzematge"
   ],
-  "titol": "Llei 34/1998, del sector d'hidrocarburs",
-  "url": "https://www.boe.es/eli/es/l/1998/10/07/34/con",
-  "id": "es-l-34-1998"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2021-05-20",
-  "estat": "Modificada",
-  "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Gas natural",
-   "Petroli"
-  ],
-  "origen": "inventari",
-  "rang": "Llei",
-  "relacions": "Modificada pel RDL 18/2026.",
-  "resum": "Objectius de descarbonització, renovables, emmagatzematge i fi de noves explotacions d'hidrocarburs.",
-  "revisar": false,
-  "subsectors": [
-   "Planificació",
-   "Generació"
-  ],
-  "titol": "Llei 7/2021, de canvi climàtic i transició energètica",
-  "url": "https://www.boe.es/eli/es/l/2021/05/20/7/con",
-  "id": "es-l-7-2021"
+  "titol": "Proposta de reglament sobre la seguretat del subministrament de combustibles líquids (COM(2026) 1160)",
+  "url": "https://energy.ec.europa.eu/publications/regulation-security-supply-liquid-fuels-com20261160-and-its-annexes_en",
+  "id": "ue-com-2026-1160"
  },
  {
   "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2026-11-27",
+  "ambit": "UE",
+  "data": "2026-12-02",
   "estat": "Vigent",
   "fonts": [
    "Nuclear"
   ],
   "origen": "alarma",
-  "rang": "Ordre",
-  "relacions": "Modifica l'Ordre ETD/374/2022 i s'emmarca en el règim de responsabilitat de la Llei 25/1964. Publicada al BOE el 4/12/2026 (BOE-A-2026-25483).",
-  "resum": "Amplia la cobertura de reassegurança pública de la responsabilitat civil per danys nuclears: hi inclou les despeses de defensa jurídica i els interessos legals de les reclamacions per danys a les persones. La cobertura s'estén de l'any 10 a l'any 30 després d'un accident.",
-  "revisar": true,
-  "subsectors": [
-   "Generació"
-  ],
-  "titol": "Ordre ECM/1314/2026, de 27 de novembre, que modifica l'Ordre ETD/374/2022 sobre el règim de reassegurança del Consorci de Compensació d'Assegurances per danys nuclears",
-  "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25483.pdf",
-  "id": "es-o-ecm-1314-2026"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2020-02-07",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Ordre",
-  "relacions": "Desenvolupa la Llei 32/2014 i el RD 244/2016. Va derogar les ordres ITC/3022/2007 i ITC/3747/2006. Hi ha en tramitació una modificació per als punts de recàrrega, informada per la CNMC.",
-  "resum": "Regula el control metrològic de comptadors d'electricitat de baixa tensió, aigua, gas, taxímetres i altres instruments. Per als comptadors elèctrics fixa una vida útil de 15 anys, sense verificació periòdica i sense reparació possible. En vigor des del 24 d'octubre del 2020.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Distribució"
-  ],
-  "titol": "Ordre ICT/155/2020, control metrològic de l'Estat de determinats instruments de mesura (inclosos els comptadors elèctrics)",
-  "url": "https://www.boe.es/eli/es/o/2020/02/07/ict155/con",
-  "id": "es-o-ict-155-2020"
- },
- {
-  "afegit": "2026-12-08",
-  "ambit": "Estat",
-  "data": "2022-11-29",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries",
-   "Solar FV",
-   "Eòlica"
-  ],
-  "origen": "inventari",
-  "rang": "Ordre",
-  "relacions": "PERTE ERHA (Pla de Recuperació). Desenvolupa l'Estratègia d'Emmagatzematge Energètic. Publicada al BOE l'1/12/2022 (BOE-A-2022-20160).",
-  "resum": "Bases dels ajuts a projectes innovadors d'emmagatzematge hibridat amb plantes renovables (bateries al costat de parcs solars o eòlics), amb neutralitat tecnològica i finançament dels fons Next Generation EU.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Generació"
-  ],
-  "titol": "Ordre TED/1177/2022, de 29 de novembre, bases reguladores dels ajuts a projectes innovadors d'emmagatzematge energètic hibridat amb generació renovable",
-  "url": "https://www.boe.es/eli/es/o/2022/11/29/ted1177",
-  "id": "es-o-ted-1177-2022"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2026-11-26",
-  "estat": "Vigent",
-  "fonts": [
-   "Gas natural",
-   "Petroli"
-  ],
-  "origen": "alarma",
-  "rang": "Ordre",
-  "relacions": "Modifica l'Ordre TED/1315/2022, dictada en execució de la sentència del Tribunal Suprem de 16/11/2021. Publicada al BOE el 30/11/2026 (BOE-A-2026-25083).",
-  "resum": "Ajusta les subhastes de subministrament de combustible i els preus de referència de la generació dels territoris no peninsulars amb règim retributiu addicional, i hi afegeix una disposició transitòria. A partir d'ara els costos de transport i d'entrega al port compten en el preu de referència del gas natural a Canàries i Melilla.",
+  "rang": "Comunicació",
+  "relacions": "No modifica cap norma: es recolza en el marc de recerca Euratom i anticipa legislació futura. Presentada el 2/12/2026 (IP/26/2599).",
+  "resum": "Primera estratègia europea de fusió: vol les primeres centrals comercials construïdes i operatives el 2034, amb una planta pilot de fusió magnètica i una instal·lació de fusió làser complementàries a l'ITER. Anuncia una associació publicoprivada i un futur marc regulador europeu de la fusió.",
   "revisar": true,
   "subsectors": [
    "Generació",
+   "Planificació"
+  ],
+  "titol": "Comunicació de la Comissió «Estratègia de la Unió Europea per al lideratge en energia de fusió» (COM(2026) 1170)",
+  "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+  "id": "ue-com-2026-1170"
+ },
+ {
+  "id": "boe-a-2026-26174",
+  "titol": "Resolución de 2 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la reserva de capacidad de acceso para contratos de corto y largo plazo en las instalaciones gasistas.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-02",
+  "estat": "Vigent",
+  "subsectors": [
    "Mercat"
   ],
-  "titol": "Ordre TED/1279/2026, de 26 de novembre, que modifica l'Ordre TED/1315/2022 sobre subhastes de combustible i valors unitaris de referència als territoris no peninsulars",
-  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25083",
-  "id": "es-o-ted-1279-2026"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2025-12-23",
-  "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
-  "origen": "revisió",
-  "rang": "Ordre",
-  "relacions": "Aplica la metodologia del RD 148/2021. La proposta d'ordre per al 2027 la substituirà.",
-  "resum": "Fixa els preus dels càrrecs que es facturen el 2026 i diversos costos regulats del sistema elèctric per a aquest exercici.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Comercialització",
-   "Regulador"
-  ],
-  "titol": "Ordre TED/1524/2025, preus dels càrrecs del sistema elèctric i diversos costos regulats per al 2026",
-  "url": "https://www.boe.es/eli/es/o/2025/12/23/ted1524",
-  "id": "es-o-ted-1524-2025"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2021-04-19",
-  "estat": "Substituïda",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Ordre",
-  "relacions": "Aplica el RD 148/2021. Les ordres anuals posteriors l'han substituïda; la vigent és l'Ordre TED/1524/2025.",
-  "resum": "Primera ordre de preus dels càrrecs amb la metodologia del RD 148/2021, aplicable de l'1 de juny al 31 de desembre del 2021; incloïa els càrrecs per als punts de recàrrega públics.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Comercialització"
-  ],
-  "titol": "Ordre TED/371/2021, primers preus dels càrrecs del sistema elèctric (juny–desembre del 2021)",
-  "url": "https://www.boe.es/eli/es/o/2021/04/19/ted371",
-  "id": "es-o-ted-371-2021"
- },
- {
-  "afegit": "2026-12-08",
-  "ambit": "Estat",
-  "data": "2025-05-28",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries",
-   "Hidràulica",
-   "Solar FV",
-   "Eòlica"
-  ],
-  "origen": "inventari",
-  "rang": "Ordre",
-  "relacions": "Cofinançada amb FEDER 2021-2027 (objectiu específic 2.3). Publicada al BOE el 29/05/2025 (BOE-A-2025-10668).",
-  "resum": "Bases dels ajuts a projectes innovadors d'emmagatzematge: bateries stand-alone connectades a la xarxa, bombeig hidràulic nou o existent, emmagatzematge tèrmic i emmagatzematge hibridat amb renovables. Cofinançament FEDER del 40 % al 85 % segons la regió.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Generació",
-   "Transport"
-  ],
-  "titol": "Ordre TED/535/2025, de 28 de maig, bases reguladores dels ajuts a projectes innovadors d'emmagatzematge energètic cofinançables amb fons de la UE",
-  "url": "https://www.boe.es/boe/dias/2025/05/29/pdfs/BOE-A-2025-10668.pdf",
-  "id": "es-o-ted-535-2025"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2020-07-16",
-  "estat": "Modificada",
-  "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Ordre",
-  "relacions": "Desenvolupa el Reg. (UE) 2016/631, el Reg. (UE) 2016/1388 i el Reg. (UE) 2016/1447. Completat pel RD 1064/2026 per a l'emmagatzematge.",
-  "resum": "Aplica a Espanya els codis de xarxa europeus de connexió (generadors, demanda i HVDC) i defineix el procés de verificació del compliment.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Transport",
-   "Distribució",
-   "Operació del sistema",
-   "Emmagatzematge"
-  ],
-  "titol": "Orden TED/749/2020, requisits tècnics de connexió a la xarxa per a l'aplicació dels codis de xarxa",
-  "url": "https://www.boe.es/eli/es/o/2020/07/16/ted749",
-  "id": "es-o-ted-749-2020"
- },
- {
-  "afegit": "2026-12-08",
-  "ambit": "Estat",
-  "data": "2024-07-24",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries",
-   "Solar FV",
-   "Eòlica"
-  ],
-  "origen": "inventari",
-  "rang": "Ordre",
-  "relacions": "Pla de Recuperació (Next Generation EU). Publicada al BOE el 27/07/2024 (BOE-A-2024-15566).",
-  "resum": "Bases dels ajuts a la cadena de valor de les renovables. Inclou la fabricació i el muntatge de bateries, cel·les i paquets de bateries per a ús estacionari, i n'exclou les destinades principalment a la mobilitat elèctrica.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Generació"
-  ],
-  "titol": "Ordre TED/788/2024, de 24 de juliol, bases reguladores dels ajuts a projectes de la cadena de valor de les energies renovables (incloses les bateries)",
-  "url": "https://www.boe.es/eli/es/o/2024/07/24/ted788",
-  "id": "es-o-ted-788-2024"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2026-08-12",
-  "estat": "Vigent",
-  "fonts": [
-   "Nuclear"
-  ],
-  "origen": "inventari",
-  "rang": "Ordre",
+  "resum": "Publicada al BOE del 12/12/2026 (Comisión Nacional De Los Mercados Y La Competencia). Fitxa afegida automàticament: pendent de revisar i resumir.",
   "relacions": "",
-  "resum": "Allarga l'explotació d'Almaraz fins al 8/06/2030, amb informe favorable del CSN. El calendari general de tancament nuclear es manté el 2035.",
-  "revisar": false,
-  "subsectors": [
-   "Generació"
-  ],
-  "titol": "Orden TED/864/2026, renovació de l'autorització d'explotació de la central nuclear d'Almaraz I i II",
-  "url": "https://elperiodicodelaenergia.com/el-gobierno-prorroga-la-central-nuclear-de-almaraz-hasta-2030-tras-casi-un-ano-de-negociacion/",
-  "id": "es-o-ted-864-2026"
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26174",
+  "origen": "github",
+  "afegit": "2026-12-13",
+  "revisar": true
  },
  {
-  "afegit": "2026-12-03",
+  "afegit": "2026-12-07",
   "ambit": "Estat",
-  "data": "2026-09-15",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries",
-   "Gas natural",
-   "Hidràulica"
-  ],
-  "origen": "inventari",
-  "rang": "Ordre",
-  "relacions": "La CNMC el desenvoluparà per circulars.",
-  "resum": "Crea el mercat de capacitat amb subhastes gestionades per REE. En la subhasta principal, la capacitat nova ha de ser renovable, emmagatzematge o demanda.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Operació del sistema",
-   "Emmagatzematge"
-  ],
-  "titol": "Orden TED/966/2026, mercat de capacitat del sistema elèctric peninsular",
-  "url": "https://www.boe.es/boe/dias/2026/09/17/pdfs/BOE-A-2026-19329.pdf",
-  "id": "es-o-ted-966-2026"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2022-03-22",
-  "estat": "Substituïda",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Planificació",
-  "relacions": "Tres modificacions puntuals (2024, juliol de 2025 i juliol de 2026). Substituïda per la Planificació Horitzó 2030 (Acord CM 20/11/2026, BOE 26/11/2026). Inclou la subestació Francolí de 220 kV (Tarragona), en servei des de març de 2026.",
-  "resum": "Planificació vinculant de la xarxa de Redeia/REE.",
-  "revisar": true,
-  "subsectors": [
-   "Transport",
-   "Planificació"
-  ],
-  "titol": "Pla de desenvolupament de la xarxa de transport d'energia elèctrica 2021-2026",
-  "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/julio/el-gobierno-aprueba-la-tercera-modificacion-de-aspectos-puntales.html",
-  "id": "es-planif-2021-2026"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2026-11-20",
-  "estat": "Vigent",
+  "data": "2026-12-01",
+  "estat": "En tramitació",
   "fonts": [
    "Totes"
   ],
   "origen": "alarma",
-  "rang": "Planificació",
-  "relacions": "Substitueix el Pla 2021-2026. Desenvolupa l'escenari del PNIEC 2023-2030. Publicada al BOE el 26/11/2026 per Resolució de 24/11/2026 de la Secretaria d'Estat d'Energia. A Catalunya preveu un 50 % més de capacitat (3.800 MW), amb noves subestacions com la Químico (polígon petroquímic de Tarragona), Móra d'Ebre, Salt i el Cardener, i una línia de 400 kV al port de Barcelona. Inversions addicionals: RD 640/2026. Tramitació simplificada de la repotenciació: RDL 18/2026.",
-  "resum": "Planificació vinculant de la xarxa de Redeia/REE fins al 2030: 17.142 M€ d'inversió, 6.707 km de línies noves, repotenciació de 8.164 km de línies existents i 193 parcs de subestació. Dona capacitat a uns 47 GW de demanda nova (indústria, hidrogen, centres de dades i habitatge).",
-  "revisar": false,
+  "rang": "Resolució",
+  "relacions": "Aplica la Circular 3/2020, modificada per la Circular 1/2025, en el marc de les circulars de retribució 2026-2031. Informació pública de l'1 al 16/12/2026.",
+  "resum": "Fixa els peatges d'accés a les xarxes elèctriques aplicables el 2027, amb la memòria i el model d'assignació publicats. És l'aplicació anual de la metodologia de peatges de la CNMC.",
+  "revisar": true,
   "subsectors": [
    "Transport",
-   "Planificació",
-   "Operació del sistema"
+   "Distribució",
+   "Consumidors"
   ],
-  "titol": "Planificació de la xarxa de transport d'energia elèctrica Horitzó 2030 (Acord del Consell de Ministres de 20/11/2026)",
-  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24895",
-  "id": "es-planif-2030"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2024-09-24",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Pla",
-  "relacions": "",
-  "resum": "Full de ruta energètic: 81 % de generació elèctrica renovable el 2030.",
-  "revisar": false,
-  "subsectors": [
-   "Planificació"
-  ],
-  "titol": "Pla Nacional Integrat d'Energia i Clima (PNIEC) 2023-2030",
-  "url": "https://www.miteco.gob.es/es/energia/estrategia-normativa/pniec-23-30.html",
-  "id": "es-pniec"
+  "titol": "Proposta de resolució de la CNMC que estableix els valors dels peatges d'accés a les xarxes de transport i distribució d'electricitat per al 2027 (expedient RAP/DE/009/26)",
+  "url": "https://www.cnmc.es/consultas-publicas/energia/propuesta-resolucion-peajes-acceso-2027",
+  "id": "cnmc-res-peatges-2027"
  },
  {
   "afegit": "2026-12-07",
@@ -946,29 +221,6 @@
   "titol": "Consulta pública prèvia sobre el projecte d'ordre de modalitats d'autoconsum amb emmagatzematge distribuït",
   "url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-878.html",
   "id": "es-po-autoconsum-emmagatzematge-2026"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2026-12-07",
-  "estat": "En tramitació",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "alarma",
-  "rang": "Projecte d'ordre",
-  "relacions": "Desenvolupa l'article 7 del RD 148/2021 i substituirà l'Ordre TED/1524/2025, vigent per al 2026. Audiència i informació pública del 7 al 15/12/2026.",
-  "resum": "Fixa per al 2027 els preus dels càrrecs, els dels punts de recàrrega d'accés públic, els unitaris per finançar els pagaments per capacitat, les anualitats de desajust i el sobrecost de la generació no peninsular. També recull l'exempció de càrrecs de les instal·lacions d'electròlisi d'hidrogen renovable i la retribució provisional d'OMIE.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Comercialització",
-   "Mercat",
-   "Operació del sistema"
-  ],
-  "titol": "Proposta d'ordre que estableix els preus dels càrrecs del sistema elèctric i diversos costos regulats per a l'exercici 2027",
-  "url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-879.html",
-  "id": "es-po-carrecs-2027"
  },
  {
   "afegit": "2026-12-07",
@@ -1061,88 +313,109 @@
   "id": "es-prd-ajustos-autoconsum-2026"
  },
  {
-  "afegit": "2026-12-03",
+  "id": "boe-a-2026-25924",
+  "titol": "Resolución de 30 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1358/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
   "ambit": "Estat",
-  "data": "2026-11-20",
+  "rang": "Resolució",
+  "data": "2026-11-30",
+  "estat": "Vigent",
+  "subsectors": [
+   "Distribució",
+   "Mercat",
+   "Regulador"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 9/12/2026 (Comisión Nacional De Los Mercados Y La Competencia). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25924",
+  "origen": "github",
+  "afegit": "2026-12-13",
+  "revisar": true
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2026-11-27",
+  "estat": "Vigent",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "alarma",
+  "rang": "Ordre",
+  "relacions": "Modifica l'Ordre ETD/374/2022 i s'emmarca en el règim de responsabilitat de la Llei 25/1964. Publicada al BOE el 4/12/2026 (BOE-A-2026-25483).",
+  "resum": "Amplia la cobertura de reassegurança pública de la responsabilitat civil per danys nuclears: hi inclou les despeses de defensa jurídica i els interessos legals de les reclamacions per danys a les persones. La cobertura s'estén de l'any 10 a l'any 30 després d'un accident.",
+  "revisar": true,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Ordre ECM/1314/2026, de 27 de novembre, que modifica l'Ordre ETD/374/2022 sobre el règim de reassegurança del Consorci de Compensació d'Assegurances per danys nuclears",
+  "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25483.pdf",
+  "id": "es-o-ecm-1314-2026"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2026-11-27",
   "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
   "origen": "alarma",
-  "rang": "Reial decret",
-  "relacions": "Desenvolupa el RDL 7/2026. Publicat al BOE el 21/11/2026 (BOE-A-2026-24439).",
-  "resum": "Fixa condicions d'accés i connexió per als centres de dades grans i obliga alguns a cobrir el consum amb renovables casades hora a hora; també imposa obligacions d'informació energètica.",
+  "rang": "Resolució",
+  "relacions": "Modifica la Resolució de 3/11/2026, dins el sistema CAE (RD 36/2023). Publicada al BOE el 3/12/2026 (BOE-A-2026-25446).",
+  "resum": "Retoca els annexos que fixen els coeficients de correcció per als edificis residencials que substitueixen una caldera per una bomba de calor hidrònica elèctrica. Afecta el càlcul dels estalvis reconeguts en aquestes actuacions d'electrificació de la calefacció.",
   "revisar": true,
   "subsectors": [
-   "Consumidors",
-   "Transport",
-   "Distribució",
-   "Planificació"
+   "Consumidors"
   ],
-  "titol": "Reial decret 1032/2026, requisits de sostenibilitat energètica, mediambiental i de resiliència i sobirania digital dels centres de dades",
-  "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24439.pdf",
-  "id": "es-rd-1032-2026"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2013-12-27",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Completat per les circulars de la CNMC del període 2026-2031.",
-  "resum": "Retribució de la xarxa de transport (Redeia/REE).",
-  "revisar": false,
-  "subsectors": [
-   "Transport"
-  ],
-  "titol": "Reial decret 1047/2013, metodologia de retribució del transport d'electricitat",
-  "url": "https://www.boe.es/eli/es/rd/2013/12/27/1047/con",
-  "id": "es-rd-1047-2013"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2013-12-27",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Completat per la Circular CNMC 8/2025.",
-  "resum": "Retribució de les distribuïdores.",
-  "revisar": false,
-  "subsectors": [
-   "Distribució"
-  ],
-  "titol": "Reial decret 1048/2013, metodologia de retribució de la distribució d'electricitat",
-  "url": "https://www.boe.es/eli/es/rd/2013/12/27/1048/con",
-  "id": "es-rd-1048-2013"
+  "titol": "Resolució de 27 de novembre de 2026, que modifica els annexos I, II, IV i V de la Resolució de 3 de novembre de 2026 sobre coeficients de correcció per substitució de caldera per bomba de calor",
+  "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25446.pdf",
+  "id": "es-res-bomba-calor-2026"
  },
  {
   "afegit": "2026-12-07",
   "ambit": "Estat",
-  "data": "2014-12-12",
-  "estat": "Modificada",
+  "data": "2026-11-27",
+  "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Modifica el RD 842/2002.",
-  "resum": "Afegeix al REBT la instrucció tècnica de les instal·lacions de recàrrega de vehicles elèctrics i modifica altres ITC.",
+  "origen": "alarma",
+  "rang": "Resolució",
+  "relacions": "Desenvolupa el sistema CAE del RD 36/2023. Publicada al BOE el 4/12/2026 (BOE-A-2026-25540).",
+  "resum": "Fixa com funciona la plataforma electrònica on es gestionen els certificats d'estalvi energètic. És l'eina operativa amb què els subjectes obligats acrediten els estalvis del sistema CAE.",
   "revisar": true,
   "subsectors": [
-   "Distribució",
-   "Consumidors"
+   "Consumidors",
+   "Mercat"
   ],
-  "titol": "Reial decret 1053/2014, ITC-BT-52 d'instal·lacions de recàrrega de vehicles elèctrics",
-  "url": "https://www.boe.es/eli/es/rd/2014/12/12/1053/con",
-  "id": "es-rd-1053-2014"
+  "titol": "Resolució de 27 de novembre de 2026, que aprova el procediment de funcionament de la plataforma electrònica del sistema de certificats d'estalvi energètic (CAE)",
+  "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25540.pdf",
+  "id": "es-res-cae-plataforma-2026"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2026-11-26",
+  "estat": "Vigent",
+  "fonts": [
+   "Gas natural",
+   "Petroli"
+  ],
+  "origen": "alarma",
+  "rang": "Ordre",
+  "relacions": "Modifica l'Ordre TED/1315/2022, dictada en execució de la sentència del Tribunal Suprem de 16/11/2021. Publicada al BOE el 30/11/2026 (BOE-A-2026-25083).",
+  "resum": "Ajusta les subhastes de subministrament de combustible i els preus de referència de la generació dels territoris no peninsulars amb règim retributiu addicional, i hi afegeix una disposició transitòria. A partir d'ara els costos de transport i d'entrega al port compten en el preu de referència del gas natural a Canàries i Melilla.",
+  "revisar": true,
+  "subsectors": [
+   "Generació",
+   "Mercat"
+  ],
+  "titol": "Ordre TED/1279/2026, de 26 de novembre, que modifica l'Ordre TED/1315/2022 sobre subhastes de combustible i valors unitaris de referència als territoris no peninsulars",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25083",
+  "id": "es-o-ted-1279-2026"
  },
  {
   "afegit": "2026-12-03",
@@ -1243,288 +516,270 @@
  {
   "afegit": "2026-12-07",
   "ambit": "Estat",
-  "data": "2007-08-24",
-  "estat": "Modificada",
+  "data": "2026-11-26",
+  "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Desenvolupa la Llei 24/2013. El control metrològic dels comptadors el regulen el RD 244/2016 i l'Ordre ICT/155/2020.",
-  "resum": "Classifica els punts de mesura (tipus 1 a 5), fixa els requisits dels equips de mesura i comunicació i qui és l'encarregat de la lectura.",
+  "origen": "alarma",
+  "rang": "Resolució",
+  "relacions": "Desenvolupa la disposició transitòria tercera i l'article 13 del RDL 7/2026. Difosa pel MITECO durant la setmana del 30/11 al 7/12/2026.",
+  "resum": "Allibera 560,15 MW de capacitat d'accés de demanda en 21 nusos procedents de renúncies a permisos i obre un termini de quatre mesos per sol·licitar-la. Un cop tancat, els gestors de xarxa prioritzen els consums classificats d'alta prioritat.",
   "revisar": true,
   "subsectors": [
+   "Transport",
    "Distribució",
    "Consumidors",
+   "Planificació"
+  ],
+  "titol": "Resolució de la Secretaria d'Estat d'Energia de 26 de novembre de 2026, que publica els nusos i les capacitats d'accés de demanda reservades per renúncies (DT 3a del RDL 7/2026)",
+  "url": "https://www.miteco.gob.es/en/energia/energia-electrica/electricidad/acceso-conexion/liberacion-capacidad-dt3-rd-ley-7-2026.html",
+  "id": "es-res-see-dt3-rdl7-2026"
+ },
+ {
+  "id": "boe-a-2026-25812",
+  "titol": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-11-26",
+  "estat": "Vigent",
+  "subsectors": [
+   "Comunitats energètiques",
+   "Generació"
+  ],
+  "fonts": [
+   "Solar FV"
+  ],
+  "resum": "Publicada al BOE del 8/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25812",
+  "origen": "github",
+  "afegit": "2026-12-13",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26099",
+  "titol": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se modifica la de 15 de julio de 2024, por la que se amplían los plazos aprobados para la tecnología biomasa en la Resolución de 18 de julio de 2022, por la que se convoca la tercera subasta para el otorgamiento del régimen económico de energías renovables al amparo de lo dispuesto en la Orden TED/1161/2020, de 4 de diciembre.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-11-26",
+  "estat": "Vigent",
+  "subsectors": [
+   "Generació"
+  ],
+  "fonts": [
+   "Biomassa i biogàs"
+  ],
+  "resum": "Publicada al BOE del 11/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26099",
+  "origen": "github",
+  "afegit": "2026-12-13",
+  "revisar": true
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2026-11-20",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "alarma",
+  "rang": "Planificació",
+  "relacions": "Substitueix el Pla 2021-2026. Desenvolupa l'escenari del PNIEC 2023-2030. Publicada al BOE el 26/11/2026 per Resolució de 24/11/2026 de la Secretaria d'Estat d'Energia. A Catalunya preveu un 50 % més de capacitat (3.800 MW), amb noves subestacions com la Químico (polígon petroquímic de Tarragona), Móra d'Ebre, Salt i el Cardener, i una línia de 400 kV al port de Barcelona. Inversions addicionals: RD 640/2026. Tramitació simplificada de la repotenciació: RDL 18/2026.",
+  "resum": "Planificació vinculant de la xarxa de Redeia/REE fins al 2030: 17.142 M€ d'inversió, 6.707 km de línies noves, repotenciació de 8.164 km de línies existents i 193 parcs de subestació. Dona capacitat a uns 47 GW de demanda nova (indústria, hidrogen, centres de dades i habitatge).",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Planificació",
    "Operació del sistema"
   ],
-  "titol": "Reial decret 1110/2007, Reglament unificat de punts de mesura del sistema elèctric",
-  "url": "https://www.boe.es/eli/es/rd/2007/08/24/1110/con",
-  "id": "es-rd-1110-2007"
+  "titol": "Planificació de la xarxa de transport d'energia elèctrica Horitzó 2030 (Acord del Consell de Ministres de 20/11/2026)",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24895",
+  "id": "es-planif-2030"
  },
  {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2020-12-29",
-  "estat": "Modificada",
+  "data": "2026-11-20",
+  "estat": "Vigent",
   "fonts": [
-   "Solar FV",
-   "Eòlica",
+   "Totes"
+  ],
+  "origen": "alarma",
+  "rang": "Reial decret",
+  "relacions": "Desenvolupa el RDL 7/2026. Publicat al BOE el 21/11/2026 (BOE-A-2026-24439).",
+  "resum": "Fixa condicions d'accés i connexió per als centres de dades grans i obliga alguns a cobrir el consum amb renovables casades hora a hora; també imposa obligacions d'informació energètica.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Transport",
+   "Distribució",
+   "Planificació"
+  ],
+  "titol": "Reial decret 1032/2026, requisits de sostenibilitat energètica, mediambiental i de resiliència i sobirania digital dels centres de dades",
+  "url": "https://www.boe.es/boe/dias/2026/11/21/pdfs/BOE-A-2026-24439.pdf",
+  "id": "es-rd-1032-2026"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2026-11-20",
+  "estat": "Vigent",
+  "fonts": [
+   "CO₂ i emissions",
    "Bateries"
   ],
   "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Modificat pel RD 997/2025 i el RDL 7/2026 (demanda i emmagatzematge). El projecte d'ordre de concursos de capacitat per a noves instal·lacions eòliques (audiència oberta el 30/11/2026) en desenvolupa els articles 18 i 20.",
-  "resum": "Procediment d'accés i connexió, concursos de capacitat i garanties.",
+  "rang": "Reial decret llei",
+  "relacions": "Convalidat pel Congrés el 26/11/2026 (acord publicat al BOE el 28/11/2026, BOE-A-2026-25024). Transposa les Dir. (UE) 2023/959 i 2023/958 (ETS2). També modifica l'article 9.1 de la Llei 24/2013, i d'aquesta entrada en vigor depèn la futura ordre d'autoconsum amb emmagatzematge distribuït.",
+  "resum": "Modificació del règim de drets d'emissió; segons el sector, també afecta l'emmagatzematge dins l'autoconsum.",
   "revisar": true,
   "subsectors": [
-   "Transport",
-   "Distribució",
    "Generació",
-   "Emmagatzematge"
-  ],
-  "titol": "Reial decret 1183/2020, accés i connexió a les xarxes de transport i distribució",
-  "url": "https://www.boe.es/eli/es/rd/2020/12/29/1183/con",
-  "id": "es-rd-1183-2020"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2021-03-09",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Desenvolupa la Llei 24/2013. Els preus de cada any els fixen ordres ministerials: la primera va ser l'Ordre TED/371/2021 i la vigent per al 2026 és l'Ordre TED/1524/2025. Complementa els peatges de la Circular 3/2020 de la CNMC.",
-  "resum": "Fixa com es calculen i es reparteixen entre els consumidors els càrrecs que paguen els costos regulats no vinculats a les xarxes: el règim retributiu de renovables, cogeneració i residus, el 50 % del sobrecost dels territoris no peninsulars i les anualitats del dèficit. És la base de la factura amb tres períodes horaris des de l'1 de juny del 2021.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Comercialització",
-   "Regulador"
-  ],
-  "titol": "Reial decret 148/2021, metodologia de càlcul dels càrrecs del sistema elèctric",
-  "url": "https://www.boe.es/eli/es/rd/2021/03/09/148/con",
-  "id": "es-rd-148-2021"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2000-12-01",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "La part de subministrament i comercialització queda substituïda pel RD 88/2026.",
-  "resum": "Procediments d'autorització d'instal·lacions elèctriques i regles de les activitats de xarxa.",
-  "revisar": false,
-  "subsectors": [
-   "Transport",
-   "Distribució",
-   "Generació"
-  ],
-  "titol": "Reial decret 1955/2000, activitats de transport, distribució, comercialització, subministrament i autorització d'instal·lacions",
-  "url": "https://www.boe.es/eli/es/rd/2000/12/01/1955/con",
-  "id": "es-rd-1955-2000"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2014-03-28",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Modificat pel RD 446/2023 (incorporació de preus a termini).",
-  "resum": "Càlcul del PVPC per a comercialitzadores de referència.",
-  "revisar": false,
-  "subsectors": [
-   "Comercialització",
-   "Consumidors"
-  ],
-  "titol": "Reial decret 216/2014, preu voluntari per al petit consumidor (PVPC)",
-  "url": "https://www.boe.es/eli/es/rd/2014/03/28/216/con",
-  "id": "es-rd-216-2014"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2008-02-15",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Complementat pel RD 337/2014 per a les instal·lacions d'alta tensió.",
-  "resum": "Condicions tècniques i garanties de seguretat de les línies aèries i subterrànies d'alta tensió.",
-  "revisar": true,
-  "subsectors": [
-   "Transport",
-   "Distribució"
-  ],
-  "titol": "Reial decret 223/2008, Reglament de línies elèctriques d'alta tensió (ITC-LAT)",
-  "url": "https://www.boe.es/eli/es/rd/2008/02/15/223/con",
-  "id": "es-rd-223-2008"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2016-06-03",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Desenvolupa la Llei 32/2014. L'Ordre ICT/155/2020 en concreta els requisits per instrument.",
-  "resum": "Regula el control metrològic de l'Estat i l'avaluació de la conformitat dels instruments de mesura, entre ells els comptadors d'energia elèctrica activa.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Distribució"
-  ],
-  "titol": "Reial decret 244/2016, que desenvolupa la Llei 32/2014 de Metrologia",
-  "url": "https://www.boe.es/eli/es/rd/2016/06/03/244/con",
-  "id": "es-rd-244-2016"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2019-04-05",
-  "estat": "Modificada",
-  "fonts": [
-   "Solar FV",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Modificat pel RDL 7/2026 (5 km, gestor d'autoconsum) i actualitzat pel RD 1063/2026.",
-  "resum": "Modalitats d'autoconsum individual i col·lectiu, excedents i compensació simplificada.",
-  "revisar": false,
-  "subsectors": [
+   "Mercat",
    "Autoconsum",
-   "Comunitats energètiques",
    "Emmagatzematge"
   ],
-  "titol": "Reial decret 244/2019, autoconsum d'energia elèctrica",
-  "url": "https://www.boe.es/eli/es/rd/2019/04/05/244/con",
-  "id": "es-rd-244-2019"
+  "titol": "Reial decret llei 41/2026, que modifica la Llei 1/2005 de comerç de drets d'emissió",
+  "url": "",
+  "id": "es-rdl-41-2026"
  },
  {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2014-05-09",
-  "estat": "Modificada",
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2026-11-18",
+  "estat": "En tramitació",
   "fonts": [
-   "Totes"
+   "Bateries",
+   "Solar FV",
+   "Eòlica"
   ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Complementa el RD 223/2008 de línies d'alta tensió.",
-  "resum": "Condicions tècniques i garanties de seguretat de subestacions, centres de transformació i altres instal·lacions d'alta tensió.",
+  "origen": "inventari",
+  "rang": "Proposta legislativa",
+  "relacions": "Modificarà la RED III, la Dir. 2019/944 i la Dir. 2024/1788. Pendent d'adopció formal i publicació al DOUE.",
+  "resum": "Presumpció d'interès públic superior per a xarxes i renovables i terminis màxims de tramitació. Acord provisional del 18/11/2026.",
   "revisar": true,
   "subsectors": [
    "Transport",
    "Distribució",
-   "Generació"
+   "Planificació",
+   "Emmagatzematge"
   ],
-  "titol": "Reial decret 337/2014, Reglament d'instal·lacions elèctriques d'alta tensió (ITC-RAT)",
-  "url": "https://www.boe.es/eli/es/rd/2014/05/09/337/con",
-  "id": "es-rd-337-2014"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2023-01-24",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Transposa part de la Directiva (UE) 2023/1791 d'eficiència energètica.",
-  "resum": "Crea els certificats d'estalvi energètic, que les empreses obligades poden fer servir per complir les obligacions d'eficiència en lloc d'aportar al Fons Nacional d'Eficiència Energètica.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Comercialització"
-  ],
-  "titol": "Reial decret 36/2023, sistema de certificats d'estalvi energètic (CAE)",
-  "url": "https://www.boe.es/eli/es/rd/2023/01/24/36/con",
-  "id": "es-rd-36-2023"
+  "titol": "Paquet europeu de xarxes: directiva d'acceleració de permisos (xarxes, renovables, emmagatzematge)",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/grids-package-council-and-parliament-agree-to-streamline-permitting-for-a-faster-clean-energy-transition/",
+  "id": "ue-paquet-xarxes"
  },
  {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2014-06-06",
-  "estat": "Modificada",
+  "data": "2026-09-29",
+  "estat": "Vigent",
   "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Cogeneració",
-   "Biomassa i biogàs",
+   "Gas natural",
+   "Petroli"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret llei",
+  "relacions": "Modifica el RD 611/2026.",
+  "resum": "Allarga mesures fiscals i de preus de l'energia fins a final de 2026.",
+  "revisar": false,
+  "subsectors": [
+   "Consumidors",
+   "Mercat"
+  ],
+  "titol": "Reial decret llei 25/2026, pròrroga de mesures del Pla de resposta a la crisi a l'Orient Mitjà",
+  "url": "",
+  "id": "es-rdl-25-2026"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2026-09-15",
+  "estat": "Vigent",
+  "fonts": [
+   "Bateries",
+   "Gas natural",
    "Hidràulica"
   ],
   "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "",
-  "resum": "Règim retributiu específic de les instal·lacions renovables, de cogeneració i de residus.",
+  "rang": "Ordre",
+  "relacions": "La CNMC el desenvoluparà per circulars.",
+  "resum": "Crea el mercat de capacitat amb subhastes gestionades per REE. En la subhasta principal, la capacitat nova ha de ser renovable, emmagatzematge o demanda.",
   "revisar": false,
   "subsectors": [
-   "Generació"
+   "Mercat",
+   "Operació del sistema",
+   "Emmagatzematge"
   ],
-  "titol": "Reial decret 413/2014, producció a partir de renovables, cogeneració i residus",
-  "url": "https://www.boe.es/eli/es/rd/2014/06/06/413/con",
-  "id": "es-rd-413-2014"
+  "titol": "Orden TED/966/2026, mercat de capacitat del sistema elèctric peninsular",
+  "url": "https://www.boe.es/boe/dias/2026/09/17/pdfs/BOE-A-2026-19329.pdf",
+  "id": "es-o-ted-966-2026"
  },
  {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2023-06-13",
+  "data": "2026-08-12",
+  "estat": "Vigent",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "inventari",
+  "rang": "Ordre",
+  "relacions": "",
+  "resum": "Allarga l'explotació d'Almaraz fins al 8/06/2030, amb informe favorable del CSN. El calendari general de tancament nuclear es manté el 2035.",
+  "revisar": false,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Orden TED/864/2026, renovació de l'autorització d'explotació de la central nuclear d'Almaraz I i II",
+  "url": "https://elperiodicodelaenergia.com/el-gobierno-prorroga-la-central-nuclear-de-almaraz-hasta-2030-tras-casi-un-ano-de-negociacion/",
+  "id": "es-o-ted-864-2026"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Catalunya",
+  "data": "2026-07-30",
+  "estat": "En tramitació",
+  "fonts": [
+   "Eòlica",
+   "Solar FV"
+  ],
+  "origen": "inventari",
+  "rang": "Pla territorial sectorial (projecte de decret)",
+  "relacions": "Desenvolupa el PROENCAT 2050 i s'aplica amb el DL 22/2025. El Govern preveu una nova informació pública i l'aprovació definitiva cap a l'estiu del 2027. Fort rebuig municipal (prop de 290 municipis adherits a un manifest en contra).",
+  "resum": "Instrument de la Generalitat que ordena on es poden implantar els parcs eòlics i fotovoltaics per complir els objectius del PROENCAT 2050. La primera informació pública es va tancar el 30/07/2026 amb moltes al·legacions.",
+  "revisar": true,
+  "subsectors": [
+   "Generació",
+   "Planificació"
+  ],
+  "titol": "Pla Territorial Sectorial per a la Implantació de les Energies Renovables a Catalunya (PLATER)",
+  "url": "https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/ter/en-tramit/decret-plater",
+  "id": "cat-plater"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2026-07-29",
   "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
   "origen": "inventari",
   "rang": "Reial decret",
-  "relacions": "Modifica el RD 216/2014.",
-  "resum": "Incorpora progressivament els preus dels mercats a termini al càlcul del PVPC per reduir-ne la volatilitat.",
+  "relacions": "Lligat a la Planificació 2025-2030 en tramitació.",
+  "resum": "Permet 17.900 M€ addicionals d'inversió en xarxes fins al 2030, amb destinació acotada.",
   "revisar": false,
   "subsectors": [
-   "Comercialització",
-   "Consumidors"
+   "Transport",
+   "Distribució",
+   "Planificació"
   ],
-  "titol": "Reial decret 446/2023, que modifica el RD 216/2014 per indexar el PVPC a preus a termini",
-  "url": "https://www.boe.es/eli/es/rd/2023/06/13/446",
-  "id": "es-rd-446-2023"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2025-06-24",
-  "estat": "Modificada",
-  "fonts": [
-   "Hidrogen i gasos renovables"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Modificació tramitada el 2026 per finançar noves convocatòries amb fons del Pla de Recuperació. Vinculat a l'avantprojecte de llei de l'hidrogen.",
-  "resum": "Bases de les subvencions directes a projectes d'hidrogen renovable que participen a les subhastes del Banc Europeu de l'Hidrogen.",
-  "revisar": false,
-  "subsectors": [
-   "Emmagatzematge",
-   "Generació"
-  ],
-  "titol": "Reial decret 535/2025, ajuts a projectes espanyols del Banc Europeu de l'Hidrogen (subhasta com a servei)",
-  "url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-799.html",
-  "id": "es-rd-535-2025"
+  "titol": "Reial decret 640/2026, plans d'inversió de les xarxes de transport i distribució",
+  "url": "",
+  "id": "es-rd-640-2026"
  },
  {
   "afegit": "2026-12-03",
@@ -1552,177 +807,24 @@
  {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2026-07-29",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Lligat a la Planificació 2025-2030 en tramitació.",
-  "resum": "Permet 17.900 M€ addicionals d'inversió en xarxes fins al 2030, amb destinació acotada.",
-  "revisar": false,
-  "subsectors": [
-   "Transport",
-   "Distribució",
-   "Planificació"
-  ],
-  "titol": "Reial decret 640/2026, plans d'inversió de les xarxes de transport i distribució",
-  "url": "",
-  "id": "es-rd-640-2026"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2002-08-02",
+  "data": "2026-06-30",
   "estat": "Modificada",
   "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Completat pel RD 1053/2014 (ITC-BT-52, recàrrega de vehicles elèctrics). Les instal·lacions d'autoconsum hi han de complir segons el RD 244/2019.",
-  "resum": "Condicions tècniques i de seguretat de les instal·lacions de baixa tensió, amb les instruccions tècniques complementàries ITC-BT.",
-  "revisar": true,
-  "subsectors": [
-   "Distribució",
-   "Consumidors",
-   "Autoconsum"
-  ],
-  "titol": "Reial decret 842/2002, Reglament electrotècnic per a baixa tensió (REBT)",
-  "url": "https://www.boe.es/eli/es/rd/2002/08/02/842/con",
-  "id": "es-rd-842-2002"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2026-02-11",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Transposa part de la Dir. (UE) 2019/944.",
-  "resum": "Refon la regulació minorista: drets del consumidor, contractes, facturació, canvi de comercialitzador i agregador independent. El gruix s'aplica des del 12/06/2026.",
-  "revisar": false,
-  "subsectors": [
-   "Comercialització",
-   "Consumidors",
-   "Mercat"
-  ],
-  "titol": "Reial decret 88/2026, Reglament general de subministrament, comercialització i agregació d'energia elèctrica",
-  "url": "https://www.boe.es/eli/es/rd/2026/02/11/88",
-  "id": "es-rd-88-2026"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2017-10-06",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret",
-  "relacions": "Desenvolupa la Llei 24/2013. El PVPC del RD 216/2014 és la tarifa a la qual s'aplica el bo social.",
-  "resum": "Defineix el consumidor vulnerable i vulnerable sever, regula el bo social i els descomptes, i les garanties davant del tall de subministrament.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Comercialització"
-  ],
-  "titol": "Reial decret 897/2017, consumidor vulnerable, bo social i protecció dels consumidors domèstics d'electricitat",
-  "url": "https://www.boe.es/eli/es/rd/2017/10/06/897/con",
-  "id": "es-rd-897-2017"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2020-11-03",
-  "estat": "Vigent",
-  "fonts": [
    "Solar FV",
-   "Eòlica",
-   "Eòlica marina"
+   "Eòlica"
   ],
   "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "",
-  "resum": "Subhastes del règim econòmic d'energies renovables (REER).",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Mercat"
-  ],
-  "titol": "Reial decret 960/2020, règim econòmic d'energies renovables",
-  "url": "https://www.boe.es/eli/es/rd/2020/11/03/960/con",
-  "id": "es-rd-960-2020"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2024-09-24",
-  "estat": "Vigent",
-  "fonts": [
-   "Eòlica marina"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Consulta pública sobre l'ordre de bases de la primera subhasta (febrer 2026).",
-  "resum": "Procediment únic de concurrència per a l'eòlica marina. Objectiu d'1 a 3 GW el 2030.",
-  "revisar": false,
-  "subsectors": [
-   "Generació"
-  ],
-  "titol": "Reial decret 962/2024, producció elèctrica renovable en instal·lacions ubicades al mar",
-  "url": "https://www.boe.es/eli/es/rd/2024/09/24/962/con",
-  "id": "es-rd-962-2024"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2025-11-05",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret",
-  "relacions": "Origen dels requisits incorporats al RD 1064/2026.",
-  "resum": "Supervisió del control de tensió per la CNMC, mandats tècnics a l'operador del sistema i definició de potència instal·lada amb emmagatzematge.",
+  "rang": "Procediment d'operació",
+  "relacions": "Resolucions de la CNMC de 12/06/2025 i 30/06/2026. Seguiment trimestral per mandat del RD 997/2025.",
+  "resum": "Nou servei de control de tensió amb modalitats de consigna fixa i en temps real, obert a renovables.",
   "revisar": false,
   "subsectors": [
    "Operació del sistema",
-   "Regulador",
-   "Generació",
-   "Emmagatzematge"
-  ],
-  "titol": "Reial decret 997/2025, mesures urgents per al reforç del sistema elèctric",
-  "url": "https://www.boe.es/eli/es/rd/2025/11/05/997/con",
-  "id": "es-rd-997-2025"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2018-10-05",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "revisió",
-  "rang": "Reial decret llei",
-  "relacions": "Modifica la Llei 24/2013. L'autoconsum es va desenvolupar amb el RD 244/2019.",
-  "resum": "Va eliminar l'anomenat impost al sol, va reconèixer l'autoconsum compartit i va reforçar la protecció dels consumidors vulnerables.",
-  "revisar": true,
-  "subsectors": [
-   "Autoconsum",
-   "Consumidors",
    "Generació"
   ],
-  "titol": "Reial decret llei 15/2018, mesures urgents per a la transició energètica i la protecció dels consumidors",
-  "url": "https://www.boe.es/eli/es/rdl/2018/10/05/15/con",
-  "id": "es-rdl-15-2018"
+  "titol": "P.O. 7.4 Servei de control de tensió (Redeia/REE)",
+  "url": "https://www.boe.es/eli/es/res/2026/06/30/(1)",
+  "id": "ree-po-7-4"
  },
  {
   "afegit": "2026-12-03",
@@ -1752,98 +854,6 @@
  {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2020-06-23",
-  "estat": "Modificada",
-  "fonts": [
-   "Bateries",
-   "Solar FV",
-   "Eòlica"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret llei",
-  "relacions": "",
-  "resum": "Fites de tramitació dels permisos d'accés, hibridació, emmagatzematge i comunitats d'energies renovables.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Transport",
-   "Autoconsum",
-   "Emmagatzematge"
-  ],
-  "titol": "Reial decret llei 23/2020, mesures en energia per a la reactivació econòmica",
-  "url": "https://www.boe.es/eli/es/rdl/2020/06/23/23/con",
-  "id": "es-rdl-23-2020"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2026-09-29",
-  "estat": "Vigent",
-  "fonts": [
-   "Gas natural",
-   "Petroli"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret llei",
-  "relacions": "Modifica el RD 611/2026.",
-  "resum": "Allarga mesures fiscals i de preus de l'energia fins a final de 2026.",
-  "revisar": false,
-  "subsectors": [
-   "Consumidors",
-   "Mercat"
-  ],
-  "titol": "Reial decret llei 25/2026, pròrroga de mesures del Pla de resposta a la crisi a l'Orient Mitjà",
-  "url": "",
-  "id": "es-rdl-25-2026"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2026-11-20",
-  "estat": "Vigent",
-  "fonts": [
-   "CO₂ i emissions",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret llei",
-  "relacions": "Convalidat pel Congrés el 26/11/2026 (acord publicat al BOE el 28/11/2026, BOE-A-2026-25024). Transposa les Dir. (UE) 2023/959 i 2023/958 (ETS2). També modifica l'article 9.1 de la Llei 24/2013, i d'aquesta entrada en vigor depèn la futura ordre d'autoconsum amb emmagatzematge distribuït.",
-  "resum": "Modificació del règim de drets d'emissió; segons el sector, també afecta l'emmagatzematge dins l'autoconsum.",
-  "revisar": true,
-  "subsectors": [
-   "Generació",
-   "Mercat",
-   "Autoconsum",
-   "Emmagatzematge"
-  ],
-  "titol": "Reial decret llei 41/2026, que modifica la Llei 1/2005 de comerç de drets d'emissió",
-  "url": "",
-  "id": "es-rdl-41-2026"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
-  "data": "2025-06-24",
-  "estat": "Derogada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reial decret llei",
-  "relacions": "Part del contingut es va recuperar al RD 997/2025.",
-  "resum": "Resposta a l'apagada del 28/04/2025. El Congrés no el va convalidar el 22/07/2025.",
-  "revisar": false,
-  "subsectors": [
-   "Operació del sistema",
-   "Autoconsum"
-  ],
-  "titol": "Reial decret llei 7/2025, mesures urgents per al reforç del sistema elèctric (antiapagades)",
-  "url": "https://www.boe.es/eli/es/rdl/2025/06/24/7",
-  "id": "es-rdl-7-2025"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "Estat",
   "data": "2026-03-20",
   "estat": "Modificada",
   "fonts": [
@@ -1869,109 +879,70 @@
   "id": "es-rdl-7-2026"
  },
  {
-  "afegit": "2026-12-03",
+  "afegit": "2026-12-08",
   "ambit": "Estat",
-  "data": "2001-07-20",
-  "estat": "Modificada",
+  "data": "2026-03-05",
+  "estat": "En tramitació",
   "fonts": [
-   "Hidràulica"
+   "Hidràulica",
+   "Bateries"
   ],
   "origen": "inventari",
-  "rang": "Reial decret legislatiu",
-  "relacions": "",
-  "resum": "Règim de concessions d'aigua per a centrals hidroelèctriques i bombeig.",
-  "revisar": false,
+  "rang": "Consulta pública prèvia",
+  "relacions": "Consulta del 5/03 a l'1/04/2026, ja tancada. Afectaria el RD 1183/2020 (accés i connexió) i el text refós de la Llei d'Aigües (RDLeg 1/2001), i lliga amb l'objectiu de 22,5 GW d'emmagatzematge el 2030.",
+  "resum": "Prepara un reial decret que crearia un procediment únic i coordinat per a les autoritzacions, els permisos i la concessió d'aigua de les centrals hidroelèctriques reversibles (bombeig). La competència estatal s'aplicaria a partir de 50 MW o quan el projecte afecti més d'una comunitat.",
+  "revisar": true,
   "subsectors": [
+   "Emmagatzematge",
    "Generació"
   ],
-  "titol": "Reial decret legislatiu 1/2001, text refós de la Llei d'Aigües",
-  "url": "https://www.boe.es/eli/es/rdlg/2001/07/20/1/con",
-  "id": "es-rdleg-1-2001"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2026-11-27",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "alarma",
-  "rang": "Resolució",
-  "relacions": "Modifica la Resolució de 3/11/2026, dins el sistema CAE (RD 36/2023). Publicada al BOE el 3/12/2026 (BOE-A-2026-25446).",
-  "resum": "Retoca els annexos que fixen els coeficients de correcció per als edificis residencials que substitueixen una caldera per una bomba de calor hidrònica elèctrica. Afecta el càlcul dels estalvis reconeguts en aquestes actuacions d'electrificació de la calefacció.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors"
-  ],
-  "titol": "Resolució de 27 de novembre de 2026, que modifica els annexos I, II, IV i V de la Resolució de 3 de novembre de 2026 sobre coeficients de correcció per substitució de caldera per bomba de calor",
-  "url": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25446.pdf",
-  "id": "es-res-bomba-calor-2026"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "Estat",
-  "data": "2026-11-27",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "alarma",
-  "rang": "Resolució",
-  "relacions": "Desenvolupa el sistema CAE del RD 36/2023. Publicada al BOE el 4/12/2026 (BOE-A-2026-25540).",
-  "resum": "Fixa com funciona la plataforma electrònica on es gestionen els certificats d'estalvi energètic. És l'eina operativa amb què els subjectes obligats acrediten els estalvis del sistema CAE.",
-  "revisar": true,
-  "subsectors": [
-   "Consumidors",
-   "Mercat"
-  ],
-  "titol": "Resolució de 27 de novembre de 2026, que aprova el procediment de funcionament de la plataforma electrònica del sistema de certificats d'estalvi energètic (CAE)",
-  "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25540.pdf",
-  "id": "es-res-cae-plataforma-2026"
+  "titol": "Consulta pública prèvia sobre el reial decret de procediment coordinat per a centrals hidroelèctriques reversibles",
+  "url": "https://www.miteco.gob.es/va/energia/participacion/2026/detalle-participacion-publica-k-811.html",
+  "id": "es-cpp-rd-centrals-reversibles-2026"
  },
  {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2025-07-07",
+  "data": "2026-02-11",
   "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
   "origen": "inventari",
-  "rang": "Resolució",
-  "relacions": "Base de l'Orden TED/966/2026.",
-  "resum": "Fixa l'estàndard de fiabilitat en 1,5 hores i el VoLL que justifiquen el mercat de capacitat.",
+  "rang": "Reial decret",
+  "relacions": "Transposa part de la Dir. (UE) 2019/944.",
+  "resum": "Refon la regulació minorista: drets del consumidor, contractes, facturació, canvi de comercialitzador i agregador independent. El gruix s'aplica des del 12/06/2026.",
   "revisar": false,
   "subsectors": [
-   "Operació del sistema",
+   "Comercialització",
+   "Consumidors",
    "Mercat"
   ],
-  "titol": "Resolució de la DGPEM de 7/07/2025, estàndard de fiabilitat i valor de la càrrega perduda",
-  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-14438",
-  "id": "es-res-dgpem-2025-fiabilitat"
+  "titol": "Reial decret 88/2026, Reglament general de subministrament, comercialització i agregació d'energia elèctrica",
+  "url": "https://www.boe.es/eli/es/rd/2026/02/11/88",
+  "id": "es-rd-88-2026"
  },
  {
-  "afegit": "2026-12-07",
+  "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2026-11-26",
-  "estat": "Vigent",
+  "data": "2026-01-28",
+  "estat": "En tramitació",
   "fonts": [
-   "Totes"
+   "Hidrogen i gasos renovables"
   ],
-  "origen": "alarma",
-  "rang": "Resolució",
-  "relacions": "Desenvolupa la disposició transitòria tercera i l'article 13 del RDL 7/2026. Difosa pel MITECO durant la setmana del 30/11 al 7/12/2026.",
-  "resum": "Allibera 560,15 MW de capacitat d'accés de demanda en 21 nusos procedents de renúncies a permisos i obre un termini de quatre mesos per sol·licitar-la. Un cop tancat, els gestors de xarxa prioritzen els consums classificats d'alta prioritat.",
+  "origen": "inventari",
+  "rang": "Avantprojecte de llei",
+  "relacions": "Ha de transposar la Dir. (UE) 2024/1788 i adaptar la Llei 34/1998. Complementa el RD 611/2026 (garanties d'origen de gasos renovables) i les ajudes al Banc Europeu de l'Hidrogen (RD 535/2025).",
+  "resum": "Llei anunciada pel MITECO per donar marc legal al mercat d'hidrogen, impulsar-ne la inversió i adaptar els mercats als gasos renovables.",
   "revisar": true,
   "subsectors": [
-   "Transport",
-   "Distribució",
-   "Consumidors",
-   "Planificació"
+   "Emmagatzematge",
+   "Mercat",
+   "Transport"
   ],
-  "titol": "Resolució de la Secretaria d'Estat d'Energia de 26 de novembre de 2026, que publica els nusos i les capacitats d'accés de demanda reservades per renúncies (DT 3a del RDL 7/2026)",
-  "url": "https://www.miteco.gob.es/en/energia/energia-electrica/electricidad/acceso-conexion/liberacion-capacidad-dt3-rd-ley-7-2026.html",
-  "id": "es-res-see-dt3-rdl7-2026"
+  "titol": "Avantprojecte de llei de l'hidrogen i dels gasos renovables",
+  "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/enero/sara-aagesen-anuncia-un-anteproyecto-de-ley-para-afianzar-el-hid.html",
+  "id": "es-avl-hidrogen"
  },
  {
   "afegit": "2026-12-03",
@@ -1995,26 +966,116 @@
   "id": "ree-po-3-1-3-2-7-2"
  },
  {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2025-12-23",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Ordre",
+  "relacions": "Aplica la metodologia del RD 148/2021. La proposta d'ordre per al 2027 la substituirà.",
+  "resum": "Fixa els preus dels càrrecs que es facturen el 2026 i diversos costos regulats del sistema elèctric per a aquest exercici.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Comercialització",
+   "Regulador"
+  ],
+  "titol": "Ordre TED/1524/2025, preus dels càrrecs del sistema elèctric i diversos costos regulats per al 2026",
+  "url": "https://www.boe.es/eli/es/o/2025/12/23/ted1524",
+  "id": "es-o-ted-1524-2025"
+ },
+ {
   "afegit": "2026-12-03",
   "ambit": "Estat",
-  "data": "2026-06-30",
-  "estat": "Modificada",
+  "data": "2025-12-22",
+  "estat": "Vigent",
   "fonts": [
-   "Solar FV",
-   "Eòlica"
+   "Totes"
   ],
   "origen": "inventari",
-  "rang": "Procediment d'operació",
-  "relacions": "Resolucions de la CNMC de 12/06/2025 i 30/06/2026. Seguiment trimestral per mandat del RD 997/2025.",
-  "resum": "Nou servei de control de tensió amb modalitats de consigna fixa i en temps real, obert a renovables.",
+  "rang": "Circular CNMC",
+  "relacions": "Aprovada amb les circulars de taxa de retribució financera (6,58 %) i de transport.",
+  "resum": "Retribució de les distribuïdores per al període 2026-2031, amb inversions fins al 0,13 % del PIB.",
+  "revisar": false,
+  "subsectors": [
+   "Distribució"
+  ],
+  "titol": "Circular 8/2025 de la CNMC, metodologia de retribució de la distribució elèctrica",
+  "url": "https://www.cnmc.es/prensa/circulares-retribucion-electrica-20251222",
+  "id": "cnmc-circ-8-2025"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2025-12-22",
+  "estat": "Vigent",
+  "fonts": [
+   "Gas natural"
+  ],
+  "origen": "inventari",
+  "rang": "Circular CNMC",
+  "relacions": "Juntament amb la modificació de la Circular 5/2019 (transport) aprovada el 16/12/2025.",
+  "resum": "Fixa la taxa de retribució financera de les xarxes en el 6,58 % per al període 2026-2031.",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Distribució"
+  ],
+  "titol": "Circular de la CNMC de taxa de retribució financera 2026-2031 (electricitat i gas)",
+  "url": "https://www.cnmc.es/prensa/circulares-retribucion-electrica-20251222",
+  "id": "cnmc-circ-trf-2025"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2025-11-05",
+  "estat": "Vigent",
+  "fonts": [
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Origen dels requisits incorporats al RD 1064/2026.",
+  "resum": "Supervisió del control de tensió per la CNMC, mandats tècnics a l'operador del sistema i definició de potència instal·lada amb emmagatzematge.",
   "revisar": false,
   "subsectors": [
    "Operació del sistema",
-   "Generació"
+   "Regulador",
+   "Generació",
+   "Emmagatzematge"
   ],
-  "titol": "P.O. 7.4 Servei de control de tensió (Redeia/REE)",
-  "url": "https://www.boe.es/eli/es/res/2026/06/30/(1)",
-  "id": "ree-po-7-4"
+  "titol": "Reial decret 997/2025, mesures urgents per al reforç del sistema elèctric",
+  "url": "https://www.boe.es/eli/es/rd/2025/11/05/997/con",
+  "id": "es-rd-997-2025"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Catalunya",
+  "data": "2025-10-28",
+  "estat": "Vigent",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Decret llei",
+  "relacions": "Convalidat pel Parlament (Resolució 462/XV, 24/11/2025). Substitueix l'intent del DL 12/2025.",
+  "resum": "Reforma la normativa catalana de renovables, regula per primer cop les bateries i les comunitats energètiques, i simplifica instal·lacions de 100 a 500 kW.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Comunitats energètiques",
+   "Autoconsum",
+   "Planificació",
+   "Emmagatzematge"
+  ],
+  "titol": "Decret llei 22/2025, per augmentar la resiliència del subministrament elèctric a Catalunya",
+  "url": "https://portaljuridic.gencat.cat/eli/es-ct/dl/2025/10/28/22",
+  "id": "cat-dl-22-2025"
  },
  {
   "afegit": "2026-12-03",
@@ -2037,292 +1098,223 @@
   "id": "ree-po-9-2-14-4"
  },
  {
-  "afegit": "2026-12-07",
-  "ambit": "UE",
-  "data": "2026-12-02",
-  "estat": "En tramitació",
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2025-07-07",
+  "estat": "Vigent",
   "fonts": [
    "Totes"
   ],
-  "origen": "alarma",
-  "rang": "Proposta legislativa",
-  "relacions": "Modificaria els Reg. (UE) 2019/942 i 2024/1789 i derogaria els Reg. (UE) 2017/1938 i 2019/941. Procediment 2026/0374(COD), presentada per la Comissió el 2/12/2026 (IP/26/2596).",
-  "resum": "Fusiona en un sol marc transversal els règims separats de seguretat de subministrament de gas i de preparació davant riscos elèctrics, amb escenaris de crisi i avaluacions de risc i d'adequació conjunts. Reforça la cooperació transfronterera, les obligacions de resiliència de les infraestructures crítiques i el paper de l'ACER.",
-  "revisar": true,
+  "origen": "inventari",
+  "rang": "Resolució",
+  "relacions": "Base de l'Orden TED/966/2026.",
+  "resum": "Fixa l'estàndard de fiabilitat en 1,5 hores i el VoLL que justifiquen el mercat de capacitat.",
+  "revisar": false,
   "subsectors": [
    "Operació del sistema",
-   "Mercat",
-   "Transport",
-   "Regulador",
-   "Emmagatzematge"
-  ],
-  "titol": "Proposta de reglament sobre el reforç de la seguretat energètica en els sectors de l'electricitat i el gas (COM(2026) 1150)",
-  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2026%3A1150%3AFIN",
-  "id": "ue-com-2026-1150"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "UE",
-  "data": "2026-12-02",
-  "estat": "En tramitació",
-  "fonts": [
-   "Petroli",
-   "Hidrogen i gasos renovables",
-   "Biomassa i biogàs"
-  ],
-  "origen": "alarma",
-  "rang": "Proposta legislativa",
-  "relacions": "Derogaria la Directiva 2009/119/CE i la Dir. d'execució (UE) 2018/1581. Procediment 2026/0373(COD), presentada el 2/12/2026.",
-  "resum": "Converteix el règim europeu d'existències mínimes de petroli en un reglament directament aplicable i l'amplia als combustibles líquids en general. Respon al tancament de refineries i al pes creixent dels combustibles renovables i hipocarbònics, i converteix el grup de coordinació del petroli en grup de coordinació de combustibles.",
-  "revisar": true,
-  "subsectors": [
-   "Mercat",
-   "Emmagatzematge"
-  ],
-  "titol": "Proposta de reglament sobre la seguretat del subministrament de combustibles líquids (COM(2026) 1160)",
-  "url": "https://energy.ec.europa.eu/publications/regulation-security-supply-liquid-fuels-com20261160-and-its-annexes_en",
-  "id": "ue-com-2026-1160"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "UE",
-  "data": "2026-12-02",
-  "estat": "Vigent",
-  "fonts": [
-   "Nuclear"
-  ],
-  "origen": "alarma",
-  "rang": "Comunicació",
-  "relacions": "No modifica cap norma: es recolza en el marc de recerca Euratom i anticipa legislació futura. Presentada el 2/12/2026 (IP/26/2599).",
-  "resum": "Primera estratègia europea de fusió: vol les primeres centrals comercials construïdes i operatives el 2034, amb una planta pilot de fusió magnètica i una instal·lació de fusió làser complementàries a l'ITER. Anuncia una associació publicoprivada i un futur marc regulador europeu de la fusió.",
-  "revisar": true,
-  "subsectors": [
-   "Generació",
-   "Planificació"
-  ],
-  "titol": "Comunicació de la Comissió «Estratègia de la Unió Europea per al lideratge en energia de fusió» (COM(2026) 1170)",
-  "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-  "id": "ue-com-2026-1170"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2003-10-13",
-  "estat": "Modificada",
-  "fonts": [
-   "CO₂ i emissions",
-   "Gas natural"
-  ],
-  "origen": "inventari",
-  "rang": "Directiva",
-  "relacions": "Transposada per la Llei 1/2005, modificada pel RDL 41/2026.",
-  "resum": "Sistema europeu de drets d'emissió que afecta el cost de la generació fòssil.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
    "Mercat"
   ],
-  "titol": "Directiva 2003/87/CE, comerç de drets d'emissió de gasos d'efecte hivernacle (EU ETS)",
-  "url": "https://eur-lex.europa.eu/eli/dir/2003/87/oj",
-  "id": "ue-dir-2003-87"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "UE",
-  "data": "2009-09-14",
-  "estat": "Vigent",
-  "fonts": [
-   "Petroli"
-  ],
-  "origen": "revisió",
-  "rang": "Directiva",
-  "relacions": "La proposta COM(2026) 1160 la substituiria per un reglament.",
-  "resum": "Obliga els estats a mantenir reserves mínimes de petroli i productes petrolífers per afrontar crisis de subministrament.",
-  "revisar": true,
-  "subsectors": [
-   "Operació del sistema"
-  ],
-  "titol": "Directiva 2009/119/CE, reserves mínimes de petroli i productes petrolífers",
-  "url": "https://eur-lex.europa.eu/eli/dir/2009/119/oj",
-  "id": "ue-dir-2009-119"
+  "titol": "Resolució de la DGPEM de 7/07/2025, estàndard de fiabilitat i valor de la càrrega perduda",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-14438",
+  "id": "es-res-dgpem-2025-fiabilitat"
  },
  {
   "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2009-06-25",
+  "ambit": "Estat",
+  "data": "2025-06-24",
   "estat": "Modificada",
   "fonts": [
-   "Nuclear"
-  ],
-  "origen": "inventari",
-  "rang": "Directiva Euratom",
-  "relacions": "Modificada per la Dir. 2014/87/Euratom.",
-  "resum": "Marc comunitari de seguretat nuclear i independència del regulador.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Regulador"
-  ],
-  "titol": "Directiva 2009/71/Euratom, seguretat nuclear de les instal·lacions nuclears",
-  "url": "https://eur-lex.europa.eu/eli/dir/2009/71/oj",
-  "id": "ue-dir-2009-71"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2011-07-19",
-  "estat": "Vigent",
-  "fonts": [
-   "Nuclear"
-  ],
-  "origen": "inventari",
-  "rang": "Directiva Euratom",
-  "relacions": "A Espanya: Enresa i el 7è Pla General de Residus Radioactius.",
-  "resum": "Programes nacionals de gestió de residus radioactius.",
-  "revisar": false,
-  "subsectors": [
-   "Generació"
-  ],
-  "titol": "Directiva 2011/70/Euratom, gestió del combustible gastat i dels residus radioactius",
-  "url": "https://eur-lex.europa.eu/eli/dir/2011/70/oj",
-  "id": "ue-dir-2011-70"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2014-07-08",
-  "estat": "Vigent",
-  "fonts": [
-   "Nuclear"
-  ],
-  "origen": "inventari",
-  "rang": "Directiva Euratom",
-  "relacions": "Modifica la Directiva 2009/71/Euratom. A Espanya s'aplica a través del CSN (Llei 15/1980) i de les autoritzacions d'explotació com l'Orden TED/864/2026 d'Almaraz.",
-  "resum": "Reforça el marc europeu de seguretat nuclear després de Fukushima: objectiu de seguretat per a centrals noves, revisions periòdiques i revisions temàtiques entre estats.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Regulador"
-  ],
-  "titol": "Directiva 2014/87/Euratom, que modifica la Directiva 2009/71/Euratom de seguretat nuclear",
-  "url": "https://eur-lex.europa.eu/eli/dir/2014/87/oj",
-  "id": "ue-dir-2014-87"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2018-12-11",
-  "estat": "Modificada",
-  "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Hidràulica",
-   "Biomassa i biogàs",
    "Hidrogen i gasos renovables"
   ],
   "origen": "inventari",
-  "rang": "Directiva",
-  "relacions": "Modificada per la Dir. (UE) 2023/2413 (RED III).",
-  "resum": "Objectius de renovables, autoconsum, comunitats d'energies renovables i garanties d'origen.",
+  "rang": "Reial decret",
+  "relacions": "Modificació tramitada el 2026 per finançar noves convocatòries amb fons del Pla de Recuperació. Vinculat a l'avantprojecte de llei de l'hidrogen.",
+  "resum": "Bases de les subvencions directes a projectes d'hidrogen renovable que participen a les subhastes del Banc Europeu de l'Hidrogen.",
   "revisar": false,
   "subsectors": [
-   "Generació",
-   "Autoconsum",
-   "Comunitats energètiques",
-   "Emmagatzematge"
+   "Emmagatzematge",
+   "Generació"
   ],
-  "titol": "Directiva (UE) 2018/2001, foment de l'energia procedent de fonts renovables (RED II)",
-  "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj",
-  "id": "ue-dir-2018-2001"
+  "titol": "Reial decret 535/2025, ajuts a projectes espanyols del Banc Europeu de l'Hidrogen (subhasta com a servei)",
+  "url": "https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-799.html",
+  "id": "es-rd-535-2025"
  },
  {
   "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2019-06-05",
-  "estat": "Modificada",
+  "ambit": "Estat",
+  "data": "2025-06-24",
+  "estat": "Derogada",
   "fonts": [
    "Totes"
   ],
   "origen": "inventari",
-  "rang": "Directiva",
-  "relacions": "Modificada per Dir. (UE) 2024/1711. Transposada a l'Estat, entre d'altres, pel RD 88/2026 i el RD 1065/2026.",
-  "resum": "Marc del mercat minorista i dels drets del consumidor: canvi de comercialitzador, agregació, comunitats ciutadanes d'energia, operadors de distribució.",
+  "rang": "Reial decret llei",
+  "relacions": "Part del contingut es va recuperar al RD 997/2025.",
+  "resum": "Resposta a l'apagada del 28/04/2025. El Congrés no el va convalidar el 22/07/2025.",
   "revisar": false,
   "subsectors": [
-   "Mercat",
-   "Consumidors",
-   "Distribució",
-   "Comunitats energètiques"
+   "Operació del sistema",
+   "Autoconsum"
   ],
-  "titol": "Directiva (UE) 2019/944, normes comunes del mercat interior de l'electricitat",
-  "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
-  "id": "ue-dir-2019-944"
+  "titol": "Reial decret llei 7/2025, mesures urgents per al reforç del sistema elèctric (antiapagades)",
+  "url": "https://www.boe.es/eli/es/rdl/2025/06/24/7",
+  "id": "es-rdl-7-2025"
  },
  {
   "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2023-09-13",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Directiva",
-  "relacions": "",
-  "resum": "Principi de primer l'eficiència energètica, objectius de reducció del consum i obligacions d'estalvi.",
-  "revisar": false,
-  "subsectors": [
-   "Consumidors"
-  ],
-  "titol": "Directiva (UE) 2023/1791, eficiència energètica",
-  "url": "https://eur-lex.europa.eu/eli/dir/2023/1791/oj",
-  "id": "ue-dir-2023-1791"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2023-10-18",
-  "estat": "Vigent",
+  "ambit": "Catalunya",
+  "data": "2025-06-03",
+  "estat": "Derogada",
   "fonts": [
    "Solar FV",
    "Eòlica",
-   "Hidrogen i gasos renovables",
-   "Biomassa i biogàs"
+   "Bateries"
   ],
   "origen": "inventari",
-  "rang": "Directiva",
-  "relacions": "Transposició parcial: RD 611/2026 (transport i combustibles renovables).",
-  "resum": "Objectiu del 42,5 % de renovables el 2030, zones d'acceleració i interès públic superior dels projectes renovables.",
+  "rang": "Decret llei",
+  "relacions": "Substituït pel DL 22/2025.",
+  "resum": "Declarava d'interès públic superior les renovables. El Parlament no el va convalidar el 17/07/2025.",
   "revisar": false,
   "subsectors": [
    "Generació",
-   "Planificació",
    "Emmagatzematge"
   ],
-  "titol": "Directiva (UE) 2023/2413, revisió de la directiva de renovables (RED III)",
-  "url": "https://eur-lex.europa.eu/eli/dir/2023/2413/oj",
-  "id": "ue-dir-2023-2413"
+  "titol": "Decret llei 12/2025, mesures urgents per augmentar la resiliència del subministrament elèctric",
+  "url": "",
+  "id": "cat-dl-12-2025"
  },
  {
-  "afegit": "2026-12-07",
-  "ambit": "UE",
-  "data": "2023-05-10",
+  "afegit": "2026-12-08",
+  "ambit": "Estat",
+  "data": "2025-05-28",
   "estat": "Vigent",
   "fonts": [
-   "CO₂ i emissions"
+   "Bateries",
+   "Hidràulica",
+   "Solar FV",
+   "Eòlica"
   ],
-  "origen": "revisió",
-  "rang": "Directiva",
-  "relacions": "Modifica la Directiva 2003/87/CE. A Espanya l'ha transposada el RDL 41/2026, que modifica la Llei 1/2005.",
-  "resum": "Reforça el sistema europeu de comerç de drets d'emissió: més reducció d'emissions per al 2030 i extensió al transport marítim, entre altres canvis.",
+  "origen": "inventari",
+  "rang": "Ordre",
+  "relacions": "Cofinançada amb FEDER 2021-2027 (objectiu específic 2.3). Publicada al BOE el 29/05/2025 (BOE-A-2025-10668).",
+  "resum": "Bases dels ajuts a projectes innovadors d'emmagatzematge: bateries stand-alone connectades a la xarxa, bombeig hidràulic nou o existent, emmagatzematge tèrmic i emmagatzematge hibridat amb renovables. Cofinançament FEDER del 40 % al 85 % segons la regió.",
   "revisar": true,
   "subsectors": [
+   "Emmagatzematge",
+   "Generació",
+   "Transport"
+  ],
+  "titol": "Ordre TED/535/2025, de 28 de maig, bases reguladores dels ajuts a projectes innovadors d'emmagatzematge energètic cofinançables amb fons de la UE",
+  "url": "https://www.boe.es/boe/dias/2025/05/29/pdfs/BOE-A-2025-10668.pdf",
+  "id": "es-o-ted-535-2025"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2025-03-07",
+  "estat": "En tramitació",
+  "fonts": [
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa (proposta)",
+  "relacions": "Proposta de l'ACER (Recomanació 01/2025) en mans de la Comissió. Modificarà els codis EB, SOGL i DCC.",
+  "resum": "Participació de la demanda, l'agregació i l'emmagatzematge en tots els mercats; serveis locals de flexibilitat.",
+  "revisar": false,
+  "subsectors": [
    "Mercat",
+   "Distribució",
+   "Operació del sistema",
+   "Emmagatzematge"
+  ],
+  "titol": "Codi de xarxa europeu de resposta de la demanda (NC DR)",
+  "url": "https://www.acer.europa.eu/news/new-network-code-demand-response-will-further-advance-energy-transition",
+  "id": "ue-nc-dr"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2025-01-28",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Circular CNMC",
+  "relacions": "Modifica la Circular 3/2020.",
+  "resum": "Actualitza la metodologia de càlcul dels peatges d'accés a les xarxes elèctriques que paguen els consumidors.",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Distribució",
+   "Consumidors"
+  ],
+  "titol": "Circular 1/2025 de la CNMC, que modifica la Circular 3/2020 de metodologia de peatges de transport i distribució",
+  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
+  "id": "cnmc-circ-1-2025"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2024-09-24",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Pla",
+  "relacions": "",
+  "resum": "Full de ruta energètic: 81 % de generació elèctrica renovable el 2030.",
+  "revisar": false,
+  "subsectors": [
+   "Planificació"
+  ],
+  "titol": "Pla Nacional Integrat d'Energia i Clima (PNIEC) 2023-2030",
+  "url": "https://www.miteco.gob.es/es/energia/estrategia-normativa/pniec-23-30.html",
+  "id": "es-pniec"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2024-09-24",
+  "estat": "Vigent",
+  "fonts": [
+   "Eòlica marina"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Consulta pública sobre l'ordre de bases de la primera subhasta (febrer 2026).",
+  "resum": "Procediment únic de concurrència per a l'eòlica marina. Objectiu d'1 a 3 GW el 2030.",
+  "revisar": false,
+  "subsectors": [
    "Generació"
   ],
-  "titol": "Directiva (UE) 2023/959, reforma del comerç de drets d'emissió (EU ETS)",
-  "url": "https://eur-lex.europa.eu/eli/dir/2023/959/oj",
-  "id": "ue-dir-2023-959"
+  "titol": "Reial decret 962/2024, producció elèctrica renovable en instal·lacions ubicades al mar",
+  "url": "https://www.boe.es/eli/es/rd/2024/09/24/962/con",
+  "id": "es-rd-962-2024"
+ },
+ {
+  "afegit": "2026-12-08",
+  "ambit": "Estat",
+  "data": "2024-07-24",
+  "estat": "Vigent",
+  "fonts": [
+   "Bateries",
+   "Solar FV",
+   "Eòlica"
+  ],
+  "origen": "inventari",
+  "rang": "Ordre",
+  "relacions": "Pla de Recuperació (Next Generation EU). Publicada al BOE el 27/07/2024 (BOE-A-2024-15566).",
+  "resum": "Bases dels ajuts a la cadena de valor de les renovables. Inclou la fabricació i el muntatge de bateries, cel·les i paquets de bateries per a ús estacionari, i n'exclou les destinades principalment a la mobilitat elèctrica.",
+  "revisar": true,
+  "subsectors": [
+   "Emmagatzematge",
+   "Generació"
+  ],
+  "titol": "Ordre TED/788/2024, de 24 de juliol, bases reguladores dels ajuts a projectes de la cadena de valor de les energies renovables (incloses les bateries)",
+  "url": "https://www.boe.es/eli/es/o/2024/07/24/ted788",
+  "id": "es-o-ted-788-2024"
  },
  {
   "afegit": "2026-12-03",
@@ -2368,393 +1360,6 @@
   "titol": "Directiva (UE) 2024/1788, mercats interiors del gas renovable, del gas natural i de l'hidrogen",
   "url": "https://eur-lex.europa.eu/eli/dir/2024/1788/oj",
   "id": "ue-dir-2024-1788"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2025-03-07",
-  "estat": "En tramitació",
-  "fonts": [
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa (proposta)",
-  "relacions": "Proposta de l'ACER (Recomanació 01/2025) en mans de la Comissió. Modificarà els codis EB, SOGL i DCC.",
-  "resum": "Participació de la demanda, l'agregació i l'emmagatzematge en tots els mercats; serveis locals de flexibilitat.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Distribució",
-   "Operació del sistema",
-   "Emmagatzematge"
-  ],
-  "titol": "Codi de xarxa europeu de resposta de la demanda (NC DR)",
-  "url": "https://www.acer.europa.eu/news/new-network-code-demand-response-will-further-advance-energy-transition",
-  "id": "ue-nc-dr"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2026-11-18",
-  "estat": "En tramitació",
-  "fonts": [
-   "Bateries",
-   "Solar FV",
-   "Eòlica"
-  ],
-  "origen": "inventari",
-  "rang": "Proposta legislativa",
-  "relacions": "Modificarà la RED III, la Dir. 2019/944 i la Dir. 2024/1788. Pendent d'adopció formal i publicació al DOUE.",
-  "resum": "Presumpció d'interès públic superior per a xarxes i renovables i terminis màxims de tramitació. Acord provisional del 18/11/2026.",
-  "revisar": true,
-  "subsectors": [
-   "Transport",
-   "Distribució",
-   "Planificació",
-   "Emmagatzematge"
-  ],
-  "titol": "Paquet europeu de xarxes: directiva d'acceleració de permisos (xarxes, renovables, emmagatzematge)",
-  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/grids-package-council-and-parliament-agree-to-streamline-permitting-for-a-faster-clean-energy-transition/",
-  "id": "ue-paquet-xarxes"
- },
- {
-  "afegit": "2026-12-08",
-  "ambit": "UE",
-  "data": "2023-03-14",
-  "estat": "Vigent",
-  "fonts": [
-   "Bateries",
-   "Hidràulica",
-   "Hidrogen i gasos renovables"
-  ],
-  "origen": "inventari",
-  "rang": "Recomanació",
-  "relacions": "Complementa la Directiva (UE) 2019/944 i el Reglament (UE) 2019/943. Publicada al DOUE C 103 de 20/03/2023.",
-  "resum": "Demana als estats membres que identifiquin les necessitats de flexibilitat, evitin la doble imposició de peatges i càrrecs a l'emmagatzematge i n'agilitin els permisos, amb especial atenció a l'emmagatzematge darrere del comptador i al bombeig.",
-  "revisar": true,
-  "subsectors": [
-   "Emmagatzematge",
-   "Mercat",
-   "Regulador"
-  ],
-  "titol": "Recomanació de la Comissió, de 14 de març de 2023, sobre l'emmagatzematge d'energia",
-  "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023H0320(01)",
-  "id": "ue-rec-2023-emmagatzematge"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2011-10-25",
-  "estat": "Modificada",
-  "fonts": [
-   "Gas natural"
-  ],
-  "origen": "inventari",
-  "rang": "Reglament",
-  "relacions": "Modificat pel Reg. (UE) 2024/1106.",
-  "resum": "Prohibició d'abús d'informació privilegiada i manipulació als mercats majoristes d'electricitat i gas.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Regulador"
-  ],
-  "titol": "Reglament (UE) 1227/2011, integritat i transparència del mercat majorista de l'energia (REMIT)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2011/1227/oj",
-  "id": "ue-reg-2011-1227"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2015-07-24",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "",
-  "resum": "Acoblament únic dels mercats diari i intradiari europeus.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat"
-  ],
-  "titol": "Reglament (UE) 2015/1222, assignació de capacitat i gestió de congestions (CACM)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2015/1222/oj",
-  "id": "ue-reg-2015-1222"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2016-08-17",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "Serà modificat pel futur codi de resposta de la demanda.",
-  "resum": "Requisits de connexió d'instal·lacions de demanda i sistemes de distribució.",
-  "revisar": false,
-  "subsectors": [
-   "Distribució",
-   "Consumidors"
-  ],
-  "titol": "Reglament (UE) 2016/1388, connexió de la demanda (DCC)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2016/1388/oj",
-  "id": "ue-reg-2016-1388"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2016-08-26",
-  "estat": "Vigent",
-  "fonts": [
-   "Eòlica marina"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "",
-  "resum": "Requisits per a sistemes de corrent continu d'alta tensió i parcs connectats en corrent continu.",
-  "revisar": false,
-  "subsectors": [
-   "Transport"
-  ],
-  "titol": "Reglament (UE) 2016/1447, connexió de sistemes HVDC",
-  "url": "https://eur-lex.europa.eu/eli/reg/2016/1447/oj",
-  "id": "ue-reg-2016-1447"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2016-09-26",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "",
-  "resum": "Drets de transmissió a llarg termini a les interconnexions.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat"
-  ],
-  "titol": "Reglament (UE) 2016/1719, assignació de capacitat a termini (FCA)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2016/1719/oj",
-  "id": "ue-reg-2016-1719"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2016-04-14",
-  "estat": "Vigent",
-  "fonts": [
-   "Solar FV",
-   "Eòlica",
-   "Bateries"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "Aplicat a Espanya per l'Orden TED/749/2020; actualitzat pel RD 1064/2026.",
-  "resum": "Requisits tècnics que han de complir els mòduls de generació per connectar-se a la xarxa.",
-  "revisar": false,
-  "subsectors": [
-   "Generació",
-   "Operació del sistema",
-   "Emmagatzematge"
-  ],
-  "titol": "Reglament (UE) 2016/631, requisits de connexió de generadors (RfG)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2016/631/oj",
-  "id": "ue-reg-2016-631"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2017-08-02",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "Base de diversos procediments d'operació de REE.",
-  "resum": "Seguretat operativa, control freqüència-potència i reserves dels operadors del sistema.",
-  "revisar": false,
-  "subsectors": [
-   "Operació del sistema",
-   "Transport"
-  ],
-  "titol": "Reglament (UE) 2017/1485, directriu sobre la gestió de la xarxa de transport (SOGL)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2017/1485/oj",
-  "id": "ue-reg-2017-1485"
- },
- {
-  "afegit": "2026-12-07",
-  "ambit": "UE",
-  "data": "2017-10-25",
-  "estat": "Modificada",
-  "fonts": [
-   "Gas natural"
-  ],
-  "origen": "revisió",
-  "rang": "Reglament",
-  "relacions": "La proposta COM(2026) 1150 el revisaria per reforçar la seguretat energètica.",
-  "resum": "Mesures per garantir el subministrament de gas: normes de subministrament, plans d'acció preventius i d'emergència i solidaritat entre estats.",
-  "revisar": true,
-  "subsectors": [
-   "Operació del sistema",
-   "Mercat"
-  ],
-  "titol": "Reglament (UE) 2017/1938, seguretat del subministrament de gas",
-  "url": "https://eur-lex.europa.eu/eli/reg/2017/1938/oj",
-  "id": "ue-reg-2017-1938"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2017-11-23",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "",
-  "resum": "Plataformes europees de balanç i serveis d'ajust.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Operació del sistema"
-  ],
-  "titol": "Reglament (UE) 2017/2195, balanç elèctric (EB)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2017/2195/oj",
-  "id": "ue-reg-2017-2195"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2017-11-24",
-  "estat": "Vigent",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Codi de xarxa",
-  "relacions": "Rellevant arran de l'apagada del 28/04/2025.",
-  "resum": "Plans de defensa i de reposició del servei després d'un incident o apagada.",
-  "revisar": false,
-  "subsectors": [
-   "Operació del sistema"
-  ],
-  "titol": "Reglament (UE) 2017/2196, emergència i reposició (NC ER)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2017/2196/oj",
-  "id": "ue-reg-2017-2196"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2019-06-05",
-  "estat": "En revisió",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reglament",
-  "relacions": "La proposta COM(2026) 1150, de 2/12/2026, en preveu la derogació i la fusió amb el règim de seguretat de subministrament de gas en un reglament únic de seguretat energètica.",
-  "resum": "Plans de preparació davant crisis elèctriques i escenaris regionals de crisi.",
-  "revisar": true,
-  "subsectors": [
-   "Operació del sistema"
-  ],
-  "titol": "Reglament (UE) 2019/941, preparació davant els riscos en el sector elèctric",
-  "url": "https://eur-lex.europa.eu/eli/reg/2019/941/oj",
-  "id": "ue-reg-2019-941"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2019-06-05",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reglament",
-  "relacions": "Modificat pel Reg. (UE) 2024/1747. La proposta COM(2026) 1150, de 2/12/2026, reforçaria les funcions de l'ACER en seguretat energètica i de subministrament.",
-  "resum": "Funcions de l'ACER: aprovació de metodologies europees, supervisió dels mercats i coordinació dels reguladors nacionals.",
-  "revisar": true,
-  "subsectors": [
-   "Regulador"
-  ],
-  "titol": "Reglament (UE) 2019/942, Agència de la UE per a la Cooperació dels Reguladors de l'Energia (ACER)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2019/942/oj",
-  "id": "ue-reg-2019-942"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2019-06-05",
-  "estat": "Modificada",
-  "fonts": [
-   "Totes"
-  ],
-  "origen": "inventari",
-  "rang": "Reglament",
-  "relacions": "Modificat pel Reg. (UE) 2024/1747. Base dels codis de xarxa (art. 59).",
-  "resum": "Regles del mercat majorista, zones de licitació, mecanismes de capacitat i base jurídica dels codis de xarxa europeus.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Operació del sistema",
-   "Transport"
-  ],
-  "titol": "Reglament (UE) 2019/943, mercat interior de l'electricitat",
-  "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj",
-  "id": "ue-reg-2019-943"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2022-05-30",
-  "estat": "En revisió",
-  "fonts": [
-   "Hidrogen i gasos renovables",
-   "Eòlica marina"
-  ],
-  "origen": "inventari",
-  "rang": "Reglament",
-  "relacions": "Revisió dins el Paquet europeu de xarxes: acord provisional Consell–Parlament el 2/12/2026 (benvingut per la Comissió, IP/26/2614), pendent d'adopció formal i publicació al DOUE.",
-  "resum": "Projectes d'interès comú, TYNDP i xarxes transfrontereres.",
-  "revisar": true,
-  "subsectors": [
-   "Transport",
-   "Planificació",
-   "Emmagatzematge"
-  ],
-  "titol": "Reglament (UE) 2022/869, infraestructures energètiques transeuropees (TEN-E)",
-  "url": "https://eur-lex.europa.eu/eli/reg/2022/869/oj",
-  "id": "ue-reg-2022-869"
- },
- {
-  "afegit": "2026-12-03",
-  "ambit": "UE",
-  "data": "2024-04-11",
-  "estat": "Vigent",
-  "fonts": [
-   "Gas natural"
-  ],
-  "origen": "inventari",
-  "rang": "Reglament",
-  "relacions": "Modifica el Reg. (UE) 1227/2011 (REMIT) i el Reg. (UE) 2019/942.",
-  "resum": "Amplia la supervisió dels mercats majoristes d'energia: noves obligacions de registre i informació i més poders d'investigació per a l'ACER.",
-  "revisar": false,
-  "subsectors": [
-   "Mercat",
-   "Regulador"
-  ],
-  "titol": "Reglament (UE) 2024/1106, que modifica el REMIT i el Reglament (UE) 2019/942",
-  "url": "https://eur-lex.europa.eu/eli/reg/2024/1106/oj",
-  "id": "ue-reg-2024-1106"
  },
  {
   "afegit": "2026-12-03",
@@ -2823,5 +1428,1483 @@
   "titol": "Reglament (UE) 2024/1789, mercats interiors del gas renovable, del gas natural i de l'hidrogen",
   "url": "https://eur-lex.europa.eu/eli/reg/2024/1789/oj",
   "id": "ue-reg-2024-1789"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2024-04-11",
+  "estat": "Vigent",
+  "fonts": [
+   "Gas natural"
+  ],
+  "origen": "inventari",
+  "rang": "Reglament",
+  "relacions": "Modifica el Reg. (UE) 1227/2011 (REMIT) i el Reg. (UE) 2019/942.",
+  "resum": "Amplia la supervisió dels mercats majoristes d'energia: noves obligacions de registre i informació i més poders d'investigació per a l'ACER.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat",
+   "Regulador"
+  ],
+  "titol": "Reglament (UE) 2024/1106, que modifica el REMIT i el Reglament (UE) 2019/942",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/1106/oj",
+  "id": "ue-reg-2024-1106"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2023-10-18",
+  "estat": "Vigent",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Hidrogen i gasos renovables",
+   "Biomassa i biogàs"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva",
+  "relacions": "Transposició parcial: RD 611/2026 (transport i combustibles renovables).",
+  "resum": "Objectiu del 42,5 % de renovables el 2030, zones d'acceleració i interès públic superior dels projectes renovables.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Planificació",
+   "Emmagatzematge"
+  ],
+  "titol": "Directiva (UE) 2023/2413, revisió de la directiva de renovables (RED III)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2023/2413/oj",
+  "id": "ue-dir-2023-2413"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2023-09-13",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva",
+  "relacions": "",
+  "resum": "Principi de primer l'eficiència energètica, objectius de reducció del consum i obligacions d'estalvi.",
+  "revisar": false,
+  "subsectors": [
+   "Consumidors"
+  ],
+  "titol": "Directiva (UE) 2023/1791, eficiència energètica",
+  "url": "https://eur-lex.europa.eu/eli/dir/2023/1791/oj",
+  "id": "ue-dir-2023-1791"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2023-06-13",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Modifica el RD 216/2014.",
+  "resum": "Incorpora progressivament els preus dels mercats a termini al càlcul del PVPC per reduir-ne la volatilitat.",
+  "revisar": false,
+  "subsectors": [
+   "Comercialització",
+   "Consumidors"
+  ],
+  "titol": "Reial decret 446/2023, que modifica el RD 216/2014 per indexar el PVPC a preus a termini",
+  "url": "https://www.boe.es/eli/es/rd/2023/06/13/446",
+  "id": "es-rd-446-2023"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "UE",
+  "data": "2023-05-10",
+  "estat": "Vigent",
+  "fonts": [
+   "CO₂ i emissions"
+  ],
+  "origen": "revisió",
+  "rang": "Directiva",
+  "relacions": "Modifica la Directiva 2003/87/CE. A Espanya l'ha transposada el RDL 41/2026, que modifica la Llei 1/2005.",
+  "resum": "Reforça el sistema europeu de comerç de drets d'emissió: més reducció d'emissions per al 2030 i extensió al transport marítim, entre altres canvis.",
+  "revisar": true,
+  "subsectors": [
+   "Mercat",
+   "Generació"
+  ],
+  "titol": "Directiva (UE) 2023/959, reforma del comerç de drets d'emissió (EU ETS)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2023/959/oj",
+  "id": "ue-dir-2023-959"
+ },
+ {
+  "afegit": "2026-12-08",
+  "ambit": "UE",
+  "data": "2023-03-14",
+  "estat": "Vigent",
+  "fonts": [
+   "Bateries",
+   "Hidràulica",
+   "Hidrogen i gasos renovables"
+  ],
+  "origen": "inventari",
+  "rang": "Recomanació",
+  "relacions": "Complementa la Directiva (UE) 2019/944 i el Reglament (UE) 2019/943. Publicada al DOUE C 103 de 20/03/2023.",
+  "resum": "Demana als estats membres que identifiquin les necessitats de flexibilitat, evitin la doble imposició de peatges i càrrecs a l'emmagatzematge i n'agilitin els permisos, amb especial atenció a l'emmagatzematge darrere del comptador i al bombeig.",
+  "revisar": true,
+  "subsectors": [
+   "Emmagatzematge",
+   "Mercat",
+   "Regulador"
+  ],
+  "titol": "Recomanació de la Comissió, de 14 de març de 2023, sobre l'emmagatzematge d'energia",
+  "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32023H0320(01)",
+  "id": "ue-rec-2023-emmagatzematge"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2023-01-24",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Transposa part de la Directiva (UE) 2023/1791 d'eficiència energètica.",
+  "resum": "Crea els certificats d'estalvi energètic, que les empreses obligades poden fer servir per complir les obligacions d'eficiència en lloc d'aportar al Fons Nacional d'Eficiència Energètica.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Comercialització"
+  ],
+  "titol": "Reial decret 36/2023, sistema de certificats d'estalvi energètic (CAE)",
+  "url": "https://www.boe.es/eli/es/rd/2023/01/24/36/con",
+  "id": "es-rd-36-2023"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Catalunya",
+  "data": "2023-01-01",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Pla",
+  "relacions": "Marc de referència del DL 22/2025.",
+  "resum": "Full de ruta cap a la neutralitat climàtica en l'àmbit energètic.",
+  "revisar": false,
+  "subsectors": [
+   "Planificació"
+  ],
+  "titol": "Prospectiva energètica de Catalunya (PROENCAT 2050)",
+  "url": "https://icaen.gencat.cat/ca/energia/estudis/prospectiva/",
+  "id": "cat-proencat-2050"
+ },
+ {
+  "afegit": "2026-12-08",
+  "ambit": "Estat",
+  "data": "2022-11-29",
+  "estat": "Vigent",
+  "fonts": [
+   "Bateries",
+   "Solar FV",
+   "Eòlica"
+  ],
+  "origen": "inventari",
+  "rang": "Ordre",
+  "relacions": "PERTE ERHA (Pla de Recuperació). Desenvolupa l'Estratègia d'Emmagatzematge Energètic. Publicada al BOE l'1/12/2022 (BOE-A-2022-20160).",
+  "resum": "Bases dels ajuts a projectes innovadors d'emmagatzematge hibridat amb plantes renovables (bateries al costat de parcs solars o eòlics), amb neutralitat tecnològica i finançament dels fons Next Generation EU.",
+  "revisar": true,
+  "subsectors": [
+   "Emmagatzematge",
+   "Generació"
+  ],
+  "titol": "Ordre TED/1177/2022, de 29 de novembre, bases reguladores dels ajuts a projectes innovadors d'emmagatzematge energètic hibridat amb generació renovable",
+  "url": "https://www.boe.es/eli/es/o/2022/11/29/ted1177",
+  "id": "es-o-ted-1177-2022"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2022-05-30",
+  "estat": "En revisió",
+  "fonts": [
+   "Hidrogen i gasos renovables",
+   "Eòlica marina"
+  ],
+  "origen": "inventari",
+  "rang": "Reglament",
+  "relacions": "Revisió dins el Paquet europeu de xarxes: acord provisional Consell–Parlament el 2/12/2026 (benvingut per la Comissió, IP/26/2614), pendent d'adopció formal i publicació al DOUE.",
+  "resum": "Projectes d'interès comú, TYNDP i xarxes transfrontereres.",
+  "revisar": true,
+  "subsectors": [
+   "Transport",
+   "Planificació",
+   "Emmagatzematge"
+  ],
+  "titol": "Reglament (UE) 2022/869, infraestructures energètiques transeuropees (TEN-E)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2022/869/oj",
+  "id": "ue-reg-2022-869"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2022-03-22",
+  "estat": "Substituïda",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Planificació",
+  "relacions": "Tres modificacions puntuals (2024, juliol de 2025 i juliol de 2026). Substituïda per la Planificació Horitzó 2030 (Acord CM 20/11/2026, BOE 26/11/2026). Inclou la subestació Francolí de 220 kV (Tarragona), en servei des de març de 2026.",
+  "resum": "Planificació vinculant de la xarxa de Redeia/REE.",
+  "revisar": true,
+  "subsectors": [
+   "Transport",
+   "Planificació"
+  ],
+  "titol": "Pla de desenvolupament de la xarxa de transport d'energia elèctrica 2021-2026",
+  "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/julio/el-gobierno-aprueba-la-tercera-modificacion-de-aspectos-puntales.html",
+  "id": "es-planif-2021-2026"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2021-05-20",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Gas natural",
+   "Petroli"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "Modificada pel RDL 18/2026.",
+  "resum": "Objectius de descarbonització, renovables, emmagatzematge i fi de noves explotacions d'hidrocarburs.",
+  "revisar": false,
+  "subsectors": [
+   "Planificació",
+   "Generació"
+  ],
+  "titol": "Llei 7/2021, de canvi climàtic i transició energètica",
+  "url": "https://www.boe.es/eli/es/l/2021/05/20/7/con",
+  "id": "es-l-7-2021"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2021-04-19",
+  "estat": "Substituïda",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Ordre",
+  "relacions": "Aplica el RD 148/2021. Les ordres anuals posteriors l'han substituïda; la vigent és l'Ordre TED/1524/2025.",
+  "resum": "Primera ordre de preus dels càrrecs amb la metodologia del RD 148/2021, aplicable de l'1 de juny al 31 de desembre del 2021; incloïa els càrrecs per als punts de recàrrega públics.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Comercialització"
+  ],
+  "titol": "Ordre TED/371/2021, primers preus dels càrrecs del sistema elèctric (juny–desembre del 2021)",
+  "url": "https://www.boe.es/eli/es/o/2021/04/19/ted371",
+  "id": "es-o-ted-371-2021"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2021-03-09",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Desenvolupa la Llei 24/2013. Els preus de cada any els fixen ordres ministerials: la primera va ser l'Ordre TED/371/2021 i la vigent per al 2026 és l'Ordre TED/1524/2025. Complementa els peatges de la Circular 3/2020 de la CNMC.",
+  "resum": "Fixa com es calculen i es reparteixen entre els consumidors els càrrecs que paguen els costos regulats no vinculats a les xarxes: el règim retributiu de renovables, cogeneració i residus, el 50 % del sobrecost dels territoris no peninsulars i les anualitats del dèficit. És la base de la factura amb tres períodes horaris des de l'1 de juny del 2021.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Comercialització",
+   "Regulador"
+  ],
+  "titol": "Reial decret 148/2021, metodologia de càlcul dels càrrecs del sistema elèctric",
+  "url": "https://www.boe.es/eli/es/rd/2021/03/09/148/con",
+  "id": "es-rd-148-2021"
+ },
+ {
+  "afegit": "2026-12-08",
+  "ambit": "Estat",
+  "data": "2021-02-09",
+  "estat": "Vigent",
+  "fonts": [
+   "Bateries",
+   "Hidràulica",
+   "Hidrogen i gasos renovables"
+  ],
+  "origen": "inventari",
+  "rang": "Pla",
+  "relacions": "Desenvolupa el PNIEC. Els seus objectius d'emmagatzematge els recullen el PNIEC 2023-2030 i les convocatòries d'ajuts (Ordre TED/1177/2022, Ordre TED/535/2025).",
+  "resum": "Full de ruta de l'emmagatzematge d'energia a Espanya, aprovada pel Consell de Ministres. Preveu disposar d'uns 20 GW d'emmagatzematge el 2030 i 30 GW el 2050 (bombeig, bateries, emmagatzematge tèrmic i hidrogen), amb 66 mesures sobre mercat, regulació, tecnologia i cadena de valor.",
+  "revisar": true,
+  "subsectors": [
+   "Emmagatzematge",
+   "Planificació"
+  ],
+  "titol": "Estratègia d'Emmagatzematge Energètic (MITECO, 2021)",
+  "url": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2021/02/el_gobierno_apruebalaestrategiadealmacenamientoenergeticoclavepa.html",
+  "id": "es-estrategia-emmagatzematge-2021"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2021-01-20",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Circular CNMC",
+  "relacions": "Desenvolupada per les especificacions de detall de capacitat d'accés de la demanda (2025-2026).",
+  "resum": "Criteris tècnics per avaluar la capacitat d'accés de generació i demanda.",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Distribució"
+  ],
+  "titol": "Circular 1/2021 de la CNMC, metodologia i condicions d'accés i connexió",
+  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
+  "id": "cnmc-circ-1-2021"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2020-12-29",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Modificat pel RD 997/2025 i el RDL 7/2026 (demanda i emmagatzematge). El projecte d'ordre de concursos de capacitat per a noves instal·lacions eòliques (audiència oberta el 30/11/2026) en desenvolupa els articles 18 i 20.",
+  "resum": "Procediment d'accés i connexió, concursos de capacitat i garanties.",
+  "revisar": true,
+  "subsectors": [
+   "Transport",
+   "Distribució",
+   "Generació",
+   "Emmagatzematge"
+  ],
+  "titol": "Reial decret 1183/2020, accés i connexió a les xarxes de transport i distribució",
+  "url": "https://www.boe.es/eli/es/rd/2020/12/29/1183/con",
+  "id": "es-rd-1183-2020"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2020-11-03",
+  "estat": "Vigent",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Eòlica marina"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "",
+  "resum": "Subhastes del règim econòmic d'energies renovables (REER).",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Mercat"
+  ],
+  "titol": "Reial decret 960/2020, règim econòmic d'energies renovables",
+  "url": "https://www.boe.es/eli/es/rd/2020/11/03/960/con",
+  "id": "es-rd-960-2020"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2020-07-16",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Ordre",
+  "relacions": "Desenvolupa el Reg. (UE) 2016/631, el Reg. (UE) 2016/1388 i el Reg. (UE) 2016/1447. Completat pel RD 1064/2026 per a l'emmagatzematge.",
+  "resum": "Aplica a Espanya els codis de xarxa europeus de connexió (generadors, demanda i HVDC) i defineix el procés de verificació del compliment.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Transport",
+   "Distribució",
+   "Operació del sistema",
+   "Emmagatzematge"
+  ],
+  "titol": "Orden TED/749/2020, requisits tècnics de connexió a la xarxa per a l'aplicació dels codis de xarxa",
+  "url": "https://www.boe.es/eli/es/o/2020/07/16/ted749",
+  "id": "es-o-ted-749-2020"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2020-06-23",
+  "estat": "Modificada",
+  "fonts": [
+   "Bateries",
+   "Solar FV",
+   "Eòlica"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret llei",
+  "relacions": "",
+  "resum": "Fites de tramitació dels permisos d'accés, hibridació, emmagatzematge i comunitats d'energies renovables.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Transport",
+   "Autoconsum",
+   "Emmagatzematge"
+  ],
+  "titol": "Reial decret llei 23/2020, mesures en energia per a la reactivació econòmica",
+  "url": "https://www.boe.es/eli/es/rdl/2020/06/23/23/con",
+  "id": "es-rdl-23-2020"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2020-02-07",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Ordre",
+  "relacions": "Desenvolupa la Llei 32/2014 i el RD 244/2016. Va derogar les ordres ITC/3022/2007 i ITC/3747/2006. Hi ha en tramitació una modificació per als punts de recàrrega, informada per la CNMC.",
+  "resum": "Regula el control metrològic de comptadors d'electricitat de baixa tensió, aigua, gas, taxímetres i altres instruments. Per als comptadors elèctrics fixa una vida útil de 15 anys, sense verificació periòdica i sense reparació possible. En vigor des del 24 d'octubre del 2020.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Distribució"
+  ],
+  "titol": "Ordre ICT/155/2020, control metrològic de l'Estat de determinats instruments de mesura (inclosos els comptadors elèctrics)",
+  "url": "https://www.boe.es/eli/es/o/2020/02/07/ict155/con",
+  "id": "es-o-ict-155-2020"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2020-01-15",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Circular CNMC",
+  "relacions": "Modificada per la Circular 1/2025.",
+  "resum": "Estructura dels peatges d'accés que paguen els consumidors.",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Distribució",
+   "Consumidors"
+  ],
+  "titol": "Circular 3/2020 de la CNMC, metodologia de peatges de transport i distribució",
+  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
+  "id": "cnmc-circ-3-2020"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Catalunya",
+  "data": "2019-11-26",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Eòlica"
+  ],
+  "origen": "inventari",
+  "rang": "Decret llei",
+  "relacions": "Modificat substancialment pel DL 22/2025.",
+  "resum": "Marc català de tramitació de parcs solars i eòlics.",
+  "revisar": false,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Decret llei 16/2019, mesures urgents per a l'emergència climàtica i l'impuls a les energies renovables",
+  "url": "https://portaljuridic.gencat.cat/eli/es-ct/dl/2019/11/26/16",
+  "id": "cat-dl-16-2019"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2019-11-20",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Circular CNMC",
+  "relacions": "",
+  "resum": "Base perquè la CNMC aprovi els procediments d'operació de REE i les regles del mercat d'OMIE.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat",
+   "Operació del sistema"
+  ],
+  "titol": "Circular 3/2019 de la CNMC, metodologies del mercat majorista i de l'operació del sistema",
+  "url": "https://www.cnmc.es/sectores-que-regulamos/energia/circulares-de-energia",
+  "id": "cnmc-circ-3-2019"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2019-06-05",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva",
+  "relacions": "Modificada per Dir. (UE) 2024/1711. Transposada a l'Estat, entre d'altres, pel RD 88/2026 i el RD 1065/2026.",
+  "resum": "Marc del mercat minorista i dels drets del consumidor: canvi de comercialitzador, agregació, comunitats ciutadanes d'energia, operadors de distribució.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat",
+   "Consumidors",
+   "Distribució",
+   "Comunitats energètiques"
+  ],
+  "titol": "Directiva (UE) 2019/944, normes comunes del mercat interior de l'electricitat",
+  "url": "https://eur-lex.europa.eu/eli/dir/2019/944/oj",
+  "id": "ue-dir-2019-944"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2019-06-05",
+  "estat": "En revisió",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reglament",
+  "relacions": "La proposta COM(2026) 1150, de 2/12/2026, en preveu la derogació i la fusió amb el règim de seguretat de subministrament de gas en un reglament únic de seguretat energètica.",
+  "resum": "Plans de preparació davant crisis elèctriques i escenaris regionals de crisi.",
+  "revisar": true,
+  "subsectors": [
+   "Operació del sistema"
+  ],
+  "titol": "Reglament (UE) 2019/941, preparació davant els riscos en el sector elèctric",
+  "url": "https://eur-lex.europa.eu/eli/reg/2019/941/oj",
+  "id": "ue-reg-2019-941"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2019-06-05",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reglament",
+  "relacions": "Modificat pel Reg. (UE) 2024/1747. La proposta COM(2026) 1150, de 2/12/2026, reforçaria les funcions de l'ACER en seguretat energètica i de subministrament.",
+  "resum": "Funcions de l'ACER: aprovació de metodologies europees, supervisió dels mercats i coordinació dels reguladors nacionals.",
+  "revisar": true,
+  "subsectors": [
+   "Regulador"
+  ],
+  "titol": "Reglament (UE) 2019/942, Agència de la UE per a la Cooperació dels Reguladors de l'Energia (ACER)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2019/942/oj",
+  "id": "ue-reg-2019-942"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2019-06-05",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reglament",
+  "relacions": "Modificat pel Reg. (UE) 2024/1747. Base dels codis de xarxa (art. 59).",
+  "resum": "Regles del mercat majorista, zones de licitació, mecanismes de capacitat i base jurídica dels codis de xarxa europeus.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat",
+   "Operació del sistema",
+   "Transport"
+  ],
+  "titol": "Reglament (UE) 2019/943, mercat interior de l'electricitat",
+  "url": "https://eur-lex.europa.eu/eli/reg/2019/943/oj",
+  "id": "ue-reg-2019-943"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2019-04-05",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Modificat pel RDL 7/2026 (5 km, gestor d'autoconsum) i actualitzat pel RD 1063/2026.",
+  "resum": "Modalitats d'autoconsum individual i col·lectiu, excedents i compensació simplificada.",
+  "revisar": false,
+  "subsectors": [
+   "Autoconsum",
+   "Comunitats energètiques",
+   "Emmagatzematge"
+  ],
+  "titol": "Reial decret 244/2019, autoconsum d'energia elèctrica",
+  "url": "https://www.boe.es/eli/es/rd/2019/04/05/244/con",
+  "id": "es-rd-244-2019"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2018-12-11",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Hidràulica",
+   "Biomassa i biogàs",
+   "Hidrogen i gasos renovables"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva",
+  "relacions": "Modificada per la Dir. (UE) 2023/2413 (RED III).",
+  "resum": "Objectius de renovables, autoconsum, comunitats d'energies renovables i garanties d'origen.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Autoconsum",
+   "Comunitats energètiques",
+   "Emmagatzematge"
+  ],
+  "titol": "Directiva (UE) 2018/2001, foment de l'energia procedent de fonts renovables (RED II)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2018/2001/oj",
+  "id": "ue-dir-2018-2001"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2018-10-05",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret llei",
+  "relacions": "Modifica la Llei 24/2013. L'autoconsum es va desenvolupar amb el RD 244/2019.",
+  "resum": "Va eliminar l'anomenat impost al sol, va reconèixer l'autoconsum compartit i va reforçar la protecció dels consumidors vulnerables.",
+  "revisar": true,
+  "subsectors": [
+   "Autoconsum",
+   "Consumidors",
+   "Generació"
+  ],
+  "titol": "Reial decret llei 15/2018, mesures urgents per a la transició energètica i la protecció dels consumidors",
+  "url": "https://www.boe.es/eli/es/rdl/2018/10/05/15/con",
+  "id": "es-rdl-15-2018"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2017-11-24",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "Rellevant arran de l'apagada del 28/04/2025.",
+  "resum": "Plans de defensa i de reposició del servei després d'un incident o apagada.",
+  "revisar": false,
+  "subsectors": [
+   "Operació del sistema"
+  ],
+  "titol": "Reglament (UE) 2017/2196, emergència i reposició (NC ER)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2017/2196/oj",
+  "id": "ue-reg-2017-2196"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2017-11-23",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "",
+  "resum": "Plataformes europees de balanç i serveis d'ajust.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat",
+   "Operació del sistema"
+  ],
+  "titol": "Reglament (UE) 2017/2195, balanç elèctric (EB)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2017/2195/oj",
+  "id": "ue-reg-2017-2195"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "UE",
+  "data": "2017-10-25",
+  "estat": "Modificada",
+  "fonts": [
+   "Gas natural"
+  ],
+  "origen": "revisió",
+  "rang": "Reglament",
+  "relacions": "La proposta COM(2026) 1150 el revisaria per reforçar la seguretat energètica.",
+  "resum": "Mesures per garantir el subministrament de gas: normes de subministrament, plans d'acció preventius i d'emergència i solidaritat entre estats.",
+  "revisar": true,
+  "subsectors": [
+   "Operació del sistema",
+   "Mercat"
+  ],
+  "titol": "Reglament (UE) 2017/1938, seguretat del subministrament de gas",
+  "url": "https://eur-lex.europa.eu/eli/reg/2017/1938/oj",
+  "id": "ue-reg-2017-1938"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2017-10-06",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Desenvolupa la Llei 24/2013. El PVPC del RD 216/2014 és la tarifa a la qual s'aplica el bo social.",
+  "resum": "Defineix el consumidor vulnerable i vulnerable sever, regula el bo social i els descomptes, i les garanties davant del tall de subministrament.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Comercialització"
+  ],
+  "titol": "Reial decret 897/2017, consumidor vulnerable, bo social i protecció dels consumidors domèstics d'electricitat",
+  "url": "https://www.boe.es/eli/es/rd/2017/10/06/897/con",
+  "id": "es-rd-897-2017"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2017-08-02",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "Base de diversos procediments d'operació de REE.",
+  "resum": "Seguretat operativa, control freqüència-potència i reserves dels operadors del sistema.",
+  "revisar": false,
+  "subsectors": [
+   "Operació del sistema",
+   "Transport"
+  ],
+  "titol": "Reglament (UE) 2017/1485, directriu sobre la gestió de la xarxa de transport (SOGL)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2017/1485/oj",
+  "id": "ue-reg-2017-1485"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Catalunya",
+  "data": "2017-08-01",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "",
+  "resum": "Objectius climàtics catalans i transició cap a un model energètic renovable.",
+  "revisar": false,
+  "subsectors": [
+   "Planificació"
+  ],
+  "titol": "Llei 16/2017, del canvi climàtic",
+  "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2017/08/01/16",
+  "id": "cat-l-16-2017"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2016-09-26",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "",
+  "resum": "Drets de transmissió a llarg termini a les interconnexions.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat"
+  ],
+  "titol": "Reglament (UE) 2016/1719, assignació de capacitat a termini (FCA)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/1719/oj",
+  "id": "ue-reg-2016-1719"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2016-08-26",
+  "estat": "Vigent",
+  "fonts": [
+   "Eòlica marina"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "",
+  "resum": "Requisits per a sistemes de corrent continu d'alta tensió i parcs connectats en corrent continu.",
+  "revisar": false,
+  "subsectors": [
+   "Transport"
+  ],
+  "titol": "Reglament (UE) 2016/1447, connexió de sistemes HVDC",
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/1447/oj",
+  "id": "ue-reg-2016-1447"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2016-08-17",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "Serà modificat pel futur codi de resposta de la demanda.",
+  "resum": "Requisits de connexió d'instal·lacions de demanda i sistemes de distribució.",
+  "revisar": false,
+  "subsectors": [
+   "Distribució",
+   "Consumidors"
+  ],
+  "titol": "Reglament (UE) 2016/1388, connexió de la demanda (DCC)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/1388/oj",
+  "id": "ue-reg-2016-1388"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2016-06-03",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Desenvolupa la Llei 32/2014. L'Ordre ICT/155/2020 en concreta els requisits per instrument.",
+  "resum": "Regula el control metrològic de l'Estat i l'avaluació de la conformitat dels instruments de mesura, entre ells els comptadors d'energia elèctrica activa.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Distribució"
+  ],
+  "titol": "Reial decret 244/2016, que desenvolupa la Llei 32/2014 de Metrologia",
+  "url": "https://www.boe.es/eli/es/rd/2016/06/03/244/con",
+  "id": "es-rd-244-2016"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2016-04-14",
+  "estat": "Vigent",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Bateries"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "Aplicat a Espanya per l'Orden TED/749/2020; actualitzat pel RD 1064/2026.",
+  "resum": "Requisits tècnics que han de complir els mòduls de generació per connectar-se a la xarxa.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Operació del sistema",
+   "Emmagatzematge"
+  ],
+  "titol": "Reglament (UE) 2016/631, requisits de connexió de generadors (RfG)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/631/oj",
+  "id": "ue-reg-2016-631"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2015-07-24",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Codi de xarxa",
+  "relacions": "",
+  "resum": "Acoblament únic dels mercats diari i intradiari europeus.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat"
+  ],
+  "titol": "Reglament (UE) 2015/1222, assignació de capacitat i gestió de congestions (CACM)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2015/1222/oj",
+  "id": "ue-reg-2015-1222"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2014-12-22",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Llei",
+  "relacions": "Desenvolupada pel RD 244/2016 i, per a instruments concrets, per l'Ordre ICT/155/2020.",
+  "resum": "Marc legal del control metrològic dels instruments de mesura, inclosos els comptadors d'energia.",
+  "revisar": true,
+  "subsectors": [
+   "Consumidors",
+   "Distribució"
+  ],
+  "titol": "Llei 32/2014, de Metrologia",
+  "url": "https://www.boe.es/eli/es/l/2014/12/22/32/con",
+  "id": "es-l-32-2014"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2014-12-12",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Modifica el RD 842/2002.",
+  "resum": "Afegeix al REBT la instrucció tècnica de les instal·lacions de recàrrega de vehicles elèctrics i modifica altres ITC.",
+  "revisar": true,
+  "subsectors": [
+   "Distribució",
+   "Consumidors"
+  ],
+  "titol": "Reial decret 1053/2014, ITC-BT-52 d'instal·lacions de recàrrega de vehicles elèctrics",
+  "url": "https://www.boe.es/eli/es/rd/2014/12/12/1053/con",
+  "id": "es-rd-1053-2014"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2014-07-08",
+  "estat": "Vigent",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva Euratom",
+  "relacions": "Modifica la Directiva 2009/71/Euratom. A Espanya s'aplica a través del CSN (Llei 15/1980) i de les autoritzacions d'explotació com l'Orden TED/864/2026 d'Almaraz.",
+  "resum": "Reforça el marc europeu de seguretat nuclear després de Fukushima: objectiu de seguretat per a centrals noves, revisions periòdiques i revisions temàtiques entre estats.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Regulador"
+  ],
+  "titol": "Directiva 2014/87/Euratom, que modifica la Directiva 2009/71/Euratom de seguretat nuclear",
+  "url": "https://eur-lex.europa.eu/eli/dir/2014/87/oj",
+  "id": "ue-dir-2014-87"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2014-06-06",
+  "estat": "Modificada",
+  "fonts": [
+   "Solar FV",
+   "Eòlica",
+   "Cogeneració",
+   "Biomassa i biogàs",
+   "Hidràulica"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "",
+  "resum": "Règim retributiu específic de les instal·lacions renovables, de cogeneració i de residus.",
+  "revisar": false,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Reial decret 413/2014, producció a partir de renovables, cogeneració i residus",
+  "url": "https://www.boe.es/eli/es/rd/2014/06/06/413/con",
+  "id": "es-rd-413-2014"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2014-05-09",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Complementa el RD 223/2008 de línies d'alta tensió.",
+  "resum": "Condicions tècniques i garanties de seguretat de subestacions, centres de transformació i altres instal·lacions d'alta tensió.",
+  "revisar": true,
+  "subsectors": [
+   "Transport",
+   "Distribució",
+   "Generació"
+  ],
+  "titol": "Reial decret 337/2014, Reglament d'instal·lacions elèctriques d'alta tensió (ITC-RAT)",
+  "url": "https://www.boe.es/eli/es/rd/2014/05/09/337/con",
+  "id": "es-rd-337-2014"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2014-03-28",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Modificat pel RD 446/2023 (incorporació de preus a termini).",
+  "resum": "Càlcul del PVPC per a comercialitzadores de referència.",
+  "revisar": false,
+  "subsectors": [
+   "Comercialització",
+   "Consumidors"
+  ],
+  "titol": "Reial decret 216/2014, preu voluntari per al petit consumidor (PVPC)",
+  "url": "https://www.boe.es/eli/es/rd/2014/03/28/216/con",
+  "id": "es-rd-216-2014"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2013-12-27",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Completat per les circulars de la CNMC del període 2026-2031.",
+  "resum": "Retribució de la xarxa de transport (Redeia/REE).",
+  "revisar": false,
+  "subsectors": [
+   "Transport"
+  ],
+  "titol": "Reial decret 1047/2013, metodologia de retribució del transport d'electricitat",
+  "url": "https://www.boe.es/eli/es/rd/2013/12/27/1047/con",
+  "id": "es-rd-1047-2013"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2013-12-27",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "Completat per la Circular CNMC 8/2025.",
+  "resum": "Retribució de les distribuïdores.",
+  "revisar": false,
+  "subsectors": [
+   "Distribució"
+  ],
+  "titol": "Reial decret 1048/2013, metodologia de retribució de la distribució d'electricitat",
+  "url": "https://www.boe.es/eli/es/rd/2013/12/27/1048/con",
+  "id": "es-rd-1048-2013"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2013-12-26",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "Modificada moltes vegades (RDL 23/2020, RDL 7/2026, RDL 18/2026, entre d'altres); l'article 9.1 ha estat modificat pel RDL 41/2026. Desenvolupada pel RD 1955/2000, el RD 88/2026, el RD 1065/2026, etc.",
+  "resum": "Llei marc del sistema elèctric: activitats, règim econòmic, accés i connexió, autoconsum i comunitats d'energia.",
+  "revisar": true,
+  "subsectors": [
+   "Generació",
+   "Transport",
+   "Distribució",
+   "Comercialització",
+   "Consumidors",
+   "Mercat",
+   "Autoconsum",
+   "Comunitats energètiques"
+  ],
+  "titol": "Llei 24/2013, del Sector Elèctric",
+  "url": "https://www.boe.es/eli/es/l/2013/12/26/24/con",
+  "id": "es-l-24-2013"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2013-06-04",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "",
+  "resum": "Funcions de la CNMC com a regulador energètic: circulars, procediments d'operació i supervisió.",
+  "revisar": false,
+  "subsectors": [
+   "Regulador"
+  ],
+  "titol": "Llei 3/2013, de creació de la Comissió Nacional dels Mercats i la Competència",
+  "url": "https://www.boe.es/eli/es/l/2013/06/04/3/con",
+  "id": "es-l-3-2013"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2011-10-25",
+  "estat": "Modificada",
+  "fonts": [
+   "Gas natural"
+  ],
+  "origen": "inventari",
+  "rang": "Reglament",
+  "relacions": "Modificat pel Reg. (UE) 2024/1106.",
+  "resum": "Prohibició d'abús d'informació privilegiada i manipulació als mercats majoristes d'electricitat i gas.",
+  "revisar": false,
+  "subsectors": [
+   "Mercat",
+   "Regulador"
+  ],
+  "titol": "Reglament (UE) 1227/2011, integritat i transparència del mercat majorista de l'energia (REMIT)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2011/1227/oj",
+  "id": "ue-reg-2011-1227"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2011-07-19",
+  "estat": "Vigent",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva Euratom",
+  "relacions": "A Espanya: Enresa i el 7è Pla General de Residus Radioactius.",
+  "resum": "Programes nacionals de gestió de residus radioactius.",
+  "revisar": false,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Directiva 2011/70/Euratom, gestió del combustible gastat i dels residus radioactius",
+  "url": "https://eur-lex.europa.eu/eli/dir/2011/70/oj",
+  "id": "ue-dir-2011-70"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "UE",
+  "data": "2009-09-14",
+  "estat": "Vigent",
+  "fonts": [
+   "Petroli"
+  ],
+  "origen": "revisió",
+  "rang": "Directiva",
+  "relacions": "La proposta COM(2026) 1160 la substituiria per un reglament.",
+  "resum": "Obliga els estats a mantenir reserves mínimes de petroli i productes petrolífers per afrontar crisis de subministrament.",
+  "revisar": true,
+  "subsectors": [
+   "Operació del sistema"
+  ],
+  "titol": "Directiva 2009/119/CE, reserves mínimes de petroli i productes petrolífers",
+  "url": "https://eur-lex.europa.eu/eli/dir/2009/119/oj",
+  "id": "ue-dir-2009-119"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2009-06-25",
+  "estat": "Modificada",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva Euratom",
+  "relacions": "Modificada per la Dir. 2014/87/Euratom.",
+  "resum": "Marc comunitari de seguretat nuclear i independència del regulador.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Regulador"
+  ],
+  "titol": "Directiva 2009/71/Euratom, seguretat nuclear de les instal·lacions nuclears",
+  "url": "https://eur-lex.europa.eu/eli/dir/2009/71/oj",
+  "id": "ue-dir-2009-71"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Catalunya",
+  "data": "2008-12-23",
+  "estat": "Vigent",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "",
+  "resum": "Obligacions de qualitat de servei de les distribuïdores a Catalunya.",
+  "revisar": false,
+  "subsectors": [
+   "Distribució",
+   "Consumidors"
+  ],
+  "titol": "Llei 18/2008, de garantia i qualitat del subministrament elèctric",
+  "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2008/12/23/18",
+  "id": "cat-l-18-2008"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2008-02-15",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Complementat pel RD 337/2014 per a les instal·lacions d'alta tensió.",
+  "resum": "Condicions tècniques i garanties de seguretat de les línies aèries i subterrànies d'alta tensió.",
+  "revisar": true,
+  "subsectors": [
+   "Transport",
+   "Distribució"
+  ],
+  "titol": "Reial decret 223/2008, Reglament de línies elèctriques d'alta tensió (ITC-LAT)",
+  "url": "https://www.boe.es/eli/es/rd/2008/02/15/223/con",
+  "id": "es-rd-223-2008"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2007-08-24",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Desenvolupa la Llei 24/2013. El control metrològic dels comptadors el regulen el RD 244/2016 i l'Ordre ICT/155/2020.",
+  "resum": "Classifica els punts de mesura (tipus 1 a 5), fixa els requisits dels equips de mesura i comunicació i qui és l'encarregat de la lectura.",
+  "revisar": true,
+  "subsectors": [
+   "Distribució",
+   "Consumidors",
+   "Operació del sistema"
+  ],
+  "titol": "Reial decret 1110/2007, Reglament unificat de punts de mesura del sistema elèctric",
+  "url": "https://www.boe.es/eli/es/rd/2007/08/24/1110/con",
+  "id": "es-rd-1110-2007"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2005-03-09",
+  "estat": "Modificada",
+  "fonts": [
+   "CO₂ i emissions"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "Modificada pel RDL 41/2026, de 20 de novembre.",
+  "resum": "Transposició del sistema europeu de drets d'emissió.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Mercat"
+  ],
+  "titol": "Llei 1/2005, règim del comerç de drets d'emissió de gasos d'efecte hivernacle",
+  "url": "https://www.boe.es/eli/es/l/2005/03/09/1/con",
+  "id": "es-l-1-2005"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "UE",
+  "data": "2003-10-13",
+  "estat": "Modificada",
+  "fonts": [
+   "CO₂ i emissions",
+   "Gas natural"
+  ],
+  "origen": "inventari",
+  "rang": "Directiva",
+  "relacions": "Transposada per la Llei 1/2005, modificada pel RDL 41/2026.",
+  "resum": "Sistema europeu de drets d'emissió que afecta el cost de la generació fòssil.",
+  "revisar": false,
+  "subsectors": [
+   "Generació",
+   "Mercat"
+  ],
+  "titol": "Directiva 2003/87/CE, comerç de drets d'emissió de gasos d'efecte hivernacle (EU ETS)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2003/87/oj",
+  "id": "ue-dir-2003-87"
+ },
+ {
+  "afegit": "2026-12-07",
+  "ambit": "Estat",
+  "data": "2002-08-02",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "revisió",
+  "rang": "Reial decret",
+  "relacions": "Completat pel RD 1053/2014 (ITC-BT-52, recàrrega de vehicles elèctrics). Les instal·lacions d'autoconsum hi han de complir segons el RD 244/2019.",
+  "resum": "Condicions tècniques i de seguretat de les instal·lacions de baixa tensió, amb les instruccions tècniques complementàries ITC-BT.",
+  "revisar": true,
+  "subsectors": [
+   "Distribució",
+   "Consumidors",
+   "Autoconsum"
+  ],
+  "titol": "Reial decret 842/2002, Reglament electrotècnic per a baixa tensió (REBT)",
+  "url": "https://www.boe.es/eli/es/rd/2002/08/02/842/con",
+  "id": "es-rd-842-2002"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2001-07-20",
+  "estat": "Modificada",
+  "fonts": [
+   "Hidràulica"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret legislatiu",
+  "relacions": "",
+  "resum": "Règim de concessions d'aigua per a centrals hidroelèctriques i bombeig.",
+  "revisar": false,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Reial decret legislatiu 1/2001, text refós de la Llei d'Aigües",
+  "url": "https://www.boe.es/eli/es/rdlg/2001/07/20/1/con",
+  "id": "es-rdleg-1-2001"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "2000-12-01",
+  "estat": "Modificada",
+  "fonts": [
+   "Totes"
+  ],
+  "origen": "inventari",
+  "rang": "Reial decret",
+  "relacions": "La part de subministrament i comercialització queda substituïda pel RD 88/2026.",
+  "resum": "Procediments d'autorització d'instal·lacions elèctriques i regles de les activitats de xarxa.",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Distribució",
+   "Generació"
+  ],
+  "titol": "Reial decret 1955/2000, activitats de transport, distribució, comercialització, subministrament i autorització d'instal·lacions",
+  "url": "https://www.boe.es/eli/es/rd/2000/12/01/1955/con",
+  "id": "es-rd-1955-2000"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "1998-10-07",
+  "estat": "Modificada",
+  "fonts": [
+   "Gas natural",
+   "Petroli",
+   "Hidrogen i gasos renovables"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "Pendent d'adaptar a la Dir. (UE) 2024/1788.",
+  "resum": "Marc del gas natural, gasos renovables i productes petrolífers.",
+  "revisar": false,
+  "subsectors": [
+   "Transport",
+   "Distribució",
+   "Comercialització",
+   "Mercat",
+   "Emmagatzematge"
+  ],
+  "titol": "Llei 34/1998, del sector d'hidrocarburs",
+  "url": "https://www.boe.es/eli/es/l/1998/10/07/34/con",
+  "id": "es-l-34-1998"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "1980-04-22",
+  "estat": "Modificada",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "",
+  "resum": "Funcions del CSN, regulador de la seguretat nuclear i la protecció radiològica.",
+  "revisar": false,
+  "subsectors": [
+   "Regulador"
+  ],
+  "titol": "Llei 15/1980, de creació del Consell de Seguretat Nuclear",
+  "url": "https://www.boe.es/eli/es/l/1980/04/22/15/con",
+  "id": "es-l-15-1980"
+ },
+ {
+  "afegit": "2026-12-03",
+  "ambit": "Estat",
+  "data": "1964-04-29",
+  "estat": "Modificada",
+  "fonts": [
+   "Nuclear"
+  ],
+  "origen": "inventari",
+  "rang": "Llei",
+  "relacions": "",
+  "resum": "Règim d'autoritzacions d'instal·lacions nuclears, responsabilitat civil i gestió de residus.",
+  "revisar": false,
+  "subsectors": [
+   "Generació"
+  ],
+  "titol": "Llei 25/1964, sobre energia nuclear",
+  "url": "https://www.boe.es/eli/es/l/1964/04/29/25/con",
+  "id": "es-l-25-1964"
  }
 ]
