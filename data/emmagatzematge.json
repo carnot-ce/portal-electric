@@ -1,12 +1,252 @@
 {
- "actualitzat": "2026-12-08T01:23:31+00:00",
+ "actualitzat": "2026-12-13T22:47:04+00:00",
  "periode": [
-  "2026-11-08",
-  "2026-12-08"
+  "2026-11-13",
+  "2026-12-13"
  ],
- "novetats": 86,
+ "novetats": 26,
  "errors": [],
  "historic": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdS04bmtiMENucU9XaGs4U0dZT05WUXBZc2VGQnlVZG5MdVU3UkNncFNDVWg1V0xOM0NKV0RDcTFwT1BQMGxBTjJGdHc1S0JoUVZVd2VDUkY0NUJPZGNaQXo3blFzWWZUV0JybExma2Rjczc1M0k1NG9wUXdWeGlxWTJKck5MRFlLQS1yOGJSNXByaXFRbGMtbE51Vk9Da3FGLURSUlBHbVBUd3JnSXNLblprZ0xfRGlOMnc?oc=5",
+   "data": "2026-12-13",
+   "tipus": "Notícia",
+   "font": "El Periódico de la Energía",
+   "titol": "España apenas tiene en marcha una mínima parte de las baterías con acceso a la red: el reto de financiarlas - El Periódico de la Energía",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdS04bmtiMENucU9XaGs4U0dZT05WUXBZc2VGQnlVZG5MdVU3UkNncFNDVWg1V0xOM0NKV0RDcTFwT1BQMGxBTjJGdHc1S0JoUVZVd2VDUkY0NUJPZGNaQXo3blFzWWZUV0JybExma2Rjczc1M0k1NG9wUXdWeGlxWTJKck5MRFlLQS1yOGJSNXByaXFRbGMtbE51Vk9Da3FGLURSUlBHbVBUd3JnSXNLblprZ0xfRGlOMnc?oc=5",
+   "cerca": "baterías almacenamiento Aragón proyecto MW"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjdoYS1XNTduZTFTMVRpOFhlbDFJS3VOejlES3Y3RktNUWFqdWMzaWJ6ZkwzX0JpOE9qYWl1di1RZjNUMXBnSHNoTC1zN2VCb2RlY1JtVnRKMm9oN3BzenZsVERHalFLem9ZdVphQTRUMHNuaE9zT2Z4Z0Y2aEwtNGhVYy1PSWYt0gGIAUFVX3lxTE9uMUp2LVdicGR0dFhtek84ek1TVTRqUGs1azhiYWZnczk4LWZhaUViUzlEUnZKN3BfUFZhSXRRYk1wUWoxQzlobEI5WEhpQ3JXM1BFLVo1WVZuRl9kMzBibXBrMEVqWkZab2NUbl9LRmk1MHRTUFd2YzRjeV84V3JCVHg4ZGtKQkI?oc=5",
+   "data": "2026-12-12",
+   "tipus": "Notícia",
+   "font": "El Mundo",
+   "titol": "La fiebre de las baterías desata una carrera de 4.400 millones en España: los proyectos listos para construir duplican su precio en dos años - El Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjdoYS1XNTduZTFTMVRpOFhlbDFJS3VOejlES3Y3RktNUWFqdWMzaWJ6ZkwzX0JpOE9qYWl1di1RZjNUMXBnSHNoTC1zN2VCb2RlY1JtVnRKMm9oN3BzenZsVERHalFLem9ZdVphQTRUMHNuaE9zT2Z4Z0Y2aEwtNGhVYy1PSWYt0gGIAUFVX3lxTE9uMUp2LVdicGR0dFhtek84ek1TVTRqUGs1azhiYWZnczk4LWZhaUViUzlEUnZKN3BfUFZhSXRRYk1wUWoxQzlobEI5WEhpQ3JXM1BFLVo1WVZuRl9kMzBibXBrMEVqWkZab2NUbl9LRmk1MHRTUFd2YzRjeV84V3JCVHg4ZGtKQkI?oc=5",
+   "cerca": "baterías almacenamiento Aragón proyecto MW"
+  },
+  {
+   "id": "BOE-A-2026-25990",
+   "data": "2026-12-10",
+   "ambit": "ES",
+   "font": "BOE",
+   "seccio": "III. Otras disposiciones",
+   "organisme": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "titol": "Resolución de 20 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Planta Solar OPDE Extremadura 2, SL, autorización administrativa previa y autorización administrativa de construcción del módulo de almacenamiento por baterías «OPDE Miramundo», de 24,04 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Miramundo», de 49,98 MW de potencia instalada, que conforman una instalación de 50 MW de potencia instalada, en Puerto Real (Cádiz).",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25990",
+   "claus": [
+    "almacenamiento",
+    "bateria"
+   ],
+   "tipus": "BOE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcklXb3dNdlF2V3FVRVFZRDVHMGY3ckxsczFuelZ0Mi1zcDliUTVCQXU2NWZvaEZIOTlwRlhoNkNHdjBkSU4xMG8yNzVNd1g5S2tjdHpULVRmZHJ1allyR3NpRDNVYVc1WV93VXNkaVd2MFVaUzBNeHI5UFZWZ3hPMFFsMzlha1JBNWdMLWtHOVUyd3dwRkVZQjNxREZTWmN5UDhidWxTeDVnWnJLUGs2UjdFbEpNcFVvRFBJcVYwNzA?oc=5",
+   "data": "2026-12-10",
+   "tipus": "Notícia",
+   "font": "smartgridsinfo",
+   "titol": "El proyecto Hemzab desarrolla materiales de alta entropía para baterías recargables de zinc-aire - smartgridsinfo",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcklXb3dNdlF2V3FVRVFZRDVHMGY3ckxsczFuelZ0Mi1zcDliUTVCQXU2NWZvaEZIOTlwRlhoNkNHdjBkSU4xMG8yNzVNd1g5S2tjdHpULVRmZHJ1allyR3NpRDNVYVc1WV93VXNkaVd2MFVaUzBNeHI5UFZWZ3hPMFFsMzlha1JBNWdMLWtHOVUyd3dwRkVZQjNxREZTWmN5UDhidWxTeDVnWnJLUGs2UjdFbEpNcFVvRFBJcVYwNzA?oc=5",
+   "cerca": "baterías almacenamiento Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenVCX0I0VkxJRFF0YmJlX2w4QkNGemgxcDJNQWU4eXJpWHpYbS1fUVB6dzgwcXRPYms0bGNHTFVxbktJeVFRR2JWR3JhdFZraXFEdUQ1eHhROHJxZ0hlOUl6SGR4UUFOSjdySndLeUcxRUJBcm9FOUhEWDhNM01KNjNRV3ZwbzB5ajVBQzE5YUxNMW5weDI1UlRPWTdfeGR3UGxkMUpscDNidTlNSDVYNFlaSjhSaEN2M0ZycU1Tcw?oc=5",
+   "data": "2026-12-10",
+   "tipus": "Notícia",
+   "font": "boletinbien.com",
+   "titol": "Cartujos 2: Zaragoza autoriza el módulo de almacenamiento - boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenVCX0I0VkxJRFF0YmJlX2w4QkNGemgxcDJNQWU4eXJpWHpYbS1fUVB6dzgwcXRPYms0bGNHTFVxbktJeVFRR2JWR3JhdFZraXFEdUQ1eHhROHJxZ0hlOUl6SGR4UUFOSjdySndLeUcxRUJBcm9FOUhEWDhNM01KNjNRV3ZwbzB5ajVBQzE5YUxNMW5weDI1UlRPWTdfeGR3UGxkMUpscDNidTlNSDVYNFlaSjhSaEN2M0ZycU1Tcw?oc=5",
+   "cerca": "almacenamiento baterías Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWhHcVF1UlNYcXUxSzNnWUVBVHA4b2xSd0c5UE90Vm1WNTIwN1E1UFRhT3pNY25ZUFZRR1Nrb24wZGdRY0FPNEU0SVlnaTg5OFVxaDJOdlRZU0pXQU1hUFBzU0l1UVA1R1Q3NUx6cV9vQlhjMElTcHdNMG1SMGZteG56bld4ZnhBRERrVmJaMEs2TmphQ29TczQ1ZDByUm5nYzhqRG5kVHTSAa4BQVVfeXFMTU5MWVFWNDZXMjB6eHpnUUdWSGEzN1FuMThJejRhQVJUUTM0ZTBNdUo1cDBTUm1FVXZYTm5VMENlLVZvSWdfZWJFbTk3UUQzM1VTZ3RsMmFrTFJLMENOdTZyLV83ZTZsSnBTN29oazBQVkUzUkM0cUEyMkRpRzNVbS1kVFZUR2xvR09IdzI3ZVVfOEhwYTlPUUhOYWIwSlFBMGdBVmR0NHhJOWN4Smdn?oc=5",
+   "data": "2026-12-10",
+   "tipus": "Notícia",
+   "font": "El Periódico de Aragón",
+   "titol": "La mayor eléctrica de España renuncia a tres parques eólicos en el Bajo Aragón - El Periódico de Aragón",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWhHcVF1UlNYcXUxSzNnWUVBVHA4b2xSd0c5UE90Vm1WNTIwN1E1UFRhT3pNY25ZUFZRR1Nrb24wZGdRY0FPNEU0SVlnaTg5OFVxaDJOdlRZU0pXQU1hUFBzU0l1UVA1R1Q3NUx6cV9vQlhjMElTcHdNMG1SMGZteG56bld4ZnhBRERrVmJaMEs2TmphQ29TczQ1ZDByUm5nYzhqRG5kVHTSAa4BQVVfeXFMTU5MWVFWNDZXMjB6eHpnUUdWSGEzN1FuMThJejRhQVJUUTM0ZTBNdUo1cDBTUm1FVXZYTm5VMENlLVZvSWdfZWJFbTk3UUQzM1VTZ3RsMmFrTFJLMENOdTZyLV83ZTZsSnBTN29oazBQVkUzUkM0cUEyMkRpRzNVbS1kVFZUR2xvR09IdzI3ZVVfOEhwYTlPUUhOYWIwSlFBMGdBVmR0NHhJOWN4Smdn?oc=5",
+   "cerca": "baterías almacenamiento Aragón proyecto MW"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1BhVnQ4Rnh5MnkwbTNFVlYzQU9PVW9vcTNWTzduZ2dMeW1XUzU5SWQwZU1XSGpTV19jWUlpU2JGZklTR3YteTRxRmc3bG85T1VZNTRtMWIxeHZsbVNGU0NrMWFHNG5qUV9SeEszRmx6dk9TTm9Ba2ZaQ1drM20xbUFHRURmb3ZlVy1HSQ?oc=5",
+   "data": "2026-12-10",
+   "tipus": "Notícia",
+   "font": "Energética 21",
+   "titol": "¿Qué futuro le espera al almacenamiento energético en España? - Energética 21",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1BhVnQ4Rnh5MnkwbTNFVlYzQU9PVW9vcTNWTzduZ2dMeW1XUzU5SWQwZU1XSGpTV19jWUlpU2JGZklTR3YteTRxRmc3bG85T1VZNTRtMWIxeHZsbVNGU0NrMWFHNG5qUV9SeEszRmx6dk9TTm9Ba2ZaQ1drM20xbUFHRURmb3ZlVy1HSQ?oc=5",
+   "cerca": "mercado de capacidad almacenamiento España"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSU9KSnFtV3ZlOXFtVHplaVhmUThLeVBHTmM4OURXdjRZZ3U4OEFFX2xhNndsOUR2a3pWV0UxYWtwR1JfOThxM000OUk2MFNuT2NiMml1N1g5SWU1WFBpWXBsMERZU1hjZUtwcWVDZ3hOdnI0T05mbEZUSmpCdExCNm9ENUpMY0MwRFNWT0Jfd3RZaW5PcmwyRzE1V1dhNGxUOU9qcDJtUHFhWjE5OFZsRndiZ3JTSGlaYTA4amdsTjI0MGdqcVFaT242bEpMbWlKZjFFbg?oc=5",
+   "data": "2026-12-10",
+   "tipus": "Notícia",
+   "font": "El Periódico de la Energía",
+   "titol": "El diseño del mercado de capacidad determinará cuánto mejora la rentabilidad de las baterías en España - El Periódico de la Energía",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSU9KSnFtV3ZlOXFtVHplaVhmUThLeVBHTmM4OURXdjRZZ3U4OEFFX2xhNndsOUR2a3pWV0UxYWtwR1JfOThxM000OUk2MFNuT2NiMml1N1g5SWU1WFBpWXBsMERZU1hjZUtwcWVDZ3hOdnI0T05mbEZUSmpCdExCNm9ENUpMY0MwRFNWT0Jfd3RZaW5PcmwyRzE1V1dhNGxUOU9qcDJtUHFhWjE5OFZsRndiZ3JTSGlaYTA4amdsTjI0MGdqcVFaT242bEpMbWlKZjFFbg?oc=5",
+   "cerca": "mercado de capacidad almacenamiento España"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ma2t0MjNFOEU4SnZNQlhOR2NKSHdJaklTUkxaT0VYZVBKajB4TUwzOVRYc2QweWEtOWl3SjgzY0cxQ0xKLUZMN3V3R2xSS0hpY1NCMGNEWnMtQUFya2xPNHJOTnNyM2hVRzFJTHpPUWtMSjZBZzhtV0pmOA?oc=5",
+   "data": "2026-12-10",
+   "tipus": "Notícia",
+   "font": "Energy News",
+   "titol": "España necesita baterías: estos son los cuatro escenarios del almacenamiento energético hasta 2036 - Energy News",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ma2t0MjNFOEU4SnZNQlhOR2NKSHdJaklTUkxaT0VYZVBKajB4TUwzOVRYc2QweWEtOWl3SjgzY0cxQ0xKLUZMN3V3R2xSS0hpY1NCMGNEWnMtQUFya2xPNHJOTnNyM2hVRzFJTHpPUWtMSjZBZzhtV0pmOA?oc=5",
+   "cerca": "mercado de capacidad almacenamiento España"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWkzMjc2bVB1cUlEcW91NnQtSTFzTTQtVjBSTVE5UWhiVVZrTDdIZlhKRUg2S1hJWmxISDJwVV9EM2kxX19uZFhBYzQwX0VpLWJhRmR1U1dDc1BOa2ZPVW1KUWdZdTdkMzY4TmRtX09wTjA3VzhfYTFGaWdTRFdMMFRyRVlndW1LN1UwWmJ6OHlkNVVleUlLcGZXb0cxVldZdU1UYXE2RmU5SkE?oc=5",
+   "data": "2026-12-09",
+   "tipus": "Notícia",
+   "font": "Energías Renovables, el periodismo de las energías limpias.",
+   "titol": "La Generalitat firma subvenciones de hasta el 35% para dotar de baterías a las instalaciones de autoconsumo - Energías Renovables, el periodismo de las energías limpias.",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWkzMjc2bVB1cUlEcW91NnQtSTFzTTQtVjBSTVE5UWhiVVZrTDdIZlhKRUg2S1hJWmxISDJwVV9EM2kxX19uZFhBYzQwX0VpLWJhRmR1U1dDc1BOa2ZPVW1KUWdZdTdkMzY4TmRtX09wTjA3VzhfYTFGaWdTRFdMMFRyRVlndW1LN1UwWmJ6OHlkNVVleUlLcGZXb0cxVldZdU1UYXE2RmU5SkE?oc=5",
+   "cerca": "baterías almacenamiento Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWFINDgxTm9nbHpyWXBOR2tEMEFIcmNBVlgtOUFIdzBHaVRSSVlyTjJCRGFVWFY5Z1VPWnVGZUpKb1JfVXZhZnBBWnVCUjVQamg0a1RqbGtRdnp0UzFmYzRySHhUUF9PUy1RNWxNbE9WQ3JQb0lCbnR3c2p4d0JRNTR4MzBfaGxmSDJJeERacWRPc1JrRFQxeEVyYzhMMnpJWmpKNXN0YktuSnNVeHNuSENFcG5EWVotNFN3VmR6RmRSWEdQMDI1NFJ4Y1ZtbW5TbXZCZGZB?oc=5",
+   "data": "2026-12-09",
+   "tipus": "Notícia",
+   "font": "boletinbien.com",
+   "titol": "Luz verde al sistema de baterías La Grandota en Siero - boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWFINDgxTm9nbHpyWXBOR2tEMEFIcmNBVlgtOUFIdzBHaVRSSVlyTjJCRGFVWFY5Z1VPWnVGZUpKb1JfVXZhZnBBWnVCUjVQamg0a1RqbGtRdnp0UzFmYzRySHhUUF9PUy1RNWxNbE9WQ3JQb0lCbnR3c2p4d0JRNTR4MzBfaGxmSDJJeERacWRPc1JrRFQxeEVyYzhMMnpJWmpKNXN0YktuSnNVeHNuSENFcG5EWVotNFN3VmR6RmRSWEdQMDI1NFJ4Y1ZtbW5TbXZCZGZB?oc=5",
+   "cerca": "almacenamiento baterías Lleida"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFRCQlJObnVQVkpPelVrc0prZnJDQmJPWnJfMWRrc2hrTHhzSzVHbV9RV2Z6aDZHNDVQbkxnQXZLSHIzbmd4WUlpdGhYemtlVF9LRmVES1QwYzROS2VNbDhrbUdhc2Jma2dyXzFzZGxkN2QtaTVQc3JOaUc0Wk4wWE1UZVFpLVZkS3UxdHUzaVpNUnlCWFNnTVh4R3VoOXYxM05MMg?oc=5",
+   "data": "2026-12-09",
+   "tipus": "Notícia",
+   "font": "Plan de Recuperación, Transformación y Resiliencia",
+   "titol": "Conoce el balance del programa RENOINN destinado a proyectos innovadores de energías renovables y almacenamiento con el apoyo del Plan de Recuperación - Plan de Recuperación, Transformación y Resiliencia",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFRCQlJObnVQVkpPelVrc0prZnJDQmJPWnJfMWRrc2hrTHhzSzVHbV9RV2Z6aDZHNDVQbkxnQXZLSHIzbmd4WUlpdGhYemtlVF9LRmVES1QwYzROS2VNbDhrbUdhc2Jma2dyXzFzZGxkN2QtaTVQc3JOaUc0Wk4wWE1UZVFpLVZkS3UxdHUzaVpNUnlCWFNnTVh4R3VoOXYxM05MMg?oc=5",
+   "cerca": "ayudas almacenamiento energético IDAE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDk1elZydzZUSkVWMVdNVUV0QlFLeTYxemFIZkFpNVNISks3ajc4aDd3RDRrSXNDSXJ1SHlxUkRMUjR5ZG9XMWRuaUtDR0txMVB2clFXT3diTGpwYTc5YzNfaHZHLThoMTNXaGxxVzNKa2JMWWZzWjEwWHpreG9NVl9yQ09lUnZ1UWVEQWRERDdCQTBOVmxBZncwRDZlV3hWYzRsVGNyTHVJRUpfc0M1OERYZXE2Z2F3X0FTV0pyWFpWX2NBQ2VyUWRNa0tjWUk2UVHSAdcBQVVfeXFMTVhWN3ZMQXFkSHFnckt5em96T25BRjNtY0RPQm1OT2dSY1JJc2lwNGJObUdBSGk2U1VIRk9sYkx5UXgtWVdncVJCTFRiVXJwcDQ4ekNMMmpEZ3I5aDBqNng0UkFSdEFJV01DNmRiNkFIaE1MWHBwR3ByMkZRaUxTOXYyN0RrLTVGWGdfamJLdjBjTW1iS2FvQlpqdWJpdGJoQlRlMDY5dEVYMFNUbDNVVV9zemZXR2RxTUhRMllnWXVOQl9VSHlJcjBGbWY4cFE0UTI5c00wVms?oc=5",
+   "data": "2026-12-04",
+   "tipus": "Notícia",
+   "font": "Demócrata",
+   "titol": "Cox logra en Brasil una concesión de 90 millones en la primera subasta de almacenamiento con baterías - Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDk1elZydzZUSkVWMVdNVUV0QlFLeTYxemFIZkFpNVNISks3ajc4aDd3RDRrSXNDSXJ1SHlxUkRMUjR5ZG9XMWRuaUtDR0txMVB2clFXT3diTGpwYTc5YzNfaHZHLThoMTNXaGxxVzNKa2JMWWZzWjEwWHpreG9NVl9yQ09lUnZ1UWVEQWRERDdCQTBOVmxBZncwRDZlV3hWYzRsVGNyTHVJRUpfc0M1OERYZXE2Z2F3X0FTV0pyWFpWX2NBQ2VyUWRNa0tjWUk2UVHSAdcBQVVfeXFMTVhWN3ZMQXFkSHFnckt5em96T25BRjNtY0RPQm1OT2dSY1JJc2lwNGJObUdBSGk2U1VIRk9sYkx5UXgtWVdncVJCTFRiVXJwcDQ4ekNMMmpEZ3I5aDBqNng0UkFSdEFJV01DNmRiNkFIaE1MWHBwR3ByMkZRaUxTOXYyN0RrLTVGWGdfamJLdjBjTW1iS2FvQlpqdWJpdGJoQlRlMDY5dEVYMFNUbDNVVV9zemZXR2RxTUhRMllnWXVOQl9VSHlJcjBGbWY4cFE0UTI5c00wVms?oc=5",
+   "cerca": "baterías almacenamiento Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU41SVBJNExuRFBmR0NqbThTdnhYS1k5WlVYVi1ZYTI0ODd6VVNHQUhqeGViZTJkaGh0OXlubUctUDRXa0o2TDE1WXdmVjFvMzlYRVVnSmZybk9uR2ZMQnFxVk9idlAzcEZnTlBtTWpfcC1wWms5cE0xbXdHcU5qZDViZklzUlNuQ01wR2JJYllRSjUyVHZhYmx2aGZ0Yi1K?oc=5",
+   "data": "2026-11-27",
+   "tipus": "Notícia",
+   "font": "Ajuntament de Reus",
+   "titol": "El Puerto de Tarragona lleva sus proyectos energéticos a EnerHub - Ajuntament de Reus",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU41SVBJNExuRFBmR0NqbThTdnhYS1k5WlVYVi1ZYTI0ODd6VVNHQUhqeGViZTJkaGh0OXlubUctUDRXa0o2TDE1WXdmVjFvMzlYRVVnSmZybk9uR2ZMQnFxVk9idlAzcEZnTlBtTWpfcC1wWms5cE0xbXdHcU5qZDViZklzUlNuQ01wR2JJYllRSjUyVHZhYmx2aGZ0Yi1K?oc=5",
+   "cerca": "almacenamiento baterías Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVJkR2VmRXpkREstdWs3VjRreGRkblBDMFNSTjFqMmxSVVBoSTV3dHVFRERzTldETjA2cHhublNmaGJTS2tuVWhzMFFOYnU4Sk15ajZNd1piN1VjX2RtaHp2SkVPMU1reGV2MklGLVljUkJIQU1TTlB3SnpIRmtNRU90RzZlQ0p6S0pmN0NQY3d2U0RneTRqZUQyQlphRElXaW1tdTBNUDZVbTFsamk0azJhMGZYNlQ3ZDNhUWxTdGdTRUc3RDRBWW1UNkF2eTQ?oc=5",
+   "data": "2026-11-27",
+   "tipus": "Notícia",
+   "font": "boletinbien.com",
+   "titol": "Yecla proyecta un gran almacén de baterías para su planta solar - boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVJkR2VmRXpkREstdWs3VjRreGRkblBDMFNSTjFqMmxSVVBoSTV3dHVFRERzTldETjA2cHhublNmaGJTS2tuVWhzMFFOYnU4Sk15ajZNd1piN1VjX2RtaHp2SkVPMU1reGV2MklGLVljUkJIQU1TTlB3SnpIRmtNRU90RzZlQ0p6S0pmN0NQY3d2U0RneTRqZUQyQlphRElXaW1tdTBNUDZVbTFsamk0azJhMGZYNlQ3ZDNhUWxTdGdTRUc3RDRBWW1UNkF2eTQ?oc=5",
+   "cerca": "almacenamiento baterías Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1hUQlVzZVFzVjZoRDJnV1gxQngwX3VzV3E5dGFTVThxM3F3eExNMWhJbXMwMWJSRWQ2cHR1LW5EdktFOUhIRTBHTElrblFOMTJJaVZLODlwbjBFQ3QzdzViN296LUFXSC1pN2s1S0kySUNTWDhuTGtwbF96dUFfbm1MT2ZFNVJrWVZ5Y0c0Y3BvMUFtbGRoZUpXVVhEWkEySGYzV0NtWXpzcFZzV2xj?oc=5",
+   "data": "2026-11-26",
+   "tipus": "Notícia",
+   "font": "www.diariodelpuerto.com",
+   "titol": "Port Tarragona llevará sus proyectos energéticos a EnerHub - www.diariodelpuerto.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1hUQlVzZVFzVjZoRDJnV1gxQngwX3VzV3E5dGFTVThxM3F3eExNMWhJbXMwMWJSRWQ2cHR1LW5EdktFOUhIRTBHTElrblFOMTJJaVZLODlwbjBFQ3QzdzViN296LUFXSC1pN2s1S0kySUNTWDhuTGtwbF96dUFfbm1MT2ZFNVJrWVZ5Y0c0Y3BvMUFtbGRoZUpXVVhEWkEySGYzV0NtWXpzcFZzV2xj?oc=5",
+   "cerca": "almacenamiento baterías Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3NtM3hKREowclRnd0JDUjRZcUZDcHRQOHRIc29OZklZMGRYLUxpRUdnWWZFNW9uVEFnbDZFTURjdW5rdEtWQ09nTXhqaFdNWmFtZFlFOG8yUXUyQ2psRjY5eXVoX0sxX21IM3VPTFdSbGo5OWE5UGtTTjZERHUyMzI1djBxdjNscTZCb3V6WXNuc2lUQjdlQlJpTEdSQUxETEE?oc=5",
+   "data": "2026-11-26",
+   "tipus": "Notícia",
+   "font": "Naucher",
+   "titol": "Tarragona presentará sus propuestas energéticas en la feria ‘Enerhub’ de Reus - Naucher",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3NtM3hKREowclRnd0JDUjRZcUZDcHRQOHRIc29OZklZMGRYLUxpRUdnWWZFNW9uVEFnbDZFTURjdW5rdEtWQ09nTXhqaFdNWmFtZFlFOG8yUXUyQ2psRjY5eXVoX0sxX21IM3VPTFdSbGo5OWE5UGtTTjZERHUyMzI1djBxdjNscTZCb3V6WXNuc2lUQjdlQlJpTEdSQUxETEE?oc=5",
+   "cerca": "almacenamiento baterías Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGRTc2JtdGtWVWU1STIzTXUxOGpWNmprUG9heFBKLVFjbjk3REVMc3VscG5kRVc2VFVBYjNqT3I5NWMzby1nN3dYcU9US0JvZVNqNmc5TXN6MHhFZ0d1RHMtQ0xPcFBrZ3I4WTM1UEtRWmtHQ2hndjZyN3ptWldRbmZEQWROc3hKSWFvT2FQMTE2NTV4eF92QXdsa0FqdTByOWhKYjZkTFVtOXFKTFhXMzh1NnQxR1doQ2dZTDlTZlU3bTl4Z3RIaXRCRi1KaS1MeEE?oc=5",
+   "data": "2026-11-26",
+   "tipus": "Notícia",
+   "font": "El Independiente de Granada",
+   "titol": "El Miteco adjudica 56 millones de euros a tres proyectos para almacenar energía renovable en el Marquesado, donde comenzó el gran apagón - El Independiente de Granada",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGRTc2JtdGtWVWU1STIzTXUxOGpWNmprUG9heFBKLVFjbjk3REVMc3VscG5kRVc2VFVBYjNqT3I5NWMzby1nN3dYcU9US0JvZVNqNmc5TXN6MHhFZ0d1RHMtQ0xPcFBrZ3I4WTM1UEtRWmtHQ2hndjZyN3ptWldRbmZEQWROc3hKSWFvT2FQMTE2NTV4eF92QXdsa0FqdTByOWhKYjZkTFVtOXFKTFhXMzh1NnQxR1doQ2dZTDlTZlU3bTl4Z3RIaXRCRi1KaS1MeEE?oc=5",
+   "cerca": "ayudas almacenamiento energético IDAE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXVQUjFtak1tcm84UmdCMzZiRVVQQmJmZ3pmSHpWQnJiVGdYaE5NOWpDYUlBeFRoZWMzZ0ZlZEEzaTRtT05IaDNZeVAzeFNXc095THhFNmxITThPNlJLbFNBZXpra2FGaFN0bXpkeDUzUlYzTnVsNnh5cG5NTGI3TDZxVmVsNzNpTkY4SzRRclRSQ2swX1FFdmk1Q21RZnB4NnpUeGgwaTcySFMwSVVFLXFOejFaM2gtQVg4MGdFQnBwNzVzYXBaLTdn0gHPAUFVX3lxTE93ZWJWZzZvejktRGowelhxaXk1RnNXUWozMFJSbTBZOFNMR3YzS0VtUnYyMGpkbnoxX21MN21Id25wekJiZ2FJeFJZNzREODl6NWdJSzA2X0ktOEI5eENUc3pUSUtaX1pwNXg3MVdUT1NqYk12ZTZ0cUNHbHdsaTlQQkVrck1mcHpMUEFfVU0xVVpTV3NFSmZRTVZyLU8zOHgySVVWTXlqa1Q4MzR6ekhCNXNhNFlRM3QydDdfcWxnd3Y4ZERwNWpvNmtsNUUxRQ?oc=5",
+   "data": "2026-11-25",
+   "tipus": "Notícia",
+   "font": "Elplural.com",
+   "titol": "Naturgy da un paso clave en el futuro de las renovables con su primer proyecto solar con baterías en España - Elplural.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXVQUjFtak1tcm84UmdCMzZiRVVQQmJmZ3pmSHpWQnJiVGdYaE5NOWpDYUlBeFRoZWMzZ0ZlZEEzaTRtT05IaDNZeVAzeFNXc095THhFNmxITThPNlJLbFNBZXpra2FGaFN0bXpkeDUzUlYzTnVsNnh5cG5NTGI3TDZxVmVsNzNpTkY4SzRRclRSQ2swX1FFdmk1Q21RZnB4NnpUeGgwaTcySFMwSVVFLXFOejFaM2gtQVg4MGdFQnBwNzVzYXBaLTdn0gHPAUFVX3lxTE93ZWJWZzZvejktRGowelhxaXk1RnNXUWozMFJSbTBZOFNMR3YzS0VtUnYyMGpkbnoxX21MN21Id25wekJiZ2FJeFJZNzREODl6NWdJSzA2X0ktOEI5eENUc3pUSUtaX1pwNXg3MVdUT1NqYk12ZTZ0cUNHbHdsaTlQQkVrck1mcHpMUEFfVU0xVVpTV3NFSmZRTVZyLU8zOHgySVVWTXlqa1Q4MzR6ekhCNXNhNFlRM3QydDdfcWxnd3Y4ZERwNWpvNmtsNUUxRQ?oc=5",
+   "cerca": "baterías almacenamiento Cataluña"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlA1bEpIbEJ4VVZUVW41N01JbE45dmRLOEE2Y0lTbUFiNUxGU3Y0cFdtYVhNLUd6WElCT1NkSS1Gb25JRkRVQlN5S2FOU2FFSHhqUWZGRU0xdlQ3bjJMaURGX3EyUVN0cHZTNEVoRXhCOUp2YXdIclAwVDJYV1FEUENQdTNkMmdidUtjYVpCU3R3dmR5cGh1ZXlKN0FZVlhDTnBIYjgtemxDM1VjSkItb1FnYjRES2JQMHkwMHptc3pfSkFRZS1ycVp0MFU5V29aOFRJ?oc=5",
+   "data": "2026-11-25",
+   "tipus": "Notícia",
+   "font": "Ministerio de Transición Ecológica",
+   "titol": "El MITECO adjudica 56 millones a tres nuevos proyectos de almacenamiento energético - Ministerio de Transición Ecológica",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlA1bEpIbEJ4VVZUVW41N01JbE45dmRLOEE2Y0lTbUFiNUxGU3Y0cFdtYVhNLUd6WElCT1NkSS1Gb25JRkRVQlN5S2FOU2FFSHhqUWZGRU0xdlQ3bjJMaURGX3EyUVN0cHZTNEVoRXhCOUp2YXdIclAwVDJYV1FEUENQdTNkMmdidUtjYVpCU3R3dmR5cGh1ZXlKN0FZVlhDTnBIYjgtemxDM1VjSkItb1FnYjRES2JQMHkwMHptc3pfSkFRZS1ycVp0MFU5V29aOFRJ?oc=5",
+   "cerca": "ayudas almacenamiento energético IDAE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFFtWFE0eC1LTlZSaDFJZjdoMU0zaUJPY3JUUDVCdF95NmZ6Qm91OThKNzFxNnFSMy1EX0JYYUJXOGdqX1VvQVpjODJ3bDUtbG1kNzlvcXF5Y0NDcmZoLXdZVVJJWUE3Sm00VXBpYm9qSVowUnJ2YmlrNXJFVTJWWHc4ejJ0b3NjVXR6QmVPQmZ0SGU3RktCT0RlZTZPZHd5ZEliUjlJcWhpX1pz0gGyAUFVX3lxTE9nQXpxcjkxeDV6cXUzeDBXWnRIWjNXdmJ4VnA3X0JIZHpVbXJsemZRektiTlZuVW41dnROWXFKcWhXdWxqZFZPOFBJcmVpbEp1a1JxZDFzUV9JZ29yX3VyeGVPR1VGeUJIcHdSeUVPV09HbkVmX1M4TTNPTW5wZXJZUnJkVkNhYjFiaktBM3Z5U0RJTW04NGRBbmJkMkZHdWF4eGVBZXJXODRqajk5RG1pX2c?oc=5",
+   "data": "2026-11-25",
+   "tipus": "Notícia",
+   "font": "El Conciso",
+   "titol": "Iberdrola recibe 56 millones en ayudas para tres proyectos de almacenamiento de energía en Granada - El Conciso",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFFtWFE0eC1LTlZSaDFJZjdoMU0zaUJPY3JUUDVCdF95NmZ6Qm91OThKNzFxNnFSMy1EX0JYYUJXOGdqX1VvQVpjODJ3bDUtbG1kNzlvcXF5Y0NDcmZoLXdZVVJJWUE3Sm00VXBpYm9qSVowUnJ2YmlrNXJFVTJWWHc4ejJ0b3NjVXR6QmVPQmZ0SGU3RktCT0RlZTZPZHd5ZEliUjlJcWhpX1pz0gGyAUFVX3lxTE9nQXpxcjkxeDV6cXUzeDBXWnRIWjNXdmJ4VnA3X0JIZHpVbXJsemZRektiTlZuVW41dnROWXFKcWhXdWxqZFZPOFBJcmVpbEp1a1JxZDFzUV9JZ29yX3VyeGVPR1VGeUJIcHdSeUVPV09HbkVmX1M4TTNPTW5wZXJZUnJkVkNhYjFiaktBM3Z5U0RJTW04NGRBbmJkMkZHdWF4eGVBZXJXODRqajk5RG1pX2c?oc=5",
+   "cerca": "ayudas almacenamiento energético IDAE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVV8tdGhNNVl3WjFWUkR4MXJPejE2YmtaM2J1OHlOMUVIdHE1UC00WllPRlNiSXdJdDAteWxESXpISzN2amlIT1VEUGJYaFdvUjRQRGFISGFNZXJqcTdBUDh0bVBzb1h3TWFXUE56YzRtVE0yNVl1bWpxSEkxRW84MUdPZlp4UmM0eklOaTR0UE1nRmRkQTdoalVOTGNZRmR6Y0t4QVZ5aXVmUGxQcVdJekxZOF9rdkhhTnhwOHY3b0p6X3VQeXBYU3FwNXZRaHZ0Zm0xYnEzVk1iQVBDaEVhUkJ0cnc?oc=5",
+   "data": "2026-11-25",
+   "tipus": "Notícia",
+   "font": "PressDigital",
+   "titol": "El Gobierno adjudica 56 millones a tres nuevos proyectos de almacenamiento energético en Granada - PressDigital",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVV8tdGhNNVl3WjFWUkR4MXJPejE2YmtaM2J1OHlOMUVIdHE1UC00WllPRlNiSXdJdDAteWxESXpISzN2amlIT1VEUGJYaFdvUjRQRGFISGFNZXJqcTdBUDh0bVBzb1h3TWFXUE56YzRtVE0yNVl1bWpxSEkxRW84MUdPZlp4UmM0eklOaTR0UE1nRmRkQTdoalVOTGNZRmR6Y0t4QVZ5aXVmUGxQcVdJekxZOF9rdkhhTnhwOHY3b0p6X3VQeXBYU3FwNXZRaHZ0Zm0xYnEzVk1iQVBDaEVhUkJ0cnc?oc=5",
+   "cerca": "ayudas almacenamiento energético IDAE"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3RrZFFMOU9GQkVMeUVJOXV5UlhVc2ZuQTNRWkRCR3JzWlJKR2paZXpjbDYxQmJpUWRkZ1Z4endpd3V3THBwRHZsSGdYR3BfemZiVzM5N3ZGSmlrQkUtdXhNTDFXVFF6U1FWVmw5YTZGSE84VlVUYmlWTjVHT3VkVnp3MllMc3lGRDE1b2p6WUxJbUU3MFZ6dVdlc3E2SXowNVhoSmdURDU0ZW0wNGhSTzlPdGJDcTIzdVlfUHVTUlgxbGEtenlCLURWNVhqRzA4X0J4MEVB?oc=5",
+   "data": "2026-11-24",
+   "tipus": "Notícia",
+   "font": "boletinbien.com",
+   "titol": "Alsemur Renovables construirá baterías en su planta de Brazatortas - boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3RrZFFMOU9GQkVMeUVJOXV5UlhVc2ZuQTNRWkRCR3JzWlJKR2paZXpjbDYxQmJpUWRkZ1Z4endpd3V3THBwRHZsSGdYR3BfemZiVzM5N3ZGSmlrQkUtdXhNTDFXVFF6U1FWVmw5YTZGSE84VlVUYmlWTjVHT3VkVnp3MllMc3lGRDE1b2p6WUxJbUU3MFZ6dVdlc3E2SXowNVhoSmdURDU0ZW0wNGhSTzlPdGJDcTIzdVlfUHVTUlgxbGEtenlCLURWNVhqRzA4X0J4MEVB?oc=5",
+   "cerca": "almacenamiento baterías Tarragona"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVGphOV9VWUJDc0FBM1J6TnJ0eUlzcHN4SlJvd2xMWTVRVGFpX09PeXNCZ2FGRHdMVzhXTGx3bzRLTTVfdXFwTmZWMmRUa3Ayd2tmWU9qZVN0XzRjQ3ZhaW9fY3JLNkNKel9QMXlQdXJZMm9jZlRuWmRR?oc=5",
+   "data": "2026-11-23",
+   "tipus": "Notícia",
+   "font": "Arup",
+   "titol": "Sistemas de almacenamiento de energía en baterías en España - Arup",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVGphOV9VWUJDc0FBM1J6TnJ0eUlzcHN4SlJvd2xMWTVRVGFpX09PeXNCZ2FGRHdMVzhXTGx3bzRLTTVfdXFwTmZWMmRUa3Ayd2tmWU9qZVN0XzRjQ3ZhaW9fY3JLNkNKel9QMXlQdXJZMm9jZlRuWmRR?oc=5",
+   "cerca": "mercado de capacidad almacenamiento España"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY05Qb1pyWC1YUTl4dUo4clhsYk9QMklMOThpcjFCd1lmMk53WDExUWlpRTJodWhvcWRlUFdoVVJzMENwLWxobjJuX3ZsZnhaNjRhai1acndjcEtPZ3h1V19qY0c0MzhKUUFKV1NPX0RELXBsQk43REZPcHpzZzhSQl8wakdJUnY5dWpjWVVmMF93c0hoUUxicmh6NVJVVnVla3BpdDREQUV5Y25aSlhnTEFNekxVaWxWOFh6S05Bdw?oc=5",
+   "data": "2026-11-20",
+   "tipus": "Notícia",
+   "font": "pv magazine España",
+   "titol": "22 proyectos de almacenamiento publicados en los boletines oficiales en esta semana - pv magazine España",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY05Qb1pyWC1YUTl4dUo4clhsYk9QMklMOThpcjFCd1lmMk53WDExUWlpRTJodWhvcWRlUFdoVVJzMENwLWxobjJuX3ZsZnhaNjRhai1acndjcEtPZ3h1V19qY0c0MzhKUUFKV1NPX0RELXBsQk43REZPcHpzZzhSQl8wakdJUnY5dWpjWVVmMF93c0hoUUxicmh6NVJVVnVla3BpdDREQUV5Y25aSlhnTEFNekxVaWxWOFh6S05Bdw?oc=5",
+   "cerca": "baterías almacenamiento Aragón proyecto MW"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTdDdVNHVTlPemp6OVNEcVhoTFB3TElLOXhvZnhoa3p6MWVOUEROX1FkX0w2MjZ3RXgzMFNFb1BzOXptUEFrYXpxMGVHNHQ2d3ZQQnF2MHc3NDRXYnlqMF9ZQVZtZk11M2ctY0ladnJWQnFlS2IxaGdVRkE5ZWNNa05TMjVfS1FTZWpqdG9JX2d4eDl5N2U1RGs3T2tydzNVdXdZYjkyWFp6bFROY0RtcFRYdEc1UG1MQkdZcDNxZjdCdw?oc=5",
+   "data": "2026-11-16",
+   "tipus": "Notícia",
+   "font": "boletinbien.com",
+   "titol": "Bonete sumará una planta de baterías a la solar Calera - boletinbien.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTdDdVNHVTlPemp6OVNEcVhoTFB3TElLOXhvZnhoa3p6MWVOUEROX1FkX0w2MjZ3RXgzMFNFb1BzOXptUEFrYXpxMGVHNHQ2d3ZQQnF2MHc3NDRXYnlqMF9ZQVZtZk11M2ctY0ladnJWQnFlS2IxaGdVRkE5ZWNNa05TMjVfS1FTZWpqdG9JX2d4eDl5N2U1RGs3T2tydzNVdXdZYjkyWFp6bFROY0RtcFRYdEc1UG1MQkdZcDNxZjdCdw?oc=5",
+   "cerca": "almacenamiento baterías Lleida"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0N5YllmSXFKellFMkkzeFB2VzBtbXlPMENTUFdLUmVlQnhfR19wZ0x0M01GenA2SG5nY2VSamxmNExLNzgxaThsTnYtUng0NzlyWFczVFY0RnQxdldxR3hLWWlnTXJJdGQtTTZOYjl2NVRkVDJKZDNaWXR6anlUX3AtS2hQMUJxZXZnZ05YenljakVrUHoyVndERGxObUlLYW0zdVJJdldqUUswUFZpdXAwUVJ4dW5IR2hnb9IBwgFBVV95cUxPQlY5cEktWWd0MnJpTE1rb0ZLcFVGRkpNTVZlREpic19JWU00aFF6c0M3YW1ldWhFb25vODhKRmpfWFluVUNrRDhLWEZOQTBTNUFYSTJ1UFh5S21OV2JVR3ZhSVRjMko2TVF6MTBCeGRhWkpYRlRKNEZ1RWJra0VmMmozUFF2eW85MWx3YW5FWF9CTDk5MDNNLTNwSURha09vTkVCVjhrT0I1VlBMQ3A1NXVSTGVYUkpIZjIzTVBIOTNJdw?oc=5",
    "data": "2026-12-07",
@@ -986,6 +1226,32 @@
   }
  ],
  "vistos": [
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ma2t0MjNFOEU4SnZNQlhOR2NKSHdJaklTUkxaT0VYZVBKajB4TUwzOVRYc2QweWEtOWl3SjgzY0cxQ0xKLUZMN3V3R2xSS0hpY1NCMGNEWnMtQUFya2xPNHJOTnNyM2hVRzFJTHpPUWtMSjZBZzhtV0pmOA?oc=5",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFRCQlJObnVQVkpPelVrc0prZnJDQmJPWnJfMWRrc2hrTHhzSzVHbV9RV2Z6aDZHNDVQbkxnQXZLSHIzbmd4WUlpdGhYemtlVF9LRmVES1QwYzROS2VNbDhrbUdhc2Jma2dyXzFzZGxkN2QtaTVQc3JOaUc0Wk4wWE1UZVFpLVZkS3UxdHUzaVpNUnlCWFNnTVh4R3VoOXYxM05MMg?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdS04bmtiMENucU9XaGs4U0dZT05WUXBZc2VGQnlVZG5MdVU3UkNncFNDVWg1V0xOM0NKV0RDcTFwT1BQMGxBTjJGdHc1S0JoUVZVd2VDUkY0NUJPZGNaQXo3blFzWWZUV0JybExma2Rjczc1M0k1NG9wUXdWeGlxWTJKck5MRFlLQS1yOGJSNXByaXFRbGMtbE51Vk9Da3FGLURSUlBHbVBUd3JnSXNLblprZ0xfRGlOMnc?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3RrZFFMOU9GQkVMeUVJOXV5UlhVc2ZuQTNRWkRCR3JzWlJKR2paZXpjbDYxQmJpUWRkZ1Z4endpd3V3THBwRHZsSGdYR3BfemZiVzM5N3ZGSmlrQkUtdXhNTDFXVFF6U1FWVmw5YTZGSE84VlVUYmlWTjVHT3VkVnp3MllMc3lGRDE1b2p6WUxJbUU3MFZ6dVdlc3E2SXowNVhoSmdURDU0ZW0wNGhSTzlPdGJDcTIzdVlfUHVTUlgxbGEtenlCLURWNVhqRzA4X0J4MEVB?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWFINDgxTm9nbHpyWXBOR2tEMEFIcmNBVlgtOUFIdzBHaVRSSVlyTjJCRGFVWFY5Z1VPWnVGZUpKb1JfVXZhZnBBWnVCUjVQamg0a1RqbGtRdnp0UzFmYzRySHhUUF9PUy1RNWxNbE9WQ3JQb0lCbnR3c2p4d0JRNTR4MzBfaGxmSDJJeERacWRPc1JrRFQxeEVyYzhMMnpJWmpKNXN0YktuSnNVeHNuSENFcG5EWVotNFN3VmR6RmRSWEdQMDI1NFJ4Y1ZtbW5TbXZCZGZB?oc=5",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVV8tdGhNNVl3WjFWUkR4MXJPejE2YmtaM2J1OHlOMUVIdHE1UC00WllPRlNiSXdJdDAteWxESXpISzN2amlIT1VEUGJYaFdvUjRQRGFISGFNZXJqcTdBUDh0bVBzb1h3TWFXUE56YzRtVE0yNVl1bWpxSEkxRW84MUdPZlp4UmM0eklOaTR0UE1nRmRkQTdoalVOTGNZRmR6Y0t4QVZ5aXVmUGxQcVdJekxZOF9rdkhhTnhwOHY3b0p6X3VQeXBYU3FwNXZRaHZ0Zm0xYnEzVk1iQVBDaEVhUkJ0cnc?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTdDdVNHVTlPemp6OVNEcVhoTFB3TElLOXhvZnhoa3p6MWVOUEROX1FkX0w2MjZ3RXgzMFNFb1BzOXptUEFrYXpxMGVHNHQ2d3ZQQnF2MHc3NDRXYnlqMF9ZQVZtZk11M2ctY0ladnJWQnFlS2IxaGdVRkE5ZWNNa05TMjVfS1FTZWpqdG9JX2d4eDl5N2U1RGs3T2tydzNVdXdZYjkyWFp6bFROY0RtcFRYdEc1UG1MQkdZcDNxZjdCdw?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1hUQlVzZVFzVjZoRDJnV1gxQngwX3VzV3E5dGFTVThxM3F3eExNMWhJbXMwMWJSRWQ2cHR1LW5EdktFOUhIRTBHTElrblFOMTJJaVZLODlwbjBFQ3QzdzViN296LUFXSC1pN2s1S0kySUNTWDhuTGtwbF96dUFfbm1MT2ZFNVJrWVZ5Y0c0Y3BvMUFtbGRoZUpXVVhEWkEySGYzV0NtWXpzcFZzV2xj?oc=5",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1BhVnQ4Rnh5MnkwbTNFVlYzQU9PVW9vcTNWTzduZ2dMeW1XUzU5SWQwZU1XSGpTV19jWUlpU2JGZklTR3YteTRxRmc3bG85T1VZNTRtMWIxeHZsbVNGU0NrMWFHNG5qUV9SeEszRmx6dk9TTm9Ba2ZaQ1drM20xbUFHRURmb3ZlVy1HSQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDk1elZydzZUSkVWMVdNVUV0QlFLeTYxemFIZkFpNVNISks3ajc4aDd3RDRrSXNDSXJ1SHlxUkRMUjR5ZG9XMWRuaUtDR0txMVB2clFXT3diTGpwYTc5YzNfaHZHLThoMTNXaGxxVzNKa2JMWWZzWjEwWHpreG9NVl9yQ09lUnZ1UWVEQWRERDdCQTBOVmxBZncwRDZlV3hWYzRsVGNyTHVJRUpfc0M1OERYZXE2Z2F3X0FTV0pyWFpWX2NBQ2VyUWRNa0tjWUk2UVHSAdcBQVVfeXFMTVhWN3ZMQXFkSHFnckt5em96T25BRjNtY0RPQm1OT2dSY1JJc2lwNGJObUdBSGk2U1VIRk9sYkx5UXgtWVdncVJCTFRiVXJwcDQ4ekNMMmpEZ3I5aDBqNng0UkFSdEFJV01DNmRiNkFIaE1MWHBwR3ByMkZRaUxTOXYyN0RrLTVGWGdfamJLdjBjTW1iS2FvQlpqdWJpdGJoQlRlMDY5dEVYMFNUbDNVVV9zemZXR2RxTUhRMllnWXVOQl9VSHlJcjBGbWY4cFE0UTI5c00wVms?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU41SVBJNExuRFBmR0NqbThTdnhYS1k5WlVYVi1ZYTI0ODd6VVNHQUhqeGViZTJkaGh0OXlubUctUDRXa0o2TDE1WXdmVjFvMzlYRVVnSmZybk9uR2ZMQnFxVk9idlAzcEZnTlBtTWpfcC1wWms5cE0xbXdHcU5qZDViZklzUlNuQ01wR2JJYllRSjUyVHZhYmx2aGZ0Yi1K?oc=5",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWhHcVF1UlNYcXUxSzNnWUVBVHA4b2xSd0c5UE90Vm1WNTIwN1E1UFRhT3pNY25ZUFZRR1Nrb24wZGdRY0FPNEU0SVlnaTg5OFVxaDJOdlRZU0pXQU1hUFBzU0l1UVA1R1Q3NUx6cV9vQlhjMElTcHdNMG1SMGZteG56bld4ZnhBRERrVmJaMEs2TmphQ29TczQ1ZDByUm5nYzhqRG5kVHTSAa4BQVVfeXFMTU5MWVFWNDZXMjB6eHpnUUdWSGEzN1FuMThJejRhQVJUUTM0ZTBNdUo1cDBTUm1FVXZYTm5VMENlLVZvSWdfZWJFbTk3UUQzM1VTZ3RsMmFrTFJLMENOdTZyLV83ZTZsSnBTN29oazBQVkUzUkM0cUEyMkRpRzNVbS1kVFZUR2xvR09IdzI3ZVVfOEhwYTlPUUhOYWIwSlFBMGdBVmR0NHhJOWN4Smdn?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenVCX0I0VkxJRFF0YmJlX2w4QkNGemgxcDJNQWU4eXJpWHpYbS1fUVB6dzgwcXRPYms0bGNHTFVxbktJeVFRR2JWR3JhdFZraXFEdUQ1eHhROHJxZ0hlOUl6SGR4UUFOSjdySndLeUcxRUJBcm9FOUhEWDhNM01KNjNRV3ZwbzB5ajVBQzE5YUxNMW5weDI1UlRPWTdfeGR3UGxkMUpscDNidTlNSDVYNFlaSjhSaEN2M0ZycU1Tcw?oc=5",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVGphOV9VWUJDc0FBM1J6TnJ0eUlzcHN4SlJvd2xMWTVRVGFpX09PeXNCZ2FGRHdMVzhXTGx3bzRLTTVfdXFwTmZWMmRUa3Ayd2tmWU9qZVN0XzRjQ3ZhaW9fY3JLNkNKel9QMXlQdXJZMm9jZlRuWmRR?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3NtM3hKREowclRnd0JDUjRZcUZDcHRQOHRIc29OZklZMGRYLUxpRUdnWWZFNW9uVEFnbDZFTURjdW5rdEtWQ09nTXhqaFdNWmFtZFlFOG8yUXUyQ2psRjY5eXVoX0sxX21IM3VPTFdSbGo5OWE5UGtTTjZERHUyMzI1djBxdjNscTZCb3V6WXNuc2lUQjdlQlJpTEdSQUxETEE?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXVQUjFtak1tcm84UmdCMzZiRVVQQmJmZ3pmSHpWQnJiVGdYaE5NOWpDYUlBeFRoZWMzZ0ZlZEEzaTRtT05IaDNZeVAzeFNXc095THhFNmxITThPNlJLbFNBZXpra2FGaFN0bXpkeDUzUlYzTnVsNnh5cG5NTGI3TDZxVmVsNzNpTkY4SzRRclRSQ2swX1FFdmk1Q21RZnB4NnpUeGgwaTcySFMwSVVFLXFOejFaM2gtQVg4MGdFQnBwNzVzYXBaLTdn0gHPAUFVX3lxTE93ZWJWZzZvejktRGowelhxaXk1RnNXUWozMFJSbTBZOFNMR3YzS0VtUnYyMGpkbnoxX21MN21Id25wekJiZ2FJeFJZNzREODl6NWdJSzA2X0ktOEI5eENUc3pUSUtaX1pwNXg3MVdUT1NqYk12ZTZ0cUNHbHdsaTlQQkVrck1mcHpMUEFfVU0xVVpTV3NFSmZRTVZyLU8zOHgySVVWTXlqa1Q4MzR6ekhCNXNhNFlRM3QydDdfcWxnd3Y4ZERwNWpvNmtsNUUxRQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWkzMjc2bVB1cUlEcW91NnQtSTFzTTQtVjBSTVE5UWhiVVZrTDdIZlhKRUg2S1hJWmxISDJwVV9EM2kxX19uZFhBYzQwX0VpLWJhRmR1U1dDc1BOa2ZPVW1KUWdZdTdkMzY4TmRtX09wTjA3VzhfYTFGaWdTRFdMMFRyRVlndW1LN1UwWmJ6OHlkNVVleUlLcGZXb0cxVldZdU1UYXE2RmU5SkE?oc=5",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcklXb3dNdlF2V3FVRVFZRDVHMGY3ckxsczFuelZ0Mi1zcDliUTVCQXU2NWZvaEZIOTlwRlhoNkNHdjBkSU4xMG8yNzVNd1g5S2tjdHpULVRmZHJ1allyR3NpRDNVYVc1WV93VXNkaVd2MFVaUzBNeHI5UFZWZ3hPMFFsMzlha1JBNWdMLWtHOVUyd3dwRkVZQjNxREZTWmN5UDhidWxTeDVnWnJLUGs2UjdFbEpNcFVvRFBJcVYwNzA?oc=5",
+  "BOE-A-2026-25990",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVJkR2VmRXpkREstdWs3VjRreGRkblBDMFNSTjFqMmxSVVBoSTV3dHVFRERzTldETjA2cHhublNmaGJTS2tuVWhzMFFOYnU4Sk15ajZNd1piN1VjX2RtaHp2SkVPMU1reGV2MklGLVljUkJIQU1TTlB3SnpIRmtNRU90RzZlQ0p6S0pmN0NQY3d2U0RneTRqZUQyQlphRElXaW1tdTBNUDZVbTFsamk0azJhMGZYNlQ3ZDNhUWxTdGdTRUc3RDRBWW1UNkF2eTQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSU9KSnFtV3ZlOXFtVHplaVhmUThLeVBHTmM4OURXdjRZZ3U4OEFFX2xhNndsOUR2a3pWV0UxYWtwR1JfOThxM000OUk2MFNuT2NiMml1N1g5SWU1WFBpWXBsMERZU1hjZUtwcWVDZ3hOdnI0T05mbEZUSmpCdExCNm9ENUpMY0MwRFNWT0Jfd3RZaW5PcmwyRzE1V1dhNGxUOU9qcDJtUHFhWjE5OFZsRndiZ3JTSGlaYTA4amdsTjI0MGdqcVFaT242bEpMbWlKZjFFbg?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjdoYS1XNTduZTFTMVRpOFhlbDFJS3VOejlES3Y3RktNUWFqdWMzaWJ6ZkwzX0JpOE9qYWl1di1RZjNUMXBnSHNoTC1zN2VCb2RlY1JtVnRKMm9oN3BzenZsVERHalFLem9ZdVphQTRUMHNuaE9zT2Z4Z0Y2aEwtNGhVYy1PSWYt0gGIAUFVX3lxTE9uMUp2LVdicGR0dFhtek84ek1TVTRqUGs1azhiYWZnczk4LWZhaUViUzlEUnZKN3BfUFZhSXRRYk1wUWoxQzlobEI5WEhpQ3JXM1BFLVo1WVZuRl9kMzBibXBrMEVqWkZab2NUbl9LRmk1MHRTUFd2YzRjeV84V3JCVHg4ZGtKQkI?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY05Qb1pyWC1YUTl4dUo4clhsYk9QMklMOThpcjFCd1lmMk53WDExUWlpRTJodWhvcWRlUFdoVVJzMENwLWxobjJuX3ZsZnhaNjRhai1acndjcEtPZ3h1V19qY0c0MzhKUUFKV1NPX0RELXBsQk43REZPcHpzZzhSQl8wakdJUnY5dWpjWVVmMF93c0hoUUxicmh6NVJVVnVla3BpdDREQUV5Y25aSlhnTEFNekxVaWxWOFh6S05Bdw?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGRTc2JtdGtWVWU1STIzTXUxOGpWNmprUG9heFBKLVFjbjk3REVMc3VscG5kRVc2VFVBYjNqT3I5NWMzby1nN3dYcU9US0JvZVNqNmc5TXN6MHhFZ0d1RHMtQ0xPcFBrZ3I4WTM1UEtRWmtHQ2hndjZyN3ptWldRbmZEQWROc3hKSWFvT2FQMTE2NTV4eF92QXdsa0FqdTByOWhKYjZkTFVtOXFKTFhXMzh1NnQxR1doQ2dZTDlTZlU3bTl4Z3RIaXRCRi1KaS1MeEE?oc=5",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFFtWFE0eC1LTlZSaDFJZjdoMU0zaUJPY3JUUDVCdF95NmZ6Qm91OThKNzFxNnFSMy1EX0JYYUJXOGdqX1VvQVpjODJ3bDUtbG1kNzlvcXF5Y0NDcmZoLXdZVVJJWUE3Sm00VXBpYm9qSVowUnJ2YmlrNXJFVTJWWHc4ejJ0b3NjVXR6QmVPQmZ0SGU3RktCT0RlZTZPZHd5ZEliUjlJcWhpX1pz0gGyAUFVX3lxTE9nQXpxcjkxeDV6cXUzeDBXWnRIWjNXdmJ4VnA3X0JIZHpVbXJsemZRektiTlZuVW41dnROWXFKcWhXdWxqZFZPOFBJcmVpbEp1a1JxZDFzUV9JZ29yX3VyeGVPR1VGeUJIcHdSeUVPV09HbkVmX1M4TTNPTW5wZXJZUnJkVkNhYjFiaktBM3Z5U0RJTW04NGRBbmJkMkZHdWF4eGVBZXJXODRqajk5RG1pX2c?oc=5",
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlA1bEpIbEJ4VVZUVW41N01JbE45dmRLOEE2Y0lTbUFiNUxGU3Y0cFdtYVhNLUd6WElCT1NkSS1Gb25JRkRVQlN5S2FOU2FFSHhqUWZGRU0xdlQ3bjJMaURGX3EyUVN0cHZTNEVoRXhCOUp2YXdIclAwVDJYV1FEUENQdTNkMmdidUtjYVpCU3R3dmR5cGh1ZXlKN0FZVlhDTnBIYjgtemxDM1VjSkItb1FnYjRES2JQMHkwMHptc3pfSkFRZS1ycVp0MFU5V29aOFRJ?oc=5",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGJKX2tNLVU1Z1FFX0h1R1BkZ1o2UWROaXZWMDlTVUJpMmdPSFRqbW9FM0ZvdGFsMTdnYm1IcFBHc0RQM0lrTUJlYWVFQnd3Wkg1Vm9EbnhVMnA0RTNUZklmbDRJZmNtbnpMVGZNdEFlQVljRERuRmNEbkt0X0xRX1d2SFNxR0tSWWNlU1VXZ2NzejBKR1M2eWRwWk56bDkwejlHZTQ0TnkzQ0N6Nnc?oc=5",
   "BOE-B-2026-36872",
   "BOE-B-2026-38155",
