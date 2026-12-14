@@ -1,5 +1,25 @@
 [
  {
+  "id": "boe-a-2026-26175",
+  "titol": "Resolución de 10 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios de venta, antes de impuestos, de los gases licuados del petróleo por canalización.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-10",
+  "estat": "Vigent",
+  "subsectors": [
+   "Generació"
+  ],
+  "fonts": [
+   "Petroli"
+  ],
+  "resum": "Publicada al BOE del 14/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26175",
+  "origen": "github",
+  "afegit": "2026-12-14",
+  "revisar": true
+ },
+ {
   "afegit": "2026-12-07",
   "ambit": "Estat",
   "data": "2026-12-07",
@@ -66,6 +86,50 @@
   "titol": "Proposta de circular informativa de petició d'informació als comercialitzadors sobre el mercat minorista d'electricitat i de modificació de la Circular informativa 5/2021 (expedient CIR/DE/004/26)",
   "url": "https://www.cnmc.es/consultas-publicas/energia/circular-informativa-minorista-mercado-gas-natural",
   "id": "cnmc-circ-inf-004-2026"
+ },
+ {
+  "id": "boe-a-2026-26235",
+  "titol": "Resolución de 3 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1393/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-03",
+  "estat": "Vigent",
+  "subsectors": [
+   "Distribució",
+   "Mercat",
+   "Regulador"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 14/12/2026 (Comisión Nacional De Los Mercados Y La Competencia). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26235",
+  "origen": "github",
+  "afegit": "2026-12-14",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26236",
+  "titol": "Resolución de 3 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1395/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-03",
+  "estat": "Vigent",
+  "subsectors": [
+   "Distribució",
+   "Mercat",
+   "Regulador"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 14/12/2026 (Comisión Nacional De Los Mercados Y La Competencia). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26236",
+  "origen": "github",
+  "afegit": "2026-12-14",
+  "revisar": true
  },
  {
   "afegit": "2026-12-07",
