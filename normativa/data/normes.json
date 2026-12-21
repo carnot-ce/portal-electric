@@ -20,6 +20,46 @@
   "revisar": true
  },
  {
+  "id": "boe-a-2026-26342",
+  "titol": "Resolución de 9 de diciembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se publica el Convenio con Plataformas OMIE-MIBGAS, SL, para el desarrollo, implantación y gestión de la plataforma electrónica del sistema de certificados de ahorro energético.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-09",
+  "estat": "Vigent",
+  "subsectors": [
+   "Planificació"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 15/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26342",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26760",
+  "titol": "Resolución de 9 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del proyecto «Parque eólico Xescabarex, de 75 MW de potencia instalada, y su infraestructura de evacuación, ubicado en la provincia de Lugo».",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-09",
+  "estat": "Vigent",
+  "subsectors": [
+   "Generació"
+  ],
+  "fonts": [
+   "Eòlica"
+  ],
+  "resum": "Publicada al BOE del 21/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26760",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
+ },
+ {
   "afegit": "2026-12-07",
   "ambit": "Estat",
   "data": "2026-12-07",
@@ -63,6 +103,87 @@
   "titol": "Informe IPN/CNMC/049/26 sobre el projecte d'ordre que modifica l'Ordre ICT/155/2020 pel que fa als punts de recàrrega elèctrica",
   "url": "https://www.cnmc.es/prensa/ipn-metrologia-recarga-20261204",
   "id": "cnmc-ipn-049-2026"
+ },
+ {
+  "id": "boe-a-2026-26361",
+  "titol": "Resolución de 4 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la estimación de la cuantía de los costes recuperables por el operador del mercado eléctrico relativos a los acoplamientos únicos diario e intradiario del ejercicio 2027.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-04",
+  "estat": "Vigent",
+  "subsectors": [
+   "Mercat"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 15/12/2026 (Comisión Nacional De Los Mercados Y La Competencia). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26361",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26362",
+  "titol": "Resolución de 4 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se establece la retribución del operador del mercado eléctrico correspondiente al ejercicio 2025 relativa a los costes recuperables en relación con los acoplamientos únicos diario e intradiario.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-04",
+  "estat": "Vigent",
+  "subsectors": [
+   "Mercat",
+   "Regulador"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 15/12/2026 (Comisión Nacional De Los Mercados Y La Competencia). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26362",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26758",
+  "titol": "Resolución de 4 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulo de almacenamiento BAT Tagus, y su infraestructura de evacuación, para su hibridación con la planta fotovoltaica existente FV Tagus, en la provincia de Cáceres».",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-04",
+  "estat": "Vigent",
+  "subsectors": [
+   "Emmagatzematge"
+  ],
+  "fonts": [
+   "Solar FV"
+  ],
+  "resum": "Publicada al BOE del 21/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26758",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26759",
+  "titol": "Resolución de 4 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Almacenamiento energético \"ALM Vadux Solar\", de 55 MW de potencia instalada de almacenamiento energético, y almacenamiento \"ALM Julben Solar\", de 61,5 MW de potencia instalada, y su infraestructura de evacuación, en la provincia de Castellón».",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-04",
+  "estat": "Vigent",
+  "subsectors": [
+   "Emmagatzematge"
+  ],
+  "fonts": [
+   "Solar FV"
+  ],
+  "resum": "Publicada al BOE del 21/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26759",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
  },
  {
   "afegit": "2026-12-07",
@@ -129,6 +250,26 @@
   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26236",
   "origen": "github",
   "afegit": "2026-12-14",
+  "revisar": true
+ },
+ {
+  "id": "boe-a-2026-26649",
+  "titol": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de almacenamiento de energía \"BESS El Salt\" y \"BESS Helicón\", y parte de su infraestructura de evacuación, en la provincia de Castellón».",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-12-03",
+  "estat": "Vigent",
+  "subsectors": [
+   "Emmagatzematge"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 19/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26649",
+  "origen": "github",
+  "afegit": "2026-12-21",
   "revisar": true
  },
  {
@@ -458,6 +599,26 @@
   "titol": "Resolució de 27 de novembre de 2026, que aprova el procediment de funcionament de la plataforma electrònica del sistema de certificats d'estalvi energètic (CAE)",
   "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25540.pdf",
   "id": "es-res-cae-plataforma-2026"
+ },
+ {
+  "id": "boe-a-2026-26343",
+  "titol": "Resolución de 27 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se determinan las ventas, suministros y consumos de energía final computables para el cálculo de la obligación de ahorro energético de los sujetos obligados del sistema nacional de obligaciones de eficiencia energética, de acuerdo con la Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia.",
+  "ambit": "Estat",
+  "rang": "Resolució",
+  "data": "2026-11-27",
+  "estat": "Vigent",
+  "subsectors": [
+   "Planificació"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 15/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26343",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
  },
  {
   "afegit": "2026-12-07",
@@ -2970,5 +3131,25 @@
   "titol": "Llei 25/1964, sobre energia nuclear",
   "url": "https://www.boe.es/eli/es/l/1964/04/29/25/con",
   "id": "es-l-25-1964"
+ },
+ {
+  "id": "boe-a-2026-26255",
+  "titol": "Orden TED/1358/2026, de 26 de noviembre, por la que se establecen, en el marco del Sistema Nacional de Obligaciones de Eficiencia Energética y para el año 2027, el objetivo de ahorro energético, la tasa de ahorro energético, el valor de la equivalencia financiera y la aportación mínima al Fondo Nacional de Eficiencia Energética.",
+  "ambit": "Estat",
+  "rang": "Ordre",
+  "data": "1358-11-26",
+  "estat": "Vigent",
+  "subsectors": [
+   "Generació"
+  ],
+  "fonts": [
+   "Totes"
+  ],
+  "resum": "Publicada al BOE del 15/12/2026 (Ministerio Para La Transición Ecológica Y El Reto Demográfico). Fitxa afegida automàticament: pendent de revisar i resumir.",
+  "relacions": "",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26255",
+  "origen": "github",
+  "afegit": "2026-12-21",
+  "revisar": true
  }
 ]
