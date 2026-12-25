@@ -1,6 +1,6 @@
-# ⚡ Portal Elèctric
+# ⚡ Portal energètic
 
-Portal web per seguir el sistema energètic de Catalunya i la vall de l'Ebre. Reuneix quatre panells i té alertes automàtiques amb GitHub Actions.
+Portal web sobre la transició energètica. Reuneix sis apartats, un agent que respon preguntes amb la clau d'OpenAI de cada visitant, i té alertes automàtiques amb GitHub Actions.
 
 | # | Panell | Què hi trobareu |
 |---|---|---|
@@ -8,8 +8,8 @@ Portal web per seguir el sistema energètic de Catalunya i la vall de l'Ebre. Re
 | 2 | **Energia a Catalunya: consum i generació** | La cadena de l'energia, dels recursos al consum final, filtrable per font: energia primària, generació elèctrica, consum final per fonts i sectors, dades en temps real i el bombeig hidràulic dels darrers dies. Explica també l'emmagatzematge i l'aerotèrmia. |
 | 3 | **Mapa energètic** | Xarxa de transport, centrals, projectes renovables i emmagatzematge (bombeig hidràulic i bateries). |
 | 4 | **Hidrogen a Catalunya i l'Ebre** | La tecnologia de l'hidrogen, els projectes, els electrolitzadors, la xarxa, les cavitats, la comparació amb bateries i bombeig, els vectors, el CO₂ i l'acer. |
-
-Cada botó obre el panell en una pestanya nova.
+| 5 | **Geopolítica** | El poder energètic de cada país i la cadena de valor (`economia/geopolitica.html`). |
+| 6 | **Terres rares** | Què són, d'on surten, on s'usen i qui les controla (`economia/terres-rares.html`). |
 
 ---
 
@@ -64,7 +64,7 @@ Els scripts només fan servir la biblioteca estàndard de Python, així que no c
 cd portal-electric
 git init -b main
 git add .
-git commit -m "Portal Elèctric"
+git commit -m "Portal energètic"
 git remote add origin https://github.com/<usuari>/portal-electric.git
 git push -u origin main
 ```
@@ -139,18 +139,14 @@ python scripts/alerta_tematica.py --seccio emmagatzematge
 
 ---
 
-## 🔒 Sobre els enllaços als panells
-
-Els quatre panells són artefactes de claude.ai. Si no es comparteixen, només els pot obrir el seu propietari. Perquè qualsevol persona que visiti el portal els pugui veure, cal compartir cada artefacte des del seu menú **Share**.
-
----
-
 ## 📜 Llicència
 
-© **Adolf M. Iglesias i Estradé**
+<img src="assets/ecour.svg" alt="Ecour, transició energètica" height="48">
+
+© **[Ecour](https://www.instagram.com/ecourtransicio/), transició energètica**
 
 [![CC BY-ND 4.0](https://licensebuttons.net/l/by-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca)
 
-Aquesta obra està subjecta a una llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca). Es pot copiar i distribuir lliurement, sense modificar-la i citant-ne l'autor.
+Aquesta obra està subjecta a una llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca). Es pot copiar i distribuir lliurement, sense modificar-la i citant-ne l'autoria.
 
 Les dades que mostren els panells pertanyen a les seves fonts (BOE, DOUE, DOGC, REE/Redeia, Icaen, Idescat, MITECO, entre d'altres) i se citen a cada panell.

@@ -1,4 +1,4 @@
-/* Portal Elèctric — capa de compatibilitat dels panells per a GitHub Pages.
+/* Portal energètic — capa de compatibilitat dels panells per a GitHub Pages.
    Els panells es van escriure per a claude.ai i fan servir l'objecte `dash`
    (dash.data, dash.draw, dash.calc, dash.onData, dash.colors...).
    Aquest fitxer implementa aquestes funcions llegint fitxers JSON del repositori,

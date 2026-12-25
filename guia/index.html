@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guia · Portal energètic</title>
+<meta name="description" content="Què explica el Portal energètic i com funciona el seu agent.">
+<link rel="icon" href="../assets/portal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../economia/fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--fons:light-dark(#fff,#0b0d14);--tinta:light-dark(#111418,#f2f3f7);--suau:light-dark(#59606c,#a3a8b6);--ratlla:light-dark(#dcdfe5,#2a3040);--sobre:light-dark(#f6f7f9,#141824);--blau:light-dark(#1240e0,#8fa6ff)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:flex;flex-direction:column;background:var(--fons);color:var(--tinta);font:16px/1.5 Inter,system-ui,sans-serif}
+.tira{background:#ffd400;color:#111}header,main,footer{width:100%;max-width:760px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:12px;padding-block:calc(12px + env(safe-area-inset-top)) 12px}
+header img{width:42px;height:42px;margin-left:-4px}header b{font:600 18px/1.2 "Space Grotesk",Inter,sans-serif}header a{margin-left:auto;font-size:14px;color:#111;text-decoration:none}header a:hover{text-decoration:underline}
+main{flex:1;padding-block:36px 56px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:32px;letter-spacing:-.015em}h2{font-size:23px;margin-top:52px}h3{font-size:17px;margin-top:28px}
+p{margin:10px 0 0}main a{color:var(--blau)}
+dl{margin:18px 0 0;border-top:1px solid var(--ratlla)}dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--ratlla)}
+dt{font-weight:600}dt a{text-decoration:none}dt a:hover{text-decoration:underline}dd{margin:0}
+ol,main ul{margin:12px 0 0;padding-left:22px}li{margin-bottom:8px;padding-left:4px}
+:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
+footer{width:calc(100% - 40px);max-width:720px;padding-inline:0;display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;padding-block:20px calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--ratlla);font-size:13px;color:var(--suau)}
+footer img{height:44px;width:auto;display:block}footer p{margin:0}footer a{color:inherit}
+@media(max-width:600px){h1{font-size:28px}dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="tira"><header><img src="../assets/portal.svg" alt=""><b>Guia</b><a href="../">← Portal energètic</a></header></div>
+<main>
+<h1>Com funciona el Portal energètic</h1>
+<p>El portal explica la transició energètica amb dades i fonts: què en diu la llei, d'on surt l'energia de Catalunya, on són les instal·lacions i de quins països i materials depenem.</p>
+
+<h2>Què explica el portal</h2>
+<dl>
+<div><dt><a href="../normativa/">Normativa</a></dt><dd>Normes de la UE, l'Estat i Catalunya. Cerca per paraula i filtra per àmbit, subsector, font, rang o estat. A dalt hi ha el recull de novetats.</dd></div>
+<div><dt><a href="../energia/">Energia</a></dt><dd>D'on ve l'energia i qui la consumeix. Tria una font i un any per seguir-la dels recursos al consum final. Més avall hi ha les sèries mes a mes i el sistema peninsular gairebé en temps real.</dd></div>
+<div><dt><a href="../mapa/">Mapa</a></dt><dd>Xarxa elèctrica, centrals, renovables i emmagatzematge. Activa o amaga capes i amplia fins al municipi.</dd></div>
+<div><dt><a href="../hidrogen/">Hidrogen</a></dt><dd>Com es produeix, es guarda i s'usa, i quins projectes hi ha a Catalunya, l'Aragó, Navarra i La Rioja.</dd></div>
+<div><dt><a href="../economia/geopolitica.html">Geopolítica</a></dt><dd>Quin poder energètic té cada país. Canvia el pes de cada factor i el rànquing es reordena. L'índex és una elaboració pròpia.</dd></div>
+<div><dt><a href="../economia/terres-rares.html">Terres rares</a></dt><dd>Què són els disset elements, com es converteixen en imants, on s'usen i qui els controla. Cada element té una fitxa.</dd></div>
+</dl>
+<h3>Actualització de les dades</h3>
+<p>Les dades del sistema peninsular es revisen cada hora, la normativa cada setmana i els indicadors mensuals dos cops al mes. Hidrogen, geopolítica i terres rares es revisen a mà. Les xifres citen la font a cada apartat.</p>
+
+<h2>Com funciona l'agent</h2>
+<p>L'<a href="../agent/">agent</a> respon preguntes sobre tot el contingut del portal amb un model de llenguatge d'OpenAI.</p>
+<ol>
+<li>Quan entres, llegeix els fitxers actuals del portal.</li>
+<li>Quan preguntes, hi busca els fragments i les dades que calen, i fa els càlculs.</li>
+<li>Respon amb enllaços a les fonts. Sota la resposta pots veure què ha consultat.</li>
+</ol>
+<h3>Per començar</h3>
+<ol>
+<li>Crea una clau d'API a <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAI</a>. Cal un compte amb saldo: la subscripció a ChatGPT no inclou l'ús de l'API.</li>
+<li>Posa un límit de despesa mensual al projecte d'OpenAI on has creat la clau.</li>
+<li>Obre l'<a href="../agent/">agent</a>, enganxa-hi la clau i escriu la pregunta.</li>
+</ol>
+<h3>Preguntes d'exemple</h3>
+<ul>
+<li>Quins MW eòlics i fotovoltaics hi ha autoritzats a cada comarca?</li>
+<li>Com afecta el control xinès de les terres rares els projectes eòlics de Catalunya?</li>
+<li>Quines normes noves afecten l'autoconsum i què canvien?</li>
+</ul>
+<p>Marca «Informe tècnic» si vols una resposta llarga i estructurada. La pots copiar o desar.</p>
+<h3>Clau, cost i privacitat</h3>
+<ul>
+<li>Cadascú fa servir la seva clau i paga el seu consum a OpenAI. Cada resposta indica els tokens gastats.</li>
+<li>La clau només s'envia a OpenAI. Si no marques «Recorda la clau», s'oblida quan tanques la pàgina. Si la marques, es desa xifrada al teu navegador amb una contrasenya teva.</li>
+<li>OpenAI rep les preguntes i els fragments del portal que calen per respondre. No hi escriguis dades personals.</li>
+</ul>
+<h3>Límits</h3>
+<p>L'agent es pot equivocar. Obre els enllaços i comprova les xifres abans de fer-les servir. No llegeix imatges ni PDF, i les respostes sobre normativa no són assessorament jurídic.</p>
+
+<h2>Com es pot citar</h2>
+<p>«Portal energètic. Ecour, transició energètica. CC BY-ND 4.0», amb l'enllaç i la data de consulta. Es pot copiar i distribuir sense modificar-lo. Les dades de tercers mantenen la seva llicència.</p>
+</main>
+<footer><img src="../assets/ecour.svg" alt="Ecour, transició energètica" width="138" height="44"><p>© <a href="https://www.instagram.com/ecourtransicio/" target="_blank" rel="noopener">Ecour</a>, transició energètica · <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank">CC BY-ND 4.0</a></p></footer>
+</body>
+</html>

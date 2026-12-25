@@ -1,4 +1,4 @@
-# Panells del Portal Elèctric a GitHub Pages
+# Panells del Portal energètic a GitHub Pages
 
 Els quatre panells que abans vivien a claude.ai ara són pàgines del repositori i llegeixen les dades de fitxers JSON. GitHub Actions els manté al dia, sense dependre de Claude.
 

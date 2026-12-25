@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="ca"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Z4PNl/z4PZKUMsxni4uRKI17c6A8ElWkIpACfIfPDGU='; style-src 'unsafe-inline'; connect-src https://api.openai.com https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
-<title>Agent del Portal Elèctric</title>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-czXuIHgHT11M7HnsPf4ik2vbqRIGOwS4yUMvO/AES3Q='; style-src 'unsafe-inline'; connect-src https://api.openai.com https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<title>Agent del Portal energètic</title>
 <style>
 :root{color-scheme:light dark;--fons:light-dark(#fff,#0b0d14);--tinta:light-dark(#111,#f2f3f7);--suau:light-dark(#555a66,#a3a8b6);--groc:#ffd400;--blau:light-dark(#1240e0,#8fa6ff);--caixa:light-dark(#f4f6fd,#151a28);--ratlla:light-dark(#d3d9ea,#2c3550);--mal:light-dark(#b3261e,#ff9d94)}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;min-height:100dvh;background:var(--fons);color:var(--tinta);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column}
 header{background:var(--groc);color:#111;padding:calc(12px + env(safe-area-inset-top)) max(16px,4vw) 12px;display:flex;align-items:center;gap:12px}
-header svg{width:36px;height:36px;flex:none}h1{font-size:20px;line-height:1.2;margin:0;letter-spacing:-.01em}
+header svg{width:42px;height:42px;flex:none}header h1{margin-right:auto}header a{margin-left:12px;font-size:14px;color:#111;text-decoration:none}header a:hover{text-decoration:underline}h1{font-size:20px;line-height:1.2;margin:0;letter-spacing:-.01em}
 .col{width:100%;max-width:820px;margin:0 auto;padding:0 16px}
 .porta{max-width:480px;padding-block:40px}.porta h2{margin:0 0 8px;font-size:24px;line-height:1.2}
 label{display:block;font-weight:600;margin:18px 0 6px}
@@ -17,7 +17,7 @@ input:not([type=checkbox]),textarea{width:100%;font:inherit;font-size:16px;color
 button{font:inherit;font-weight:600;border:1px solid var(--ratlla);border-radius:8px;padding:9px 14px;min-height:42px;background:var(--caixa);color:inherit;cursor:pointer}
 button.fort{background:#111;color:#fff;border-color:#111}@media(prefers-color-scheme:dark){button.fort{background:var(--groc);color:#111;border-color:var(--groc)}}
 button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid var(--blau);outline-offset:2px}
-.nota,.peu,#estat,summary{color:var(--suau);font-size:14px}.err{color:var(--mal)!important}a{color:var(--blau)}
+.tria{display:flex;align-items:center;gap:10px;font-weight:400}.tria input{width:20px;height:20px}.nota,.peu,#estat,summary{color:var(--suau);font-size:14px}.err{color:var(--mal)!important}a{color:var(--blau)}
 #xat{flex:1;display:flex;flex-direction:column}
 .barra{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-block:12px;border-bottom:1px solid var(--ratlla)}.barra #estat{flex:1 1 220px}.barra button,.peu button{min-height:36px;padding:5px 11px;font-size:14px}
 .barra details{flex-basis:100%}.barra details ul{margin:8px 0;padding-left:20px}.barra details p{font-size:14px;overflow-wrap:anywhere}#model{max-width:280px}
@@ -31,16 +31,20 @@ pre{overflow-x:auto;background:var(--caixa);padding:12px;border-radius:8px}code{
 #f-xat{position:sticky;bottom:0;background:var(--fons);border-top:1px solid var(--ratlla);padding-block:12px calc(12px + env(safe-area-inset-bottom))}
 #f-xat textarea{resize:vertical;min-height:52px;max-height:40vh;display:block}.accions{display:flex;align-items:center;gap:10px;margin-top:8px}.accions label{margin:0;font-weight:400;display:flex;align-items:center;gap:8px;flex:1;min-height:42px}.accions input{width:20px;height:20px}
 </style></head><body>
-<header><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="#111"/><path d="M56 24 36 54h13l-5 24 22-34H52Z" fill="#ffd400"/></svg><h1>Agent del Portal Elèctric</h1></header>
+<header><svg aria-hidden="true" viewBox="0 0 100 100"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="#111"/><polygon points="50,14 81,32 81,68 50,86 19,68 19,32" fill="none" stroke="#ffd400" stroke-width="2" stroke-dasharray="4 5"/><circle cx="50" cy="14" r="5" fill="#ffd400"/><circle cx="81" cy="68" r="5" fill="#ffd400"/><circle cx="19" cy="68" r="5" fill="#ffd400"/><path d="M56 24 L36 54 H49 L44 78 L66 44 H52 Z" fill="#ffd400"/></svg><h1>Agent</h1><a href="../guia/">Guia</a><a href="../">← Portal energètic</a></header>
 
 <section id="alta" class="col porta" hidden>
-  <h2>Prepara aquest dispositiu</h2>
-  <p>Només cal fer-ho un cop. La clau es desa xifrada en aquest navegador i no s'envia mai al repositori.</p>
+  <h2>Entra amb la teva clau d'OpenAI</h2>
+  <p>Cadascú fa servir la seva clau i paga el seu consum. La clau només viatja d'aquest navegador a OpenAI.</p>
   <form id="f-alta">
     <label for="clau">Clau d'API d'OpenAI</label><input id="clau" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" required>
-    <label for="nova">Contrasenya nova (12 caràcters o més)</label><input id="nova" type="password" autocomplete="new-password" required>
-    <label for="nova2">Repeteix la contrasenya</label><input id="nova2" type="password" autocomplete="new-password" required>
-    <p id="alta-err" class="err" role="alert"></p><button class="fort">Desa la clau i entra</button>
+    <p class="nota">Se'n crea una a <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAI</a>. Posa-hi un límit de despesa. La subscripció a ChatGPT no inclou l'ús de l'API.</p>
+    <label class="tria"><input id="recorda" type="checkbox"> Recorda la clau en aquest dispositiu</label>
+    <div id="contrasenyes" hidden><p class="nota">Es desa xifrada amb una contrasenya teva. No ho facis en un ordinador compartit.</p>
+    <label for="nova">Contrasenya nova (12 caràcters o més)</label><input id="nova" type="password" autocomplete="new-password">
+    <label for="nova2">Repeteix la contrasenya</label><input id="nova2" type="password" autocomplete="new-password">
+    </div>
+    <p id="alta-err" class="err" role="alert"></p><button class="fort">Entra</button>
   </form>
 </section>
 
@@ -56,7 +60,8 @@ pre{overflow-x:auto;background:var(--caixa);padding:12px;border-radius:8px}code{
     <button id="rellegeix" type="button">Torna a llegir</button><button id="nova-conversa" type="button">Conversa nova</button><button id="tanca" type="button">Tanca</button>
     <details><summary>Què ha llegit i configuració</summary><div id="fitxers"></div>
       <label for="model">Model d'OpenAI</label><input id="model" list="models" autocomplete="off" spellcheck="false"><datalist id="models"><option value="gpt-6.2-sol"><option value="gpt-6.1-terra"><option value="gpt-6-luna"></datalist>
-      <p class="nota">gpt-6.2-sol és l'opció equilibrada. gpt-6-luna és molt més econòmic i menys precís.</p></details></div>
+      <p class="nota">gpt-6.2-sol és l'opció equilibrada. gpt-6-luna és molt més econòmic i menys precís.</p>
+      <p><button id="oblida-ara" type="button">Esborra la clau i surt</button></p></details></div>
   <div id="exemples">
     <button type="button" data-ex>Quins MW eòlics i fotovoltaics hi ha autoritzats a cada comarca?</button>
     <button type="button" data-ex>Com afecta el control xinès de les terres rares els projectes eòlics de Catalunya?</button>
@@ -67,7 +72,7 @@ pre{overflow-x:auto;background:var(--caixa);padding:12px;border-radius:8px}code{
     <div class="accions"><label><input id="informe" type="checkbox"> Informe tècnic</label><button id="atura" type="button" hidden>Atura</button><button id="envia" class="fort" disabled>Envia</button></div></form>
 </main>
 <script>"use strict";
-// Agent del Portal Elèctric. Tot s'executa al navegador: llegeix el repositori públic i parla amb l'API d'OpenAI.
+// Agent del Portal energètic. Tot s'executa al navegador: llegeix el repositori públic i parla amb l'API d'OpenAI.
 const REPO = "carnot-ce/portal-electric";
 const WEB = `https://${REPO.split("/")[0]}.github.io/${REPO.split("/")[1]}/`;
 const API = "https://api.openai.com/v1/responses";
@@ -75,6 +80,7 @@ const MODEL = "gpt-6.2-sol";
 const CALAIX = "agent-portal-clau", CALAIX_ARBRE = "agent-portal-arbre", CALAIX_MODEL = "agent-portal-model";
 const TEXT = /\.(html?|md|txt|json|geojson|csv|tsv|xml|svg|js|py|ya?ml|sh)$/i;
 const MIDA_MAX = 6e6, TROS = 1300, SORTIDA_MAX = 14000, VOLTES = 14;
+const ARBRE_BASE = "18436\t.DS_Store\n66\t.gitattributes\n1531\t.github/workflows/dades-mensuals.yml\n739\t.github/workflows/dades-temps-real.yml\n847\t.github/workflows/normativa-fitxes.yml\n10\t.gitignore\n770\tLICENSE.md\n2965\tPANELLS.md\n7850\tREADME.md\n46943\tagent/index.html\n279706\tassets/d3.min.js\n4294\tassets/dash.css\n8207\tassets/dash.js\n19407\tassets/ecour.svg\n990\tassets/peu.js\n461\tassets/portal.svg\n7545\tdades/_fonts.json\n4044\tdades/actualitzacio.json\n41488\tdades/centrals.json\n44994\tdades/comarques_geo.json\n3978\tdades/electricitat.json\n3100\tdades/emm_diari.json\n2439\tdades/emm_xifres.json\n12095\tdades/emmagatzematge.json\n6444\tdades/final_font.json\n59915\tdades/final_matrix.json\n4088\tdades/final_sector.json\n9325\tdades/gen_diaria.json\n582\tdades/infra_linies.json\n2898\tdades/infra_punts.json\n23108\tdades/linies_transport.json\n111952\tdades/mensual.json\n249\tdades/mix2025.json\n262843\tdades/municipis.json\n7544\tdades/primaria.json\n127807\tdades/renovables.json\n16365\tdades/subestacions.json\n1974\tdades/temps_real.json\n860\tdades/xarxa.json\n1531\tdata/.github/workflows/dades-mensuals.yml\n739\tdata/.github/workflows/dades-temps-real.yml\n847\tdata/.github/workflows/normativa-fitxes.yml\n2964\tdata/PANELLS.md\n279706\tdata/assets/d3.min.js\n4293\tdata/assets/dash.css\n8206\tdata/assets/dash.js\n990\tdata/assets/peu.js\n7545\tdata/dades/_fonts.json\n4041\tdata/dades/actualitzacio.json\n41488\tdata/dades/centrals.json\n44994\tdata/dades/comarques_geo.json\n3978\tdata/dades/electricitat.json\n2938\tdata/dades/emm_diari.json\n2439\tdata/dades/emm_xifres.json\n12095\tdata/dades/emmagatzematge.json\n6444\tdata/dades/final_font.json\n59915\tdata/dades/final_matrix.json\n4088\tdata/dades/final_sector.json\n9174\tdata/dades/gen_diaria.json\n582\tdata/dades/infra_linies.json\n2898\tdata/dades/infra_punts.json\n23108\tdata/dades/linies_transport.json\n111952\tdata/dades/mensual.json\n249\tdata/dades/mix2025.json\n262843\tdata/dades/municipis.json\n7544\tdata/dades/primaria.json\n127809\tdata/dades/renovables.json\n16365\tdata/dades/subestacions.json\n2085\tdata/dades/temps_real.json\n860\tdata/dades/xarxa.json\n134215\tdata/emmagatzematge.json\n5950\tdata/energia.json\n166400\tdata/energia/index.html\n115344\tdata/hidrogen.json\n5068\tdata/hidrogen/dades/_fonts.json\n2052\tdata/hidrogen/dades/acer.json\n8027\tdata/hidrogen/dades/base.json\n1402\tdata/hidrogen/dades/cavitats.json\n4969\tdata/hidrogen/dades/ccu.json\n2566\tdata/hidrogen/dades/durades.json\n4087\tdata/hidrogen/dades/electrolitzadors.json\n2142\tdata/hidrogen/dades/infraestructura.json\n2396\tdata/hidrogen/dades/nuclear.json\n8836\tdata/hidrogen/dades/projectes.json\n1564\tdata/hidrogen/dades/referencies.json\n1745\tdata/hidrogen/dades/skids.json\n1251\tdata/hidrogen/dades/subhastes.json\n1425\tdata/hidrogen/dades/tecnologies.json\n9337\tdata/hidrogen/dades/vectors.json\n102019\tdata/hidrogen/index.html\n10731\tdata/index.html\n79089\tdata/mapa/index.html\n59674\tdata/normativa.json\n1644\tdata/normativa/data/alarmes.json\n96625\tdata/normativa/data/normes.json\n28608\tdata/normativa/index.html\n17984\tdata/scripts/actualitza_energia.py\n11240\tdata/scripts/actualitza_normativa.py\n670\tdata/scripts/desa_canvis.sh\n16863\teconomia/LICENSE\n1697\teconomia/README.md\n8880\teconomia/fonts/LLICENCIA.txt\n1454\teconomia/fonts/fonts.css\n23664\teconomia/fonts/inter-latin-400-normal.woff2\n24452\teconomia/fonts/inter-latin-600-normal.woff2\n35000\teconomia/fonts/inter-latin-ext-400-normal.woff2\n36260\teconomia/fonts/inter-latin-ext-600-normal.woff2\n13284\teconomia/fonts/space-grotesk-latin-600-normal.woff2\n12288\teconomia/fonts/space-grotesk-latin-ext-600-normal.woff2\n158452\teconomia/geopolitica.html\n245\teconomia/index.html\n8439\teconomia/logos/logo-geopolitica.svg\n8523\teconomia/logos/logo-portal.svg\n8516\teconomia/logos/logo-terres-rares.svg\n159700\teconomia/terres-rares.html\n166663\tenergia/index.html\n6892\tguia/index.html\n5068\thidrogen/dades/_fonts.json\n2052\thidrogen/dades/acer.json\n8027\thidrogen/dades/base.json\n1402\thidrogen/dades/cavitats.json\n4969\thidrogen/dades/ccu.json\n2566\thidrogen/dades/durades.json\n4087\thidrogen/dades/electrolitzadors.json\n2142\thidrogen/dades/infraestructura.json\n2396\thidrogen/dades/nuclear.json\n8836\thidrogen/dades/projectes.json\n1564\thidrogen/dades/referencies.json\n1745\thidrogen/dades/skids.json\n1251\thidrogen/dades/subhastes.json\n1425\thidrogen/dades/tecnologies.json\n9337\thidrogen/dades/vectors.json\n102282\thidrogen/index.html\n8230\tindex.html\n79352\tmapa/index.html\n3733\tnormativa/data/alarmes.json\n110929\tnormativa/data/normes.json\n28871\tnormativa/index.html\n18565\tscripts/actualitza_energia.py\n11240\tscripts/actualitza_normativa.py\n670\tscripts/desa_canvis.sh"; // Llista de fitxers del dia que es va fer la pàgina, per si GitHub no la dona.
 const $ = id => document.getElementById(id);
 
 /* ---------- Clau xifrada ---------- */
@@ -116,9 +122,8 @@ async function arbre() {
     return l;
   } catch (e) {
     const antic = localStorage.getItem(CALAIX_ARBRE);
-    if (!antic) throw new Error("No s'ha pogut llegir la llista de fitxers del repositori (" + e.message + "). Torna-ho a provar d'aquí a una hora.");
-    errors.push("GitHub no ha donat la llista actual de fitxers. Es fa servir l'última desada: hi poden faltar fitxers nous.");
-    return JSON.parse(antic);
+    errors.push("GitHub no ha donat la llista actual de fitxers. Es fa servir l'última desada: hi poden faltar fitxers nous. Torna-ho a provar d'aquí a una hora.");
+    return antic ? JSON.parse(antic) : ARBRE_BASE.split("\n").map(l => { const [mida, ruta] = l.split("\t"); return { ruta, mida: +mida }; });
   }
 }
 // Una carpeta que repeteix 10 fitxers o més de l'arrel és una còpia de tot el web: se'n descarten els repetits.
@@ -330,7 +335,7 @@ function instruccions(informe) {
   const carpetes = {};
   fitxers.forEach(o => { const c = o.ruta.includes("/") ? o.ruta.split("/")[0] + "/" : "(arrel)"; (carpetes[c] ||= []).push(o); });
   const cat = Object.entries(carpetes).map(([c, l]) => `- ${c} ${l.length} fitxers${l.find(o => /index\.html$/.test(o.ruta))?.titol ? ": «" + l.find(o => /index\.html$/.test(o.ruta)).titol + "»" : ""}`).join("\n");
-  return `Ets l'agent del Portal Elèctric, el projecte de divulgació sobre la transició energètica d'Ecour. Respons en català, tret que et parlin en una altra llengua.
+  return `Ets l'agent del Portal energètic, el projecte de divulgació sobre la transició energètica d'Ecour. Respons en català, tret que et parlin en una altra llengua.
 Avui és ${new Date().toLocaleDateString("ca-ES", { day: "numeric", month: "long", year: "numeric" })}. El repositori s'ha llegit a les ${llegitA.toLocaleTimeString("ca-ES", { hour: "2-digit", minute: "2-digit" })}.
 
 CONTINGUT ACTUAL (creix amb el temps; llista_fitxers en dona el detall):
@@ -468,11 +473,14 @@ function bombolla(classe, ...c) { const b = el("article", { className: classe },
 $("f-alta").addEventListener("submit", async e => {
   e.preventDefault(); const k = $("clau").value.trim(), p = $("nova").value, err = $("alta-err"); err.textContent = "";
   if (!/^sk-\S{20,}$/.test(k)) { err.textContent = "Aquesta clau no sembla d'OpenAI: han de començar per «sk-»."; return; }
+  if (!$("recorda").checked) { e.target.reset(); entra(k); return; }
   if (p.length < 12) { err.textContent = "La contrasenya ha de tenir 12 caràcters o més."; return; }
   if (p !== $("nova2").value) { err.textContent = "Les dues contrasenyes no coincideixen."; return; }
-  try { await desaClau(k, p); } catch { err.textContent = "Aquest navegador no deixa desar la clau. No facis servir el mode privat."; return; }
-  e.target.reset(); entra(k);
+  try { await desaClau(k, p); } catch { err.textContent = "Aquest navegador no deixa desar la clau. Desmarca «Recorda la clau» per entrar només ara."; return; }
+  e.target.reset(); $("contrasenyes").hidden = true; entra(k);
 });
+$("recorda").addEventListener("change", () => { const r = $("recorda").checked; $("contrasenyes").hidden = !r; $("nova").required = $("nova2").required = r; });
+$("oblida-ara").addEventListener("click", () => { localStorage.removeItem(CALAIX); location.reload(); });
 $("f-pany").addEventListener("submit", async e => {
   e.preventDefault(); const b = e.submitter || e.target.querySelector("button"); b.disabled = true; $("pany-err").textContent = "";
   try { const k = await obreClau($("contrasenya").value); e.target.reset(); entra(k); } catch { $("pany-err").textContent = "La contrasenya no és correcta."; }

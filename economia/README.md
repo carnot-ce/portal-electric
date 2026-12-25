@@ -4,7 +4,7 @@ Web estàtic en català. No cal compilar res: GitHub Pages serveix els fitxers t
 
 | Fitxer | Què és |
 |---|---|
-| `index.html` | Portal, amb l'entrada als dos documents |
+| `index.html` | Porta a la portada del Portal energètic |
 | `geopolitica.html` | La nova geopolítica de la transició energètica |
 | `terres-rares.html` | Terres rares: què són, d'on surten i qui les controla |
 | `logos/` | Logos en SVG |
@@ -24,7 +24,7 @@ Dades consultades fins al 24 de desembre de 2026. Cada document té un apartat d
 
 ## Autoria i llicència
 
-© Adolf M. Iglesias i Estradé. Obra subjecta a la llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca). El text legal és a `LICENSE`.
+© [Ecour](https://www.instagram.com/ecourtransicio/), transició energètica. Obra subjecta a la llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca). El text legal és a `LICENSE`.
 
 ## Materials de tercers
 
