@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guia · Portal energètic</title>
-<meta name="description" content="Què explica el Portal energètic i com funciona el seu agent.">
+<meta name="description" content="Guia detallada de les sis pàgines del Portal energètic i del seu agent.">
 <link rel="icon" href="../assets/portal.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../economia/fonts/fonts.css">
 <style>
@@ -18,34 +18,260 @@ main{flex:1;padding-block:36px 56px}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
 h1{font-size:32px;letter-spacing:-.015em}h2{font-size:23px;margin-top:52px}h3{font-size:17px;margin-top:28px}
 p{margin:10px 0 0}main a{color:var(--blau)}
-dl{margin:18px 0 0;border-top:1px solid var(--ratlla)}dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--ratlla)}
+dl{margin:18px 0 0;border-top:1px solid var(--ratlla)}dl div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--ratlla)}
 dt{font-weight:600}dt a{text-decoration:none}dt a:hover{text-decoration:underline}dd{margin:0}
 ol,main ul{margin:12px 0 0;padding-left:22px}li{margin-bottom:8px;padding-left:4px}
 :focus-visible{outline:2px solid var(--blau);outline-offset:2px}
 footer{width:calc(100% - 40px);max-width:720px;padding-inline:0;display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;padding-block:20px calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--ratlla);font-size:13px;color:var(--suau)}
 footer img{height:44px;width:auto;display:block}footer p{margin:0}footer a{color:inherit}
-@media(max-width:600px){h1{font-size:28px}dl div{grid-template-columns:minmax(0,1fr)}}
+html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section{padding-top:52px}section>h2{margin-top:0;padding-top:20px;border-top:4px solid #ffd400}section b{font-weight:600}
+.index{margin-top:24px;padding:16px 20px;background:var(--sobre)}.index ol{margin:0;columns:3;column-gap:24px}.index li{margin:0;padding:5px 0 5px 2px;break-inside:avoid}
+.amunt{margin-top:40px}
+@media(max-width:600px){.index ol{columns:2}h1{font-size:28px}dl div{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <div class="tira"><header><img src="../assets/portal.svg" alt=""><b>Guia</b><a href="../">← Portal energètic</a></header></div>
 <main>
-<h1>Com funciona el Portal energètic</h1>
-<p>El portal explica la transició energètica amb dades i fonts: què en diu la llei, d'on surt l'energia de Catalunya, on són les instal·lacions i de quins països i materials depenem.</p>
+<h1>Guia del Portal energètic</h1>
+<p>El portal explica la transició energètica amb dades i fonts: què en diu la llei, d'on surt l'energia de Catalunya, on són les instal·lacions i de quins països i materials depenem. Aquesta guia descriu cada pàgina i el funcionament de l'agent.</p>
 
-<h2>Què explica el portal</h2>
+<nav class="index" aria-label="Índex de la guia"><ol>
+<li><a href="#normativa">Normativa</a></li><li><a href="#energia">Energia</a></li><li><a href="#mapa">Mapa</a></li><li><a href="#hidrogen">Hidrogen</a></li><li><a href="#geopolitica">Geopolítica</a></li><li><a href="#terres-rares">Terres rares</a></li><li><a href="#agent">Agent</a></li><li><a href="#unitats">Unitats i termes</a></li><li><a href="#citar">Com es pot citar</a></li></ol></nav>
+
+<section id="inici">
+<h2>Per on començar</h2>
 <dl>
-<div><dt><a href="../normativa/">Normativa</a></dt><dd>Normes de la UE, l'Estat i Catalunya. Cerca per paraula i filtra per àmbit, subsector, font, rang o estat. A dalt hi ha el recull de novetats.</dd></div>
-<div><dt><a href="../energia/">Energia</a></dt><dd>D'on ve l'energia i qui la consumeix. Tria una font i un any per seguir-la dels recursos al consum final. Més avall hi ha les sèries mes a mes i el sistema peninsular gairebé en temps real.</dd></div>
-<div><dt><a href="../mapa/">Mapa</a></dt><dd>Xarxa elèctrica, centrals, renovables i emmagatzematge. Activa o amaga capes i amplia fins al municipi.</dd></div>
-<div><dt><a href="../hidrogen/">Hidrogen</a></dt><dd>Com es produeix, es guarda i s'usa, i quins projectes hi ha a Catalunya, l'Aragó, Navarra i La Rioja.</dd></div>
-<div><dt><a href="../economia/geopolitica.html">Geopolítica</a></dt><dd>Quin poder energètic té cada país. Canvia el pes de cada factor i el rànquing es reordena. L'índex és una elaboració pròpia.</dd></div>
-<div><dt><a href="../economia/terres-rares.html">Terres rares</a></dt><dd>Què són els disset elements, com es converteixen en imants, on s'usen i qui els controla. Cada element té una fitxa.</dd></div>
+<div><dt>Vull una visió general</dt><dd>Comença per <a href="../energia/#relat">la cadena de l'energia</a> i continua amb el <a href="../mapa/">mapa</a>.</dd></div>
+<div><dt>Busco el meu municipi</dt><dd>Obre el <a href="../mapa/">mapa</a> i tria'l al desplegable. A sota surten les centrals i els projectes.</dd></div>
+<div><dt>Necessito una norma</dt><dd>Escriu el número o el tema al cercador de <a href="../normativa/">Normativa</a>.</dd></div>
+<div><dt>Preparo una classe</dt><dd>Les quatre etapes de la <a href="../hidrogen/#tecnologia">tecnologia de l'hidrogen</a>, <a href="../economia/terres-rares.html#fabricacio">de la roca a l'imant</a> i els pesos del <a href="../economia/geopolitica.html#ranquing">rànquing geopolític</a> es presten a treballar a l'aula.</dd></div>
+<div><dt>Tinc una pregunta concreta</dt><dd>Fes-la a l'<a href="../agent/">agent</a>, que busca a totes les pàgines alhora.</dd></div>
 </dl>
-<h3>Actualització de les dades</h3>
-<p>Les dades del sistema peninsular es revisen cada hora, la normativa cada setmana i els indicadors mensuals dos cops al mes. Hidrogen, geopolítica i terres rares es revisen a mà. Les xifres citen la font a cada apartat.</p>
+<p>Totes les pàgines tenen a dalt un enllaç per tornar a la portada, i s'adapten al mòbil i al mode fosc.</p>
+</section>
 
-<h2>Com funciona l'agent</h2>
+<section id="normativa">
+<h2>1. Normativa</h2>
+<p>És un observatori de les normes que regulen l'electricitat i l'energia: generació, transport, distribució, comercialització, autoconsum, comunitats energètiques, nuclear, renovables, gas i hidrogen. Aplega normes de la UE, l'Estat i Catalunya, també les que encara es tramiten.</p>
+<p><a href="../normativa/">Obre Normativa</a></p>
+<h3>Què hi ha</h3>
+<dl>
+<div><dt><a href="../normativa/#alarmTitle">Recull de novetats</a></dt><dd>El resum de l'última revisió i la llista de normes noves. Clica'n una per anar a la fitxa.</dd></div>
+<div><dt><a href="../normativa/#q">Cercador i filtres</a></dt><dd>El quadre de cerca, els botons d'àmbit i quatre desplegables. Queden visibles mentre baixes per la llista.</dd></div>
+<div><dt><a href="../normativa/#list">Llista de normes</a></dt><dd>Una fitxa per norma, de la més recent a la més antiga.</dd></div>
+<div><dt><a href="../normativa/#srcT">Fonts consultades</a></dt><dd>Enllaços als portals oficials de la UE, l'Estat i Catalunya.</dd></div>
+</dl>
+<h3>Com es fa servir</h3>
+<ul>
+<li><b>Cerca</b> per tema, número o nom: «autoconsum», «PO 7.4», «2019/944» o «Almaraz». La cerca mira el títol, el resum, les relacions i les etiquetes.</li>
+<li><b>Tria l'àmbit</b> amb els botons UE, Estat i Catalunya. En pots marcar més d'un.</li>
+<li><b>Filtra</b> per subsector (generació, mercat, autoconsum…), font d'energia, rang (llei, reial decret, directiva…) i estat. El número del costat indica quantes normes hi ha de cada opció.</li>
+<li><b>Combina filtres:</b> una norma ha de complir-los tots per sortir a la llista. Si marques dues opcions d'un mateix desplegable, n'hi ha prou amb una. «Neteja els filtres» torna a mostrar-ho tot.</li>
+<li><b>Segueix les relacions:</b> cada fitxa enllaça les normes que esmenta i, a «Hi fan referència», les que l'esmenten. El botó «Torna a…» et retorna a la fitxa anterior.</li>
+<li><b>Obre «Text oficial»</b> per llegir la norma sencera a la seva font.</li>
+</ul>
+<h3>Com s'ha de llegir</h3>
+<ul>
+<li><b>Vigent:</b> s'aplica tal com es va publicar. <b>Modificada:</b> una altra norma n'ha canviat parts. <b>Derogada</b> o <b>Substituïda:</b> ja no s'aplica.</li>
+<li><b>En tramitació</b> i <b>En revisió:</b> el text encara pot canviar.</li>
+<li><b>Nova:</b> la fitxa s'ha afegit fa poc i encara s'ha de revisar. Les que afegeix la tasca automàtica poden tenir el títol en castellà i no tenir resum.</li>
+<li>Si filtres per una font d'energia, també surten les normes marcades «Totes», perquè afecten qualsevol font.</li>
+<li>Els resums orienten, però no són assessorament jurídic. Per a qualsevol decisió, consulta el text consolidat oficial.</li>
+</ul>
+<h3>Fonts i actualització</h3>
+<p>Una tasca automàtica revisa el BOE cada dilluns i hi afegeix les disposicions d'energia. Les normes de la UE i de Catalunya i els resums es revisen a part. El BOE, l'EUR-Lex i el Portal Jurídic de Catalunya són les fonts de referència.</p>
+</section>
+
+<section id="energia">
+<h2>2. Energia</h2>
+<p>Explica d'on ve l'energia que fa servir Catalunya, com es transforma i qui la consumeix. Comença amb un diagrama de tota la cadena i continua amb les gràfiques de cada etapa.</p>
+<p><a href="../energia/">Obre Energia</a></p>
+<h3>Què hi ha</h3>
+<dl>
+<div><dt><a href="../energia/#relat">La cadena de l'energia</a></dt><dd>El diagrama dels recursos al consum final. L'amplada de cada franja és proporcional a l'energia que hi passa.</dd></div>
+<div><dt><a href="../energia/#primaria">Energia primària per fonts</a></dt><dd>Tota l'energia que entra al sistema, des del 1990, incloses les pèrdues de les centrals.</dd></div>
+<div><dt><a href="../energia/#electricitat">Generació elèctrica</a></dt><dd>Producció per tecnologia des del 2010 i estructura del 2025, que inclou l'autoconsum.</dd></div>
+<div><dt><a href="../energia/#fonts">Consum final per fonts</a></dt><dd>L'energia que arriba a llars, empreses i vehicles, segons si és petroli, electricitat, gas o renovables.</dd></div>
+<div><dt><a href="../energia/#sectors">Consum final per sectors</a></dt><dd>El mateix consum repartit entre transport, indústria, domèstic, serveis i primari.</dd></div>
+<div><dt><a href="../energia/#any">Un any en detall</a></dt><dd>Quines fonts fa servir cada sector l'any que triïs.</dd></div>
+<div><dt><a href="../energia/#mensual">Catalunya mes a mes</a></dt><dd>Electricitat, gas natural i carburants des del 2005, fins al darrer mes publicat.</dd></div>
+<div><dt><a href="../energia/#temps-real">Sistema peninsular</a></dt><dd>Demanda de les darreres 24 hores, generació diària per tecnologia i bombeig hidràulic.</dd></div>
+<div><dt><a href="../energia/#indicadors">Indicadors clau</a></dt><dd>Les xifres principals de consum, energia primària, demanda i pes de la nuclear.</dd></div>
+<div><dt><a href="../energia/#actualitzacio">Actualització de les dades</a></dt><dd>Període, freqüència i darrera revisió de cada font.</dd></div>
+</dl>
+<h3>Com es fa servir</h3>
+<ul>
+<li><b>Comença pel diagrama:</b> tria una font i un any, i la seguiràs per tota la cadena. A sota hi ha una fitxa que explica d'on ve, com es transforma i què es perd. Clica una etapa per anar a la seva gràfica.</li>
+<li><b>Obre i tanca</b> cada apartat clicant-ne el títol.</li>
+<li><b>Canvia la unitat</b> entre ktep i % del total: la primera mostra la quantitat; la segona, el pes de cada font.</li>
+<li><b>Canvia el gràfic:</b> «Apilat» o «Barres apilades» deixa veure el total, i «Línies» permet comparar l'evolució de cada font.</li>
+<li><b>Amaga o mostra</b> fonts i sectors amb els botons de la llegenda. «Tots» i «Cap» els marquen o desmarquen de cop.</li>
+<li><b>Clica la gràfica</b> per fixar el detall d'un any, un mes o un dia.</li>
+<li><b>A les sèries mensuals,</b> tria l'indicador, si el vols per mesos o per anys, i el període.</li>
+</ul>
+<h3>Com s'ha de llegir</h3>
+<ul>
+<li><b>Primària i final no són el mateix.</b> La primària és tota la que entra al sistema; la final, la que arriba als usuaris. La diferència són sobretot pèrdues de les centrals, consum propi de refineries i centrals, i pèrdues de les xarxes.</li>
+<li><b>La nuclear</b> pesa més en la primària, perquè s'hi compta la calor del reactor i no l'electricitat que en surt.</li>
+<li><b>La part ratllada del diagrama</b> és una estimació: reparteix l'electricitat segons el pes de cada font en la generació d'aquell any.</li>
+<li><b>El transport</b> no inclou l'aviació ni la navegació internacionals.</li>
+<li><b>El temps real és de tota la península,</b> no de Catalunya: Red Eléctrica no publica aquesta sèrie oberta per a Catalunya.</li>
+<li><b>El bombeig</b> surt gairebé sempre amb saldo negatiu, perquè gasta més electricitat de la que torna.</li>
+</ul>
+<h3>Fonts i actualització</h3>
+<p>Els balanços anuals i els indicadors mensuals són de l'ICAEN, en part a través de l'Idescat; el mix del 2025 i les dades diàries, de Red Eléctrica. Les dades peninsulars es revisen cada hora i la resta, dos cops al mes. Que una font es revisi no vol dir que canviï: els balanços anuals surten amb més d'un any de retard.</p>
+</section>
+
+<section id="mapa">
+<h2>3. Mapa</h2>
+<p>Situa sobre el territori la xarxa elèctrica de 400 i 220 kV, les subestacions, les centrals, els projectes eòlics i fotovoltaics i l'emmagatzematge. Serveix per veure què hi ha, o què s'hi vol fer, en una comarca o un municipi.</p>
+<p><a href="../mapa/">Obre Mapa</a></p>
+<h3>Què hi ha</h3>
+<dl>
+<div><dt><a href="../mapa/#mapa">Mapa i capes</a></dt><dd>El mapa interactiu i els cinc grups de filtres.</dd></div>
+<div><dt><a href="../mapa/#resum-centrals">Potència de les centrals</a></dt><dd>La potència de les centrals de la zona que has triat.</dd></div>
+<div><dt><a href="../mapa/#resum-projectes">Projectes de la selecció</a></dt><dd>El resum dels projectes eòlics i fotovoltaics de la zona.</dd></div>
+<div><dt><a href="../mapa/#llista-centrals">Llista de centrals</a></dt><dd>Nom, tecnologia, estat, municipi, comarca, any i MW.</dd></div>
+<div><dt><a href="../mapa/#llista-renovables">Llista de projectes</a></dt><dd>Nom, tecnologia, estat, municipi, comarca i MW.</dd></div>
+<div><dt><a href="../mapa/#emmagatzematge">Emmagatzematge</a></dt><dd>Bombeig hidràulic i bateries de Catalunya i la vall de l'Ebre, amb el promotor i el detall.</dd></div>
+<div><dt><a href="../mapa/#xarxa-xifres">La xarxa en xifres</a></dt><dd>Les dades principals de la xarxa de transport, actuals i planificades.</dd></div>
+</dl>
+<h3>Com es fa servir</h3>
+<ul>
+<li><b>Mou-te pel mapa:</b> amplia amb la roda del ratolí, el pessic o els botons + i −, i arrossega per desplaçar-te. «Tot Catalunya» torna a la vista inicial.</li>
+<li><b>Tria un territori</b> als desplegables de comarca i municipi, o clica un municipi al mapa. Els resums i les llistes de sota canvien amb la selecció.</li>
+<li><b>Activa o amaga capes</b> amb les caselles: límits, línies, subestacions, tecnologies, estat dels projectes i emmagatzematge.</li>
+<li><b>Aïlla un element:</b> fes doble clic en una casella per veure només aquella capa.</li>
+<li><b>Mostra les centrals tancades</b> i els projectes no autoritzats si els necessites: d'entrada no surten.</li>
+</ul>
+<h3>Com s'ha de llegir</h3>
+<ul>
+<li><b>Formes:</b> l'eòlica és un triangle; la fotovoltaica, un rombe; el bombeig, un rellotge de sorra; les bateries, una pila.</li>
+<li><b>Color dels projectes:</b> indica si són en servei, autoritzats, en tràmit o desistits. En l'emmagatzematge, el contorn discontinu vol dir que encara no funciona.</li>
+<li><b>MW</b> és potència, no energia produïda. Un MW solar i un MW nuclear no generen el mateix al cap de l'any.</li>
+<li><b>Un projecte que travessa diversos municipis</b> surt a cadascun, però la potència només consta al principal.</li>
+<li><b>La xarxa dibuixada</b> ve d'un inventari de fa uns anys. Les obres posteriors i la Planificació 2030 hi són afegides a part, amb traçats simplificats. No hi ha la xarxa de distribució, per sota de 220 kV.</li>
+<li><b>La llista de bateries</b> no és completa, perquè la Generalitat no publica el llistat de tots els projectes en tràmit.</li>
+</ul>
+<h3>Fonts i actualització</h3>
+<p>Els projectes eòlics i fotovoltaics surten de les dades obertes de la Generalitat i es revisen dos cops al mes. Les centrals són de l'inventari obert powerplantmatching, i la xarxa, del mapa d'ENTSO-E; totes dues s'actualitzen a mà, igual que l'emmagatzematge i les obres planificades.</p>
+</section>
+
+<section id="hidrogen">
+<h2>4. Hidrogen</h2>
+<p>Explica com funciona l'hidrogen com a vector energètic i quins projectes hi ha a Catalunya, l'Aragó, Navarra i La Rioja. Primer hi ha la tecnologia; després, els projectes, els diners, la xarxa i els usos.</p>
+<p><a href="../hidrogen/">Obre Hidrogen</a></p>
+<h3>Què hi ha</h3>
+<dl>
+<div><dt><a href="../hidrogen/#tecnologia">La tecnologia</a></dt><dd>La cadena en quatre etapes: d'on surt, com es produeix, com es guarda i es mou, i per a què serveix.</dd></div>
+<div><dt><a href="../hidrogen/#mapa">Mapa</a></dt><dd>Els projectes, la xarxa troncal prevista i la connexió amb França.</dd></div>
+<div><dt><a href="../hidrogen/#cartera">Cartera</a></dt><dd>La potència segons la fase dels projectes i segons el territori.</dd></div>
+<div><dt><a href="../hidrogen/#projectes">Fitxes dels projectes</a></dt><dd>Promotor, municipi, MW, producció, ajut, estat, ús i font.</dd></div>
+<div><dt><a href="../hidrogen/#electrolitzadors">Electrolitzadors</a></dt><dd>Comparació de les tecnologies alcalina, PEM, SOEC i AEM.</dd></div>
+<div><dt><a href="../hidrogen/#valor">Diners i valor</a></dt><dd>L'ajut públic per MW i els resultats de les subhastes europees.</dd></div>
+<div><dt><a href="../hidrogen/#xarxa">Xarxa</a></dt><dd>Els trams que han de connectar els projectes.</dd></div>
+<div><dt><a href="../hidrogen/#cavitats">Cavitats salines</a></dt><dd>On es podria guardar hidrogen sota terra i què se n'ha estudiat.</dd></div>
+<div><dt><a href="../hidrogen/#durades">Bateries, bombeig o hidrogen</a></dt><dd>Quant de temps pot guardar energia cada tecnologia i quanta se'n perd.</dd></div>
+<div><dt><a href="../hidrogen/#vectors">Molècules</a></dt><dd>Amoníac, metanol, metà i altres portadors, amb l'energia per litre.</dd></div>
+<div><dt><a href="../hidrogen/#co2">CO₂</a></dt><dd>Com es capta i s'aprofita, i els projectes de la zona.</dd></div>
+<div><dt><a href="../hidrogen/#acer">Acer</a></dt><dd>Què s'està provant a la siderúrgia catalana.</dd></div>
+<div><dt><a href="../hidrogen/#rosa">Hidrogen rosa</a></dt><dd>La relació entre la nuclear i l'hidrogen, i el calendari de les centrals.</dd></div>
+<div><dt><a href="../hidrogen/#context">Context</a></dt><dd>Els objectius i els marcs de referència.</dd></div>
+</dl>
+<h3>Com es fa servir</h3>
+<ul>
+<li><b>Si comences de zero,</b> llegeix les quatre etapes de la tecnologia. Les targetes amb fletxa porten a les dades relacionades.</li>
+<li><b>Si busques un projecte,</b> ves al mapa o a les fitxes. La mida del cercle és la potència i el color, la fase.</li>
+<li><b>Filtra per territori</b> amb el desplegable del mapa. El filtre també s'aplica a la cartera.</li>
+<li><b>Passa per sobre d'un punt</b> del mapa per veure'n el detall.</li>
+<li><b>Obre la font</b> de cada fila per comprovar la xifra a l'origen.</li>
+</ul>
+<h3>Com s'ha de llegir</h3>
+<ul>
+<li><b>Els colors</b> no són tipus diferents d'hidrogen, sinó maneres de fer-lo. El gris surt de gas natural; el blau, també, però se'n captura el CO₂; el verd, d'electricitat renovable; el rosa, d'electricitat nuclear.</li>
+<li><b>Anunciat no vol dir construït.</b> Mira sempre la fase: gran part de la potència encara depèn d'ajuts, obres i xarxa.</li>
+<li><b>Els nodes de HyBERUS</b> comparteixen una mateixa potència, que només es compta un cop.</li>
+<li><b>TRL</b> és la maduresa d'una tecnologia, de l'1 al 9. Aquí s'hi afegeix el 10 per a les que ja s'han provat a escala comercial.</li>
+<li><b>La gràfica de durades</b> és logarítmica: cada salt multiplica el temps, no el suma.</li>
+<li><b>Els traçats</b> de la xarxa són esquemàtics, i els costos, ordres de magnitud.</li>
+</ul>
+<h3>Fonts i actualització</h3>
+<p>És un recull manual de resolucions oficials i notes de premsa. Quan dues fonts no coincideixen, la taula fa servir la resolució oficial i ho indica a la fitxa. Pot trigar a recollir els canvis: comprova la font si necessites la situació d'avui.</p>
+</section>
+
+<section id="geopolitica">
+<h2>5. Geopolítica</h2>
+<p>Mesura quin poder té cada país en la transició energètica i explica per què. L'índex va de 0 a 100 i combina quatre components: manufactura neta, minerals crítics, electricitat neta i exportació fòssil.</p>
+<p><a href="../economia/geopolitica.html">Obre Geopolítica</a></p>
+<h3>Què hi ha</h3>
+<dl>
+<div><dt><a href="../economia/geopolitica.html#ranquing">Rànquing</a></dt><dd>La gràfica dels països, els controls per canviar els pesos i la taula completa.</dd></div>
+<div><dt><a href="../economia/geopolitica.html#cadena">Cadena de valor</a></dt><dd>Qui domina cada baula, de la mina a l'ús, i per què el coll d'ampolla és la refineria.</dd></div>
+<div><dt><a href="../economia/geopolitica.html#empreses">Empreses</a></dt><dd>Exemples d'empreses de producció i de serveis a cada baula.</dd></div>
+<div><dt><a href="../economia/geopolitica.html#tensions">Tensions i escenaris</a></dt><dd>Els conflictes del 2026 i tres escenaris fins al 2030.</dd></div>
+<div><dt><a href="../economia/geopolitica.html#limits">Límits i mètode</a></dt><dd>Com s'ha calculat l'índex i fins on és fiable.</dd></div>
+<div><dt><a href="../economia/geopolitica.html#fonts">Fonts</a></dt><dd>Totes les referències, amb l'adreça original.</dd></div>
+</dl>
+<h3>Com es fa servir</h3>
+<ul>
+<li><b>Tria un país o un bloc</b> al desplegable per destacar-lo al rànquing, encara que no sigui entre els vint primers.</li>
+<li><b>Marca o desmarca components</b> per veure, per exemple, només els minerals crítics.</li>
+<li><b>Mou els pesos</b> per provar altres criteris. El rànquing es reordena a l'instant.</li>
+<li><b>Ajusta el descompte per dependència,</b> que resta punts als països que importen molta energia fòssil.</li>
+<li><b>Torna als pesos de l'informe</b> amb el botó del mateix nom.</li>
+<li><b>Obre la llista de la UE</b> per veure els 27 estats per separat.</li>
+</ul>
+<h3>Com s'ha de llegir</h3>
+<ul>
+<li><b>Poder</b> vol dir aquí capacitat d'influir en altres països a través de l'energia. No mesura la riquesa ni la qualitat del sistema energètic.</li>
+<li><b>Els punts comparen</b> la quota mundial de cada país amb la del líder. L'arrel quadrada evita que la resta quedi reduïda a gairebé res.</li>
+<li><b>El rang</b> de la taula mostra entre quines posicions es mou un país en 4.000 proves amb altres pesos i escales. Si és ample, la posició és poc segura. No canvia amb els controls.</li>
+<li><b>Fia't dels grups més que de l'ordre exacte:</b> entre dos països propers, la diferència pot no voler dir res.</li>
+<li><b>Els escenaris</b> són una lectura pròpia, sense probabilitats. <b>Les empreses</b> són exemples, no una llista contrastada una per una.</li>
+</ul>
+<h3>Fonts i actualització</h3>
+<p>L'índex és una elaboració pròpia, no una classificació oficial. Es basa en dades d'Our World in Data, l'USGS, l'Agència Internacional de l'Energia i altres fonts. Les dades es van consultar fins al 24 de desembre del 2026 i s'actualitzen a mà.</p>
+</section>
+
+<section id="terres-rares">
+<h2>6. Terres rares</h2>
+<p>Explica què són els disset metalls anomenats terres rares, com passen de la roca a l'imant, on s'usen i per què la Xina en controla gairebé tot el procés.</p>
+<p><a href="../economia/terres-rares.html">Obre Terres rares</a></p>
+<h3>Què hi ha</h3>
+<dl>
+<div><dt><a href="../economia/terres-rares.html#que-son">Què són</a></dt><dd>Per què se'n diuen rares si no ho són, i la diferència entre lleugeres i pesants.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#taula">Taula periòdica</a></dt><dd>On són els disset elements.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#historia">Història</a></dt><dd>Els descobriments, els primers usos i els països d'on han sortit.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#fabricacio">Com es fabriquen</a></dt><dd>Els cinc passos de la roca a l'imant i el cost ambiental.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#usos">On s'usen</a></dt><dd>La demanda mundial per usos, en volum i en valor.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#control">Qui les controla</a></dt><dd>La quota xinesa a la mina, la refinació i els imants, i les reserves per país.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#crma">CRMA (UE)</a></dt><dd>El reglament europeu de primeres matèries fonamentals: objectius, permisos, calendari i projectes.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#fitxes">Fitxes</a></dt><dd>Els disset elements, un per un, amb els usos i l'abundància.</dd></div>
+<div><dt><a href="../economia/terres-rares.html#fonts">Fonts</a></dt><dd>Totes les referències, amb l'adreça original.</dd></div>
+</dl>
+<h3>Com es fa servir</h3>
+<ul>
+<li><b>Clica un element</b> a la capçalera o a la taula periòdica per anar a la seva fitxa.</li>
+<li><b>Fixa't en el símbol de l'imant:</b> marca praseodimi, neodimi, terbi i disprosi, els quatre dels motors i les turbines.</li>
+<li><b>Al mòbil,</b> llisca la taula periòdica cap al costat per veure-la sencera.</li>
+<li><b>Segueix els enllaços del text</b> fins a la font de cada dada, i torna enrere amb «Torna al text».</li>
+</ul>
+<h3>Com s'ha de llegir</h3>
+<ul>
+<li><b>Lleugeres i pesants:</b> aquí són lleugeres del lantani al prometi, i pesants la resta i l'itri. L'escandi no es classifica. Altres autors posen la frontera en un altre lloc.</li>
+<li><b>Volum i valor són diferents:</b> els imants són menys d'un terç del volum, però prop del 95 % del valor.</li>
+<li><b>Mina, refinació i imants</b> són etapes diferents. La quota xinesa creix a cada pas, i per això obrir mines fora de la Xina no n'hi ha prou.</li>
+<li><b>Producció i reserves</b> tampoc no són el mateix: la producció és el que s'extreu en un any; les reserves, el que es podria extreure.</li>
+<li><b>El CRMA</b> s'està modificant. El text recull la situació del 24 de desembre del 2026.</li>
+</ul>
+<h3>Fonts i actualització</h3>
+<p>Les dades venen de l'USGS, IRENA, Reuters, la UE i altres fonts, llistades al final del document. S'actualitzen a mà.</p>
+</section>
+
+<section id="agent">
+<h2>7. Agent</h2>
 <p>L'<a href="../agent/">agent</a> respon preguntes sobre tot el contingut del portal amb un model de llenguatge d'OpenAI.</p>
 <ol>
 <li>Quan entres, llegeix els fitxers actuals del portal.</li>
@@ -64,18 +290,58 @@ footer img{height:44px;width:auto;display:block}footer p{margin:0}footer a{color
 <li>Com afecta el control xinès de les terres rares els projectes eòlics de Catalunya?</li>
 <li>Quines normes noves afecten l'autoconsum i què canvien?</li>
 </ul>
-<p>Marca «Informe tècnic» si vols una resposta llarga i estructurada. La pots copiar o desar.</p>
+<p>Com més concreta és la pregunta, millor: digues el territori, l'any i la unitat que t'interessen. Pots continuar la conversa amb preguntes de seguiment.</p>
+<h3>Els botons</h3>
+<dl>
+<div><dt>Informe tècnic</dt><dd>Demana una resposta llarga i estructurada. Gasta més tokens.</dd></div>
+<div><dt>Copia i Desa (.md)</dt><dd>Copien la resposta o la desen en un fitxer de text.</dd></div>
+<div><dt>Conversa nova</dt><dd>Esborra la conversa i comença de zero. Va bé quan canvies de tema.</dd></div>
+<div><dt>Torna a llegir</dt><dd>Carrega els fitxers actuals del portal, si fa estona que tens la pàgina oberta.</dd></div>
+<div><dt>Què ha llegit i configuració</dt><dd>Mostra els fitxers llegits i permet canviar el model d'OpenAI o esborrar la clau.</dd></div>
+<div><dt>Tanca</dt><dd>Surt de l'agent. Les converses no es desen a la pàgina.</dd></div>
+</dl>
 <h3>Clau, cost i privacitat</h3>
 <ul>
 <li>Cadascú fa servir la seva clau i paga el seu consum a OpenAI. Cada resposta indica els tokens gastats.</li>
 <li>La clau només s'envia a OpenAI. Si no marques «Recorda la clau», s'oblida quan tanques la pàgina. Si la marques, es desa xifrada al teu navegador amb una contrasenya teva.</li>
 <li>OpenAI rep les preguntes i els fragments del portal que calen per respondre. No hi escriguis dades personals.</li>
 </ul>
+<h3>Si alguna cosa falla</h3>
+<dl>
+<div><dt>No accepta la clau</dt><dd>Comprova que l'has copiat sencera i que no l'has esborrat a OpenAI.</dd></div>
+<div><dt>Límit de despesa o sense saldo</dt><dd>Afegeix saldo al compte d'OpenAI o apuja el límit del projecte.</dd></div>
+<div><dt>Sense accés al model</dt><dd>Tria'n un altre a «Què ha llegit i configuració».</dd></div>
+<div><dt>GitHub no dona la llista de fitxers</dt><dd>Passa quan hi ha moltes entrades des de la mateixa xarxa, com una aula. L'agent fa servir l'última llista que té i pot no veure els fitxers més nous. Se soluciona sol al cap d'una hora.</dd></div>
+</dl>
 <h3>Límits</h3>
 <p>L'agent es pot equivocar. Obre els enllaços i comprova les xifres abans de fer-les servir. No llegeix imatges ni PDF, i les respostes sobre normativa no són assessorament jurídic.</p>
 
-<h2>Com es pot citar</h2>
+</section>
+
+<section id="unitats">
+<h2>8. Unitats i termes</h2>
+<dl>
+<div><dt>MW</dt><dd>Megawatt. Mesura la potència: el que una instal·lació pot donar en un instant.</dd></div>
+<div><dt>MWh i GWh</dt><dd>Megawatt hora i gigawatt hora. Mesuren l'energia produïda o consumida. 1 GWh són 1.000 MWh.</dd></div>
+<div><dt>ktep</dt><dd>Milers de tones equivalents de petroli. Serveix per sumar fonts diferents. 1 ktep són uns 11,63 GWh.</dd></div>
+<div><dt>Energia primària</dt><dd>La que entra al sistema abans de transformar-se.</dd></div>
+<div><dt>Energia final</dt><dd>La que arriba als usuaris.</dd></div>
+<div><dt>Cicle combinat</dt><dd>Central de gas que aprofita la calor de la turbina per generar més electricitat.</dd></div>
+<div><dt>Cogeneració</dt><dd>Producció alhora d'electricitat i calor útil, sovint en una indústria.</dd></div>
+<div><dt>Bombeig</dt><dd>Central que puja aigua a una bassa quan sobra electricitat i la turbina quan en falta.</dd></div>
+<div><dt>Electròlisi</dt><dd>Separació de l'aigua en hidrogen i oxigen amb electricitat.</dd></div>
+<div><dt>RFNBO</dt><dd>Nom que la UE dona als combustibles renovables d'origen no biològic, com l'hidrogen verd.</dd></div>
+<div><dt>CRMA</dt><dd>Reglament europeu de primeres matèries fonamentals.</dd></div>
+<div><dt>Token</dt><dd>Fragment de text amb què OpenAI mesura i cobra l'ús del model.</dd></div>
+</dl>
+</section>
+
+<section id="citar">
+<h2>9. Com es pot citar</h2>
 <p>«Portal energètic. Ecour, transició energètica. CC BY-ND 4.0», amb l'enllaç i la data de consulta. Es pot copiar i distribuir sense modificar-lo. Les dades de tercers mantenen la seva llicència.</p>
+<p>Si fas servir una xifra concreta, cita també la font original que indica la pàgina.</p>
+</section>
+<p class="amunt"><a href="#">↑ Torna a dalt</a></p>
 </main>
 <footer><img src="../assets/ecour.svg" alt="Ecour, transició energètica" width="138" height="44"><p>© <a href="https://www.instagram.com/ecourtransicio/" target="_blank" rel="noopener">Ecour</a>, transició energètica · <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank">CC BY-ND 4.0</a></p></footer>
 </body>
