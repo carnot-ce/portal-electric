@@ -31,13 +31,16 @@ pre{overflow-x:auto;background:var(--caixa);padding:12px;border-radius:8px}code{
 #f-xat{position:sticky;bottom:0;background:var(--fons);border-top:1px solid var(--ratlla);padding-block:12px calc(12px + env(safe-area-inset-bottom))}
 #f-xat textarea{resize:vertical;min-height:52px;max-height:40vh;display:block}.accions{display:flex;align-items:center;gap:10px;margin-top:8px}.accions label{margin:0;font-weight:400;display:flex;align-items:center;gap:8px;flex:1;min-height:42px}.accions input{width:20px;height:20px}
 .peu-llic{margin-top:auto;padding-block:20px calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--ratlla)}
+.postit{position:relative;margin:30px 0 28px;padding:26px 22px 20px 64px;background:linear-gradient(170deg,#fff6bf,#ffec94);color:#33290a;border-radius:2px 2px 26px 2px;box-shadow:0 1px 2px rgba(60,45,0,.22),0 10px 20px -8px rgba(60,45,0,.35);transform:rotate(-.8deg)}.postit p{margin:0 0 10px;color:inherit}.postit p:last-child{margin:0}.postit .clip{position:absolute;left:20px;top:-18px;width:28px;height:68px;fill:none;stroke:#737d90;stroke-width:2.6;stroke-linecap:round;transform:rotate(5deg);filter:drop-shadow(1px 2px 1px rgba(60,45,0,.35))}
 </style></head><body>
 <header><svg aria-hidden="true" viewBox="0 0 100 100"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="#111"/><polygon points="50,14 81,32 81,68 50,86 19,68 19,32" fill="none" stroke="#ffd400" stroke-width="2" stroke-dasharray="4 5"/><circle cx="50" cy="14" r="5" fill="#ffd400"/><circle cx="81" cy="68" r="5" fill="#ffd400"/><circle cx="19" cy="68" r="5" fill="#ffd400"/><path d="M56 24 L36 54 H49 L44 78 L66 44 H52 Z" fill="#ffd400"/></svg><h1>Agent</h1><a href="../guia/">Guia</a><a href="../">← Portal energètic</a></header>
 
 <section id="alta" class="col porta" hidden>
   <h2>Entra amb la teva clau d'OpenAI</h2>
-  <p>Aquest agent és una IA: les respostes les genera un model d'OpenAI i poden contenir errors.</p>
-  <p>Cadascú fa servir la seva clau i paga el seu consum. La clau només viatja d'aquest navegador a OpenAI.</p>
+  <div class="postit" role="note"><svg class="clip" viewBox="0 0 28 68" aria-hidden="true"><path d="M19 18v31a5 5 0 0 1-10 0V14a8 8 0 0 1 16 0v38a11 11 0 0 1-22 0V20"/></svg>
+    <p>Aquest agent és una IA: les respostes les genera un model d'OpenAI i poden contenir errors.</p>
+    <p>Cadascú fa servir la seva clau i paga el seu consum. La clau només viatja d'aquest navegador a OpenAI.</p>
+  </div>
   <form id="f-alta">
     <label for="clau">Clau d'API d'OpenAI</label><input id="clau" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" required>
     <p class="nota">Se'n crea una a <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAI</a>. Posa-hi un límit de despesa. La subscripció a ChatGPT no inclou l'ús de l'API.</p>
