@@ -196,6 +196,38 @@ a.rd-go:hover::after{color:var(--color-fg)}
 .h2-empty{border:1px dashed var(--color-border-line);border-radius:var(--cds-radius);padding:12px 14px;font-size:var(--cds-font-size-body);max-width:80ch}
 @media (max-width:900px){.h2-tecgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.h2-tecgrid{grid-template-columns:minmax(0,1fr)}}
+.eq{--ox:#c8443a;--re:#0f8296;--ion:#b97a06;--el:#2f6fd6;margin-top:var(--cds-gap-lg)}
+@media (prefers-color-scheme:dark){.eq{--ox:#ff8a7e;--re:#4cc9dc;--ion:#f2bd4a;--el:#8ab4ff}}
+.eq-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--cds-gap-md)}
+.eq-c{border-radius:var(--cds-radius);padding:12px;border-top:5px solid var(--k);background:color-mix(in srgb,var(--k) 9%,var(--color-bg));color:var(--color-fg)}
+.eq-c svg{display:block;width:100%;max-width:170px;height:auto;margin:0 auto 8px}
+.eq-c h4{margin:0 0 4px;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}.eq-c p{margin:0;font-size:var(--cds-font-size-caption);line-height:1.5}
+.eq svg text{font:600 14px var(--font-anthropic-sans);fill:var(--color-fg);text-anchor:middle}
+.eq-truc{margin:var(--cds-gap-md) 0 0;padding:10px 14px;border-radius:var(--cds-radius);background:color-mix(in srgb,var(--rd-sun) 16%,var(--color-bg));max-width:80ch}
+.eq-seg{display:flex;flex-wrap:wrap;gap:6px;margin:var(--cds-gap-md) 0}
+.eq-seg button{font:inherit;font-size:var(--cds-font-size-caption);min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.eq-seg button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.eq-seg button:focus-visible{outline:3px solid var(--el);outline-offset:2px}
+.eq-cel{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--cds-gap-lg);align-items:center}
+.eq-cel>*{min-width:0}.eq-cel svg{display:block;width:100%;height:auto}
+.eq svg .fil{fill:none;stroke:var(--color-fg-muted);stroke-width:3}.eq svg .ap{fill:var(--color-panel);stroke:var(--color-fg-muted);stroke-width:2}
+.eq svg .bany{fill:color-mix(in srgb,var(--ion) 12%,var(--color-bg));stroke:var(--color-border-line);stroke-width:2}
+.eq svg .sep{stroke:var(--ion);stroke-width:3;stroke-dasharray:7 6}
+.eq svg .e{fill:var(--el)}.eq svg .i{fill:var(--ion)}.eq svg text.w{fill:var(--color-bg);font-size:13px}
+.eq svg text.gr{font-size:22px}.eq svg text.pt{font-size:13px;font-weight:500;fill:var(--color-fg-muted)}
+.eq svg .elec{stroke:none}.eq svg text.ele{fill:var(--el)}.eq svg text.io{fill:var(--ion)}
+.eq-rx{display:grid;gap:10px}.eq-rx>div{border-left:5px solid var(--k);background:color-mix(in srgb,var(--k) 9%,var(--color-bg));border-radius:6px;padding:9px 12px}
+.eq-rx b{color:var(--k)}.eq-rx .f{display:block;margin:3px 0;font-weight:600;overflow-wrap:anywhere}.eq-rx p,.eq-res{margin:0;font-size:var(--cds-font-size-caption);line-height:1.5}
+.eq-sl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:var(--cds-gap-md) 0}.eq-sl input{flex:1 1 220px;min-height:32px;accent-color:var(--re)}.eq-sl output{font-weight:700;font-variant-numeric:tabular-nums;min-width:4em}
+.eq-bar{display:flex;height:46px;border-radius:8px;overflow:hidden;font-weight:600;font-size:var(--cds-font-size-caption)}.eq-bar span{display:grid;place-items:center;white-space:nowrap;overflow:hidden;color:var(--color-bg)}
+.eq-bar .u{background:var(--re)}.eq-bar .l{background:var(--ox)}
+.eq-kv{display:flex;flex-wrap:wrap;gap:8px 28px;margin:10px 0 0;font-size:var(--cds-font-size-caption)}.eq-kv b{display:block;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.eq-io{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cds-gap-md)}
+.eq-c a,.eq-truc a,.eq-lk a{color:inherit;text-decoration:underline}.eq-lk{margin:0;padding-left:1.2em;line-height:1.7}
+.eq .rd-lead{margin-bottom:var(--cds-gap-md)}.eq p.eq-truc{margin-top:var(--cds-gap-md)}.eq p.h2-note{margin-top:10px}
+@media (max-width:900px){.eq-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.eq-cel,.eq-io{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:420px){.eq-4{grid-template-columns:minmax(0,1fr)}}
 @media print{.h2-top,.h2-ctrl{display:none}.h2-docent{break-before:page}}
 </style>
 
@@ -204,7 +236,7 @@ a.rd-go:hover::after{color:var(--color-fg)}
     <h1 class="h2-title">Hidrogen a Catalunya i a la vall de l'Ebre</h1>
     <p class="h2-lead" data-read lang="ca">Els <b data-draw="leadN" data-source="totals" data-field="projectes" data-row="0">—</b> projectes recollits a Catalunya, Aragó, Navarra i La Rioja sumen <b data-draw="leadMw" data-source="totals" data-field="mw" data-row="0">—</b> MW d'electròlisi, el <b data-draw="leadPct" data-source="totals" data-field="pniec_pct" data-row="0">—</b> de l'objectiu espanyol per al 2030. Només <b data-draw="leadServei" data-source="totals" data-field="mw_servei" data-row="0">—</b> MW estan en servei; la resta depèn d'ajuts, d'obres i de la xarxa troncal que encara és en consulta.</p>
     <p class="h2-note" data-read lang="ca">Projectes recollits a mà de resolucions oficials i notes de premsa; cada fila enllaça la seva font. Revisió mensual. Forma part del <a href="../energia/">panell d'energia</a> i de l'<a href="../normativa/">observatori normatiu</a>.</p>
-    <nav class="h2-nav" aria-label="Seccions"><a href="#tecnologia">Tecnologia</a><a href="#mapa">Mapa</a><a href="#cartera">Cartera</a><a href="#projectes">Projectes</a><a href="#valor">Diners i valor</a><a href="#electrolitzadors">Electrolitzadors</a><a href="#xarxa">Xarxa</a><a href="#cavitats">Cavitats salines</a><a href="#vectors">Molècules</a><a href="#co2">CO₂</a><a href="#acer">Acer</a><a href="#rosa">Hidrogen rosa</a><a href="#context">Context</a><a href="#fonts">Fonts</a></nav>
+    <nav class="h2-nav" aria-label="Seccions"><a href="#tecnologia">Tecnologia</a><a href="#electroquimica">Electroquímica</a><a href="#mapa">Mapa</a><a href="#cartera">Cartera</a><a href="#projectes">Projectes</a><a href="#valor">Diners i valor</a><a href="#electrolitzadors">Electrolitzadors</a><a href="#xarxa">Xarxa</a><a href="#cavitats">Cavitats salines</a><a href="#vectors">Molècules</a><a href="#co2">CO₂</a><a href="#acer">Acer</a><a href="#rosa">Hidrogen rosa</a><a href="#context">Context</a><a href="#fonts">Fonts</a></nav>
   </header>
 
   <details class="h2-docent" id="tecnologia" open>
@@ -303,6 +335,62 @@ a.rd-go:hover::after{color:var(--color-fg)}
         <a class="rd-use rd-go" href="#vectors" style="--u:var(--rd-h2)"><b>Guardar electricitat</b><p>Emmagatzematge estacional, amb rendiments globals baixos.</p></a>
       </div>
     </section>
+  </details>
+
+  <details class="h2-docent eq" id="electroquimica" open>
+    <summary>Electroquímica bàsica<small>Què passa dins d'un electrolitzador, una pila de combustible i una bateria. No cal saber química.</small></summary>
+
+    <section class="rd-step" id="eq-1" style="--c:var(--rd-sun)" data-read lang="ca">
+      <h3><span class="rd-n">1</span>Quatre idees per entendre-ho tot</h3>
+      <p class="rd-lead">L'electroquímica estudia les reaccions en què uns àtoms donen electrons i uns altres els reben. Si els electrons han de passar per un cable, tenim corrent elèctric.</p>
+      <div class="eq-4">
+        <div class="eq-c" style="--k:var(--ox)"><svg viewBox="0 0 170 80" aria-hidden="true"><circle cx="50" cy="40" r="27" fill="var(--ox)"/><circle cx="135" cy="40" r="14" class="e"/><text x="135" y="45" class="w">e⁻</text><path d="M84 40h28m-8-7 8 7-8 7" fill="none" stroke="var(--el)" stroke-width="3"/></svg><h4>Oxidació: perdre electrons</h4><p>Un àtom o una molècula deixa anar electrons (e⁻). El ferro que es rovella s'oxida.</p></div>
+        <div class="eq-c" style="--k:var(--re)"><svg viewBox="0 0 170 80" aria-hidden="true"><circle cx="120" cy="40" r="27" fill="var(--re)"/><circle cx="25" cy="40" r="14" class="e"/><text x="25" y="45" class="w">e⁻</text><path d="M48 40h34m-8-7 8 7-8 7" fill="none" stroke="var(--el)" stroke-width="3"/></svg><h4>Reducció: guanyar electrons</h4><p>Un altre àtom o molècula els rep. Sempre van juntes: per això se'n diu reacció <b>redox</b>.</p></div>
+        <div class="eq-c" style="--k:var(--el)"><svg viewBox="0 0 170 80" aria-hidden="true"><rect x="30" y="14" width="18" height="60" rx="3" fill="var(--ox)"/><rect x="122" y="14" width="18" height="60" rx="3" fill="var(--re)"/><path d="M39 14V6h92v8" class="fil"/><text x="85" y="40">cable</text><path d="M62 52h44m-8-7 8 7-8 7" fill="none" stroke="var(--el)" stroke-width="3"/></svg><h4>Ànode i càtode: els dos elèctrodes</h4><p>A l'<b>ànode</b> hi ha l'oxidació i al <b>càtode</b>, la reducció. Els electrons van pel cable de l'ànode al càtode.</p></div>
+        <div class="eq-c" style="--k:var(--ion)"><svg viewBox="0 0 170 80" aria-hidden="true"><rect x="22" y="12" width="126" height="58" rx="8" class="bany"/><path d="M85 14v54" class="sep"/><circle cx="58" cy="41" r="13" class="i"/><text x="58" y="46" class="w">H⁺</text><path d="M78 41h42m-8-7 8 7-8 7" fill="none" stroke="var(--ion)" stroke-width="3"/></svg><h4>Electròlit: el pas dels ions</h4><p>Deixa passar <b>ions</b>, que són àtoms o molècules amb càrrega, però no electrons. Així es tanca el circuit.</p></div>
+      </div>
+      <p class="eq-truc"><b>Un truc per recordar-ho:</b> <b>à</b>node i <b>o</b>xidació comencen amb vocal; <b>c</b>àtode i <b>r</b>educció, amb consonant.</p>
+    </section>
+
+    <section class="rd-step" id="eq-2" style="--c:var(--rd-blau)" data-read lang="ca">
+      <h3><span class="rd-n">2</span>Una mateixa idea, tres aparells</h3>
+      <p class="rd-lead">Tria un aparell i mira cap on van els electrons i els ions. L'electrolitzador gasta electricitat; la pila de combustible fa el camí invers i en produeix; la bateria fa les dues coses.</p>
+      <div class="eq-seg" role="group" aria-label="Aparell"><button type="button" data-eq="ely" aria-pressed="true">Electrolitzador</button><button type="button" data-eq="fc" aria-pressed="false">Pila de combustible</button><button type="button" data-eq="car" aria-pressed="false">Bateria: carrega</button><button type="button" data-eq="des" aria-pressed="false">Bateria: descarrega</button></div>
+      <div class="eq-cel">
+        <svg id="eq-svg" viewBox="0 0 460 330" role="img" aria-label="Electrolitzador"></svg>
+        <div class="eq-rx" aria-live="polite">
+          <div id="eq-l"></div><div id="eq-r"></div><p class="eq-res" id="eq-t"></p>
+        </div>
+      </div>
+      <p class="eq-truc"><b>Compte amb els signes.</b> L'ànode és el pol positiu a l'electrolitzador i el negatiu a la pila de combustible. El que no canvia mai és que a l'ànode hi ha oxidació. A les bateries, per costum, se'n diu «ànode» de l'elèctrode de grafit tant si carrega com si descarrega.</p>
+    </section>
+
+    <section class="rd-step" id="eq-3" style="--c:var(--rd-h2)" data-read lang="ca">
+      <h3><span class="rd-n">3</span>Què vol dir el rendiment</h3>
+      <p class="rd-lead">Separar l'aigua demana, com a mínim, 1,23 volts per cel·la. A la pràctica en calen més, perquè les reaccions necessiten una empenta i els materials oposen resistència. Bona part d'aquest voltatge de més acaba en calor. Mou el control per veure-ho.</p>
+      <div class="eq-sl"><label for="eq-v">Tensió de cada cel·la</label><input id="eq-v" type="range" min="1.5" max="2.2" step="0.05" value="1.8"><output id="eq-vo" for="eq-v">1,80 V</output></div>
+      <div class="eq-bar" id="eq-bar" aria-hidden="true"><span class="u"></span><span class="l"></span></div>
+      <div class="eq-kv" aria-live="polite"><div><b id="eq-k">—</b>electricitat per fer 1 kg d'hidrogen</div><div><b id="eq-h">33,3 kWh</b>energia útil que conté aquest quilo</div><div><b id="eq-n">—</b>rendiment</div></div>
+      <p class="h2-note">Càlcul propi amb la llei de Faraday: cada volt suposa 26,6 kWh per quilo d'hidrogen. El rendiment és sobre el poder calorífic inferior (33,3 kWh/kg), com a la resta de la pàgina. Si es compta el superior (39,4 kWh/kg), el percentatge surt més alt: comprova sempre quin fa servir cada fabricant. No inclou bombes, compressors ni la conversió del corrent.</p>
+      <p class="eq-truc"><b>D'anada i de tornada.</b> De 100 kWh d'electricitat, en queden uns 65–70 dins de l'hidrogen. Si es torna a fer electricitat amb una pila de combustible o una turbina, en surten uns 30–40. Una bateria en torna 85–90. <a href="#durades">Compara-les per durada</a>.</p>
+    </section>
+
+    <section class="rd-step" id="eq-4" style="--c:var(--rd-verd)" data-read lang="ca">
+      <h3><span class="rd-n">4</span>Per què hi ha quatre electrolitzadors</h3>
+      <p class="rd-lead">Totes les tecnologies separen l'aigua. El que canvia és l'ió que travessa l'electròlit, i això decideix la temperatura i els materials.</p>
+      <div class="eq-io">
+        <div class="eq-c" style="--k:var(--rd-h2)"><svg viewBox="0 0 170 70" aria-hidden="true"><text x="22" y="18">−</text><text x="148" y="18">+</text><path d="M85 8v56" class="sep"/><circle cx="118" cy="40" r="16" class="i"/><text x="118" y="45" class="w">H⁺</text><path d="M96 40H36m8-7-8 7 8 7" fill="none" stroke="var(--ion)" stroke-width="3"/></svg><h4>H⁺, un protó: <a href="#tec-pem">PEM</a></h4><p>Passa per una membrana de plàstic. El medi és àcid, i per això calen metalls nobles com l'iridi i el platí.</p></div>
+        <div class="eq-c" style="--k:var(--rd-blau)"><svg viewBox="0 0 170 70" aria-hidden="true"><text x="22" y="18">−</text><text x="148" y="18">+</text><path d="M85 8v56" class="sep"/><circle cx="52" cy="40" r="17" class="i"/><text x="52" y="45" class="w">OH⁻</text><path d="M74 40h60m-8-7 8 7-8 7" fill="none" stroke="var(--ion)" stroke-width="3"/></svg><h4>OH⁻, un hidròxid: <a href="#tec-alcalina">alcalina</a> i <a href="#tec-aem">AEM</a></h4><p>El medi és bàsic, menys agressiu amb els metalls. Permet fer servir níquel, que és més barat.</p></div>
+        <div class="eq-c" style="--k:var(--rd-rosa)"><svg viewBox="0 0 170 70" aria-hidden="true"><text x="22" y="18">−</text><text x="148" y="18">+</text><path d="M85 8v56" class="sep"/><circle cx="52" cy="40" r="17" class="i"/><text x="52" y="45" class="w">O²⁻</text><path d="M74 40h60m-8-7 8 7-8 7" fill="none" stroke="var(--ion)" stroke-width="3"/></svg><h4>O²⁻, un òxid: <a href="#tec-soec">SOEC</a></h4><p>Travessa una ceràmica, però només si és molt calenta. La calor hi posa part de l'energia i estalvia electricitat.</p></div>
+      </div>
+      <h4 class="rd-h4" style="margin-top:var(--cds-gap-lg)">On més trobaràs reaccions redox al portal</h4>
+      <ul class="eq-lk">
+        <li><a href="#acer">Acer</a>: l'hidrogen pren l'oxigen al mineral de ferro. És una reducció sense cables.</li>
+        <li><a href="../economia/terres-rares.html#fabricacio">Terres rares</a>: l'electròlisi converteix l'òxid en metall per fer imants.</li>
+        <li><a href="../mapa/">Mapa</a>: les bateries en tràmit a Catalunya.</li>
+      </ul>
+    </section>
+    <div class="h2-top"><a href="#capcalera">↑ Torna a dalt</a></div>
   </details>
 
   <section class="h2-kpis" id="indicadors" aria-label="Indicadors clau">
@@ -553,6 +641,10 @@ a.rd-go:hover::after{color:var(--color-fg)}
       <li><a href="https://www.diaridetarragona.com/economia/227883/inversion-de-320-millones-de-euros-para-producir-hidrogeno-y-metanol-verde-en-asco-con-240-empleos-cuando-este-en-marcha-hn23597044.html">Diari de Tarragona: projecte Sophya d'hidrogen i metanol verd a Ascó (abril del 2025)</a></li>
       <li><a href="https://www.merca2.es/2026/07/15/zaragoza-planta-metanol-residuos-200-millones-2417494/">Merca2: planta de residus a metanol de Saragossa (juliol del 2026)</a></li>
       <li><a href="https://www.ecologic.eu/sites/default/files/publication/2024/60022-EU-Requirements-for-green-hydrogen-and-PtX.pdf">Ecologic Institute: requisits de la UE per a l'hidrogen verd i el Power-to-X (2024)</a></li>
+      <li><a href="https://www.energy.gov/eere/fuelcells/hydrogen-production-electrolysis">Departament d'Energia dels EUA: reaccions de l'electròlisi PEM, alcalina i d'òxid sòlid</a></li>
+      <li><a href="https://www.energy.gov/eere/fuelcells/fuel-cell-basics">Departament d'Energia dels EUA: com funciona una pila de combustible</a></li>
+      <li><a href="https://www.energy.gov/eere/articles/how-does-lithium-ion-battery-work">Departament d'Energia dels EUA: com funciona una bateria de liti</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Electrolysis_of_water">Wikipedia: tensió mínima i rendiment de l'electròlisi de l'aigua</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Energy_density">Wikipedia: densitat energètica dels combustibles</a></li>
     </ul>
     <div class="h2-top"><a href="#capcalera">↑ Torna a dalt</a></div>
@@ -1136,6 +1228,61 @@ document.querySelectorAll("#f-xarxa").forEach((c) => c.addEventListener("change"
 
 </div>
 <footer class="pe-foot" style="color:var(--color-fg)"><style>.llic{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;font-size:14px;line-height:1.55;text-align:left}.llic img{display:block;height:44px;width:auto;flex:none}.llic .cc{flex:none;display:block;background:#fff;border-radius:16px}.llic .cc svg{display:block;width:96px;height:32px}.llic p{flex:1 1 300px;max-width:90ch;margin:0;color:inherit}.llic p a{color:inherit;text-decoration:underline}.llic p a[rel~=license]{color:light-dark(#1240e0,#9db4ff)}</style><div class="llic"><img src="../assets/ecour.svg" alt="Ecour, transició energètica" width="138" height="44"><a class="cc" href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank" aria-label="Llicència Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional"><svg viewBox="0 0 96 32" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.4"><circle cx="16" cy="16" r="13.5"/><circle cx="48" cy="16" r="13.5"/><circle cx="80" cy="16" r="13.5"/></g><text x="16" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13" fill="#111">cc</text><circle cx="48" cy="8.5" r="2.6" fill="#111"/><path d="M44 12.5h8v7h-2.3v6.5h-3.4v-6.5H44z" fill="#111"/><path d="M73 13h14M73 19h14" stroke="#111" stroke-width="3"/></svg></a><p>© <a href="https://www.instagram.com/ecourtransicio/" target="_blank" rel="noopener">Ecour</a>, transició energètica. Aquesta obra està subjecta a una llicència <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank">Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)</a>: es pot copiar i distribuir lliurement, sense modificar-la i citant-ne l'autoria. Les dades, les banderes i les tipografies de tercers mantenen la seva pròpia llicència.<span class="ia" style="display:block;margin-top:6px;font-size:11px;line-height:1.5">Contingut generat amb IA. Els textos, les gràfiques i el codi d'aquest portal s'han generat amb Claude, la IA d'Anthropic, seguint les indicacions d'Ecour. Les dades surten de les fonts citades a cada pàgina i alguns índexs i estimacions són càlculs propis. Hi pot haver errors: abans de prendre cap decisió, consulta la font original. <a href="../guia/#ia">Com s'ha fet servir la IA</a>.</span><span class="priv" style="display:block;margin-top:6px;font-size:11px;line-height:1.5">Privacitat. Comptem les visites amb GoatCounter, sense galetes i sense desar l'adreça IP. Només en queden dades agregades: pàgina, ús d'enllaços i filtres, web o enllaç de procedència, país, idioma, navegador, sistema i amplada de la pantalla. <a href="https://goatcounter.com/privacy" target="_blank" rel="noopener">Política de privacitat de GoatCounter</a>.</span></p></div></footer>
+<script>{
+// Electroquímica: la cel·la (quatre modes) i el rendiment segons la tensió. Funciona sense dades externes.
+const M = {
+  ely: {n: "Electrolitzador", ap: "Font de corrent", dir: -1, ion: "H⁺", le: "platí", re: "iridi", li: "", lo: "surt H₂ ↑", ri: "entra H₂O ↓", ro: "surt O₂ ↑",
+    l: ["Càtode (−): reducció", "4 H⁺ + 4 e⁻ → 2 H₂", "Els protons reben electrons i es converteixen en hidrogen."],
+    r: ["Ànode (+): oxidació", "2 H₂O → O₂ + 4 H⁺ + 4 e⁻", "L'aigua perd electrons i deixa anar oxigen i protons."],
+    t: "Hi entra electricitat i en surt hidrogen. Aquest és un electrolitzador PEM; en els altres tipus canvia l'ió, però no el resultat."},
+  fc: {n: "Pila de combustible", ap: "Motor o xarxa", dir: 1, ion: "H⁺", le: "platí", re: "platí", li: "entra H₂ ↓", lo: "", ri: "entra O₂ ↓", ro: "surt H₂O ↑",
+    l: ["Ànode (−): oxidació", "2 H₂ → 4 H⁺ + 4 e⁻", "L'hidrogen deixa anar electrons, que fan la feina pel cable."],
+    r: ["Càtode (+): reducció", "O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O", "L'oxigen de l'aire rep els electrons i els protons, i es forma aigua."],
+    t: "És l'electròlisi a l'inrevés: hi entra hidrogen i en surten electricitat, calor i aigua. No es crema res."},
+  car: {n: "Bateria LFP mentre carrega", ap: "Carregador", dir: -1, ion: "Li⁺", le: "grafit", re: "LFP", li: "", lo: "", ri: "", ro: "",
+    l: ["Grafit (−): reducció", "C₆ + Li⁺ + e⁻ → LiC₆", "El liti es guarda entre les capes de grafit."],
+    r: ["LFP (+): oxidació", "LiFePO₄ → FePO₄ + Li⁺ + e⁻", "El fosfat de ferro i liti deixa anar liti i electrons."],
+    t: "Com a l'electrolitzador, l'electricitat força la reacció. La diferència és que aquí no entra ni surt cap substància: el liti només canvia de banda."},
+  des: {n: "Bateria LFP mentre descarrega", ap: "Motor o xarxa", dir: 1, ion: "Li⁺", le: "grafit", re: "LFP", li: "", lo: "", ri: "", ro: "",
+    l: ["Grafit (−): oxidació", "LiC₆ → C₆ + Li⁺ + e⁻", "El liti surt del grafit i els electrons van pel cable."],
+    r: ["LFP (+): reducció", "FePO₄ + Li⁺ + e⁻ → LiFePO₄", "El liti i els electrons es retroben a l'altra banda."],
+    t: "Com a la pila de combustible, la reacció va sola i dona corrent. Quan s'acaba el liti disponible al grafit, la bateria està descarregada."}
+};
+const $ = (i) => document.getElementById(i), quiet = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const box = (el, k, a) => { el.style.setProperty("--k", k); el.innerHTML = `<b>${a[0]}</b><span class="f">${a[1]}</span><p>${a[2]}</p>`; };
+function cel(id) {
+  const m = M[id], d = m.dir, red = "var(--re)", ox = "var(--ox)", cl = d < 0 ? red : ox, cr = d < 0 ? ox : red;
+  const cam = "M106 118V44H354V118", fl = (x, y, s, c) => `<path d="M${x - 7 * s} ${y - 7}l${8 * s} 7-${8 * s} 7" fill="none" stroke="${c}" stroke-width="3"/>`.replace("l-8 7--8", "l-8 7 8").replace("l8 7-8", "l8 7-8");
+  const mou = (k, n, dur) => quiet ? "" : `<animateMotion dur="${dur}s" begin="${(-k * dur / n).toFixed(2)}s" repeatCount="indefinite" path="${cam}" ${d < 0 ? 'keyPoints="1;0" keyTimes="0;1" calcMode="linear"' : ""}/>`;
+  const Q = [[106, 80], [150, 44], [310, 44], [354, 80]];
+  let h = `<rect x="40" y="118" width="380" height="172" rx="12" class="bany"/><path d="M230 122V286" class="sep"/><path d="${cam}" class="fil"/>`;
+  h += `<rect x="92" y="118" width="28" height="150" rx="4" class="elec" style="fill:${cl}"/><rect x="340" y="118" width="28" height="150" rx="4" class="elec" style="fill:${cr}"/>`;
+  h += Q.map((q, k) => quiet ? `<circle cx="${q[0]}" cy="${q[1]}" r="8" class="e"/>` : `<circle r="8" class="e">${mou(k, 4, 6)}</circle>`).join("");
+  h += `<rect x="165" y="24" width="130" height="40" rx="8" class="ap"/><text x="230" y="49">${m.ap}</text>`;
+  h += `<text x="230" y="84" class="ele">electrons ${d < 0 ? "←" : "→"}</text>`;
+  h += `<text x="80" y="100" class="gr">−</text><text x="380" y="100" class="gr">+</text>`;
+  const a = d < 0 ? 318 : 142, b = d < 0 ? 142 : 318;
+  [170, 214, 258].forEach((y, k) => { const x = quiet ? a + (b - a) * (k + 1) / 4 : 0;
+    h += `<g ${quiet ? `transform="translate(${x} ${y})"` : ""}><circle r="15" class="i"/><text y="5" class="w">${m.ion}</text>${quiet ? "" : `<animateMotion dur="4s" begin="${-k * 1.35}s" repeatCount="indefinite" path="M${a} ${y}H${b}"/>`}</g>`; });
+  h += `<text x="176" y="142" class="io">ions ${d < 0 ? "←" : "→"}</text>`;
+  h += `<text x="106" y="284" class="pt">${m.le}</text><text x="354" y="284" class="pt">${m.re}</text><text x="230" y="311" class="pt">electròlit</text>`;
+  h += `<text x="106" y="316">${m.li || m.lo}</text>`;
+  h += m.ro ? `<text x="354" y="308">${m.ri}</text><text x="354" y="326">${m.ro}</text>` : "";
+  const s = $("eq-svg"); s.innerHTML = h;
+  s.setAttribute("aria-label", `${m.n}: els electrons van pel cable de ${d < 0 ? "dreta a esquerra" : "esquerra a dreta"} i els ions ${m.ion} travessen l'electròlit en el mateix sentit.`);
+  box($("eq-l"), cl, m.l); box($("eq-r"), cr, m.r); $("eq-t").textContent = m.t;
+  document.querySelectorAll("[data-eq]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.eq === id)));
+}
+document.querySelectorAll("[data-eq]").forEach((x) => x.addEventListener("click", () => cel(x.dataset.eq)));
+cel("ely");
+const f = (v, n) => v.toFixed(n).replace(".", ",");
+function rend() {
+  const v = +$("eq-v").value, k = v * 26.59, n = 33.3 / k * 100, [u, l] = $("eq-bar").children;
+  $("eq-vo").textContent = f(v, 2) + " V"; $("eq-k").textContent = f(k, 1) + " kWh"; $("eq-n").textContent = f(n, 0) + " %";
+  u.style.width = n + "%"; l.style.width = 100 - n + "%"; u.textContent = "Hidrogen " + f(n, 0) + " %"; l.textContent = "Calor i pèrdues " + f(100 - Math.round(n), 0) + " %";
+}
+$("eq-v").addEventListener("input", rend); rend();
+}</script>
 <script src="../assets/peu.js"></script>
 <script data-goatcounter="https://ecour.goatcounter.com/count" data-goatcounter-settings='{"path":"/hidrogen/"}' async src="../assets/count.js"></script>
 <script src="../assets/clics.js" data-pagina="hidrogen"></script>
