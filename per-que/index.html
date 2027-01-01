@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Per què descarbonitzar · Portal energètic</title>
+<meta name="description" content="Per què cal deixar d'emetre CO₂ i què hi té a veure la transició energètica, explicat breument i amb fonts.">
+<link rel="icon" href="../assets/portal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../economia/fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--fons:light-dark(#fff,#0b0d14);--tinta:light-dark(#111418,#f2f3f7);--suau:light-dark(#59606c,#a3a8b6);--ratlla:light-dark(#dcdfe5,#2a3040);--sobre:light-dark(#f6f7f9,#141824);--blau:light-dark(#1240e0,#8fa6ff)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:flex;flex-direction:column;background:var(--fons);color:var(--tinta);font:16px/1.5 Inter,system-ui,sans-serif}
+.tira{background:#ffd400;color:#111}header,main,footer{width:100%;max-width:760px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:12px;padding-block:calc(12px + env(safe-area-inset-top)) 12px}
+header img{width:42px;height:42px;margin-left:-4px}header b{font:600 18px/1.2 "Space Grotesk",Inter,sans-serif}header a{margin-left:auto;font-size:14px;color:#111;text-decoration:none}header a:hover{text-decoration:underline}
+main{flex:1;padding-block:36px 56px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:32px;letter-spacing:-.015em}h2{font-size:23px;margin-top:52px}h3{font-size:17px;margin-top:28px}
+p{margin:10px 0 0}main a{color:var(--blau)}
+dl{margin:18px 0 0;border-top:1px solid var(--ratlla)}dl div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--ratlla)}
+dt{font-weight:600}dt a{text-decoration:none}dt a:hover{text-decoration:underline}dd{margin:0}
+ol,main ul{margin:12px 0 0;padding-left:22px}li{margin-bottom:8px;padding-left:4px}
+:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
+footer{width:calc(100% - 40px);max-width:720px;padding-inline:0;display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;padding-block:20px calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--ratlla);color:var(--tinta)}
+footer img{height:44px;width:auto;display:block}footer p{margin:0}footer a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:16px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section{padding-top:52px}section>h2{margin-top:0;padding-top:20px;border-top:4px solid #ffd400}section b{font-weight:600}
+.index{margin-top:24px;padding:16px 20px;background:var(--sobre)}.index ol{margin:0;columns:3;column-gap:24px}.index li{margin:0;padding:5px 0 5px 2px;break-inside:avoid}
+.amunt{margin-top:40px}
+@media(max-width:600px){.index ol{columns:2}h1{font-size:28px}dl div{grid-template-columns:minmax(0,1fr)}}
+.fig{margin:22px 0 0;padding:18px;background:var(--sobre)}.fig svg{display:block;width:100%;height:auto}.fig figcaption{margin-top:12px;font-size:14px;color:var(--suau)}
+.fig text{font:600 15px Inter,sans-serif;fill:var(--tinta);text-anchor:middle}.fig text.s{font-weight:400;font-size:13px;fill:var(--suau)}
+.cad{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}.cad li{margin:0;padding:14px;background:var(--sobre);border-top:4px solid #ffd400;font-size:14px}.cad b{display:block;font-size:16px;margin-bottom:4px}
+.num{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}.num div{padding:14px;border:1px solid var(--ratlla);font-size:14px;color:var(--suau)}.num b{display:block;font:600 25px/1.2 "Space Grotesk",Inter,sans-serif;color:var(--tinta);margin-bottom:4px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bar{display:flex;height:44px;margin-top:4px;font-weight:600;font-size:14px}.bar span{display:grid;place-items:center;background:#ffd400;color:#111}.bar span+span{background:var(--ratlla);color:var(--tinta)}
+.font{font-size:13px;color:var(--suau)}.clau{margin-top:22px;padding:14px 18px;border-left:5px solid #ffd400;background:var(--sobre)}
+@media(max-width:600px){.cad{grid-template-columns:repeat(2,minmax(0,1fr))}.num,.dos{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="tira"><header><img src="../assets/portal.svg" alt=""><b>Per què</b><a href="../">← Portal energètic</a></header></div>
+<main>
+<h1>Per què cal descarbonitzar</h1>
+<p>Cremar carbó, petroli i gas allibera CO₂, que s'acumula a l'aire i escalfa el planeta. Com que la major part d'aquestes emissions venen de l'energia, canviar la manera de produir-la i de fer-la servir és la part principal de la solució. Aquest és el sentit de la transició energètica.</p>
+
+<section id="causa">
+<h2>Què passa amb el CO₂</h2>
+<ol class="cad">
+<li><b>1. Es crema</b>Carbó, petroli i gas alliberen carboni que feia milions d'anys que era sota terra.</li>
+<li><b>2. S'acumula</b>Els boscos i el mar n'absorbeixen prop de la meitat. La resta es queda a l'aire.</li>
+<li><b>3. Reté calor</b>El CO₂ deixa entrar la llum del sol, però frena la calor que surt cap a l'espai.</li>
+<li><b>4. Canvia el clima</b>Hi ha més onades de calor, sequeres i pluges extremes, i puja el nivell del mar.</li>
+</ol>
+<div class="num">
+<div><b>427,7 ppm</b>de CO₂ a l'aire el 2026 (previsió), un 54&nbsp;% més que abans de la indústria</div>
+<div><b>+1,47 °C</b>de gener a setembre del 2026, respecte del període 1850–1900</div>
+<div><b>43.300 Mt</b>de CO₂ emeses al món el 2026, comptant-hi la desforestació (previsió)</div>
+</div>
+<p class="font">Fonts: <a href="https://www.icos-cp.eu/news-and-events/news/fossil-co2-emissions-decrease-2026-according-global-carbon-budget" target="_blank" rel="noopener">Global Carbon Budget 2026</a> i <a href="https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31" target="_blank" rel="noopener">Organització Meteorològica Mundial</a>. Ppm vol dir parts per milió; Mt, milions de tones.</p>
+<p>No és una hipòtesi oberta. El grup d'experts de l'ONU (IPCC) conclou que l'activitat humana ha causat l'escalfament <a href="https://report.ipcc.ch/ar6syr/headline.html" target="_blank" rel="noopener">de manera inequívoca</a>.</p>
+</section>
+
+<section id="zero-net">
+<h2>Per què no n'hi ha prou amb emetre una mica menys</h2>
+<p>L'aire funciona com una banyera. Si l'aixeta aboca més aigua de la que surt pel desguàs, el nivell puja, encara que la tanquis una mica. Només s'atura quan el que entra i el que surt s'igualen.</p>
+<figure class="fig"><div class="dos"><svg viewBox="0 0 300 250" role="img" aria-label="Banyera amb l’aixeta molt oberta: entra més CO₂ del que surt i el nivell puja."><text x="150" y="20">Avui</text>
+<path d="M20 44h50v8" fill="none" stroke="var(--suau)" stroke-width="12"/><path d="M70 52v60" stroke="#3b82f6" stroke-width="16"/>
+<path d="M42 112H258V160q0 24-24 24H66q-24 0-24-24z" fill="#3b82f6" opacity=".45"/>
+<path d="M40 88v72q0 26 26 26h168q26 0 26-26V88" fill="none" stroke="var(--tinta)" stroke-width="4"/>
+<path d="M214 186v34" stroke="#3b82f6" stroke-width="6"/><text x="150" y="150">CO₂ a l'aire</text><text x="110" y="212" class="s">boscos i mar →</text><text x="150" y="243" class="s">El nivell puja cada any</text></svg><svg viewBox="0 0 300 250" role="img" aria-label="Banyera amb l’aixeta gairebé tancada: entra el mateix CO₂ que surt i el nivell deixa de pujar."><text x="150" y="20">Amb zero net</text>
+<path d="M20 44h50v8" fill="none" stroke="var(--suau)" stroke-width="12"/><path d="M70 52v60" stroke="#3b82f6" stroke-width="5"/>
+<path d="M42 112H258V160q0 24-24 24H66q-24 0-24-24z" fill="#3b82f6" opacity=".45"/>
+<path d="M40 88v72q0 26 26 26h168q26 0 26-26V88" fill="none" stroke="var(--tinta)" stroke-width="4"/>
+<path d="M214 186v34" stroke="#3b82f6" stroke-width="6"/><text x="150" y="150">CO₂ a l'aire</text><text x="110" y="212" class="s">boscos i mar →</text><text x="150" y="243" class="s">El nivell deixa de pujar</text></svg></div>
+<figcaption>Esquema simplificat, sense escala.</figcaption></figure>
+<p>D'això se'n diu <b>zero net</b>: emetre tan poc que el que quedi es pugui compensar retirant CO₂ de l'aire. No es tracta d'eliminar tot el CO₂, que és natural i que les plantes necessiten, sinó de deixar d'afegir-n'hi. Segons l'IPCC, sense arribar a zero net <a href="https://report.ipcc.ch/ar6syr/headline.html" target="_blank" rel="noopener">l'escalfament no s'atura</a>.</p>
+<p class="clau"><b>Cada dècima compta.</b> L'IPCC calcula que cada bilió de tones de CO₂ escalfa el planeta <a href="https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/" target="_blank" rel="noopener">uns 0,45 °C</a>. Al ritme actual, això són prop de 0,02 °C més cada any (càlcul propi). No hi ha cap data a partir de la qual ja no valgui la pena actuar.</p>
+</section>
+
+<section id="energia">
+<h2>Per què la clau és l'energia</h2>
+<p>Gairebé tres quartes parts dels gasos d'efecte hivernacle del món venen de produir i fer servir energia: electricitat, calor, indústria i transport.</p>
+<figure class="fig"><div class="bar" role="img" aria-label="Energia 73 %, resta 27 %"><span style="width:73.2%">Energia 73 %</span><span style="width:26.8%">Resta 27 %</span></div>
+<figcaption>Resta: agricultura i usos del sòl, processos industrials i residus. Dades del 2016. Font: <a href="https://ourworldindata.org/ghg-emissions-by-sector" target="_blank" rel="noopener">Our World in Data</a>.</figcaption></figure>
+<p>La transició energètica actua sobre aquesta part amb quatre eines:</p>
+<ul>
+<li><b>Gastar menys:</b> edificis, màquines i transports més eficients.</li>
+<li><b>Produir electricitat sense CO₂:</b> sol, vent, aigua i altres fonts de baixes emissions.</li>
+<li><b>Electrificar:</b> cotxes elèctrics i bombes de calor en lloc de motors i calderes.</li>
+<li><b>Buscar alternatives on no es pot electrificar:</b> per exemple, <a href="../hidrogen/">hidrogen</a> per a part de la indústria.</li>
+</ul>
+<p>També hi ha altres motius: un aire més net i menys dependència dels països que venen petroli i gas. Però la transició no surt gratis. Demana inversió, territori i <a href="../economia/terres-rares.html">materials</a> que també cal gestionar bé.</p>
+</section>
+
+<section id="catalunya">
+<h2>I a Catalunya?</h2>
+<div class="num">
+<div><b>+0,27 °C</b>per dècada des del 1950. A l'estiu, 0,40 °C per dècada</div>
+<div><b>−33 %</b>de pluja a l'estiu des del 1950</div>
+<div><b>37,9 Mt</b>de CO₂ equivalent emeses el 2024 (estimació), un 0,9 % menys que el 2023</div>
+</div>
+<p class="font">Fonts: <a href="https://beteve.cat/medi-ambient/canvi-climatic-calor-pluja-vent-informe-baic-2025-meteocat/" target="_blank" rel="noopener">butlletí climàtic 2025 del Meteocat, a betevé</a>, i <a href="https://beteve.cat/medi-ambient/catalunya-frena-reduccio-emissions-2024/" target="_blank" rel="noopener">Monitor Públic d'Emissions, a betevé</a>. El CO₂ equivalent suma tots els gasos d'efecte hivernacle.</p>
+<p>Les emissions catalanes han baixat un 33 % des del 2005, i l'objectiu per al 2030 és arribar al 51 %. La Unió Europea vol reduir-les un <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/03/05/2040-climate-target-council-gives-final-green-light/" target="_blank" rel="noopener">90 % el 2040</a> respecte del 1990 i ser climàticament neutra el 2050.</p>
+</section>
+
+<section id="continua">
+<h2>Continua al portal</h2>
+<dl>
+<div><dt><a href="../energia/">Energia</a></dt><dd>D'on surt l'energia de Catalunya i quina part encara és fòssil.</dd></div>
+<div><dt><a href="../mapa/">Mapa</a></dt><dd>On són les centrals i els projectes renovables.</dd></div>
+<div><dt><a href="../normativa/">Normativa</a></dt><dd>Les lleis que fixen els objectius i les regles.</dd></div>
+<div><dt><a href="../hidrogen/">Hidrogen</a></dt><dd>Una opció per a la indústria difícil d'electrificar.</dd></div>
+<div><dt><a href="../economia/geopolitica.html">Geopolítica</a> i <a href="../economia/terres-rares.html">Terres rares</a></dt><dd>De quins països i materials depèn la transició.</dd></div>
+</dl>
+</section>
+</main>
+<footer><style>.llic{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;font-size:14px;line-height:1.55;text-align:left}.llic img{display:block;height:44px;width:auto;flex:none}.llic .cc{flex:none;display:block;background:#fff;border-radius:16px}.llic .cc svg{display:block;width:96px;height:32px}.llic p{flex:1 1 300px;max-width:90ch;margin:0;color:inherit}.llic p a{color:inherit;text-decoration:underline}.llic p a[rel~=license]{color:light-dark(#1240e0,#9db4ff)}</style><div class="llic"><img src="../assets/ecour.svg" alt="Ecour, transició energètica" width="138" height="44"><a class="cc" href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank" aria-label="Llicència Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional"><svg viewBox="0 0 96 32" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="2.4"><circle cx="16" cy="16" r="13.5"/><circle cx="48" cy="16" r="13.5"/><circle cx="80" cy="16" r="13.5"/></g><text x="16" y="21" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="13" fill="#111">cc</text><circle cx="48" cy="8.5" r="2.6" fill="#111"/><path d="M44 12.5h8v7h-2.3v6.5h-3.4v-6.5H44z" fill="#111"/><path d="M73 13h14M73 19h14" stroke="#111" stroke-width="3"/></svg></a><p>© <a href="https://www.instagram.com/ecourtransicio/" target="_blank" rel="noopener">Ecour</a>, transició energètica. Aquesta obra està subjecta a una llicència <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.ca" rel="license noopener" target="_blank">Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)</a>: es pot copiar i distribuir lliurement, sense modificar-la i citant-ne l'autoria. Les dades, les banderes i les tipografies de tercers mantenen la seva pròpia llicència.<span class="ia" style="display:block;margin-top:6px;font-size:11px;line-height:1.5">Contingut generat amb IA. Els textos, les gràfiques i el codi d'aquest portal s'han generat amb Claude, la IA d'Anthropic, seguint les indicacions d'Ecour. Les dades surten de les fonts citades a cada pàgina i alguns índexs i estimacions són càlculs propis. Hi pot haver errors: abans de prendre cap decisió, consulta la font original. <a href="../guia/#ia">Com s'ha fet servir la IA</a>.</span><span class="priv" style="display:block;margin-top:6px;font-size:11px;line-height:1.5">Privacitat. Comptem les visites amb GoatCounter, sense galetes i sense desar l'adreça IP. Només en queden dades agregades: pàgina, ús d'enllaços i filtres, web o enllaç de procedència, país, idioma, navegador, sistema i amplada de la pantalla. <a href="https://goatcounter.com/privacy" target="_blank" rel="noopener">Política de privacitat de GoatCounter</a>.</span></p></div></footer>
+<script data-goatcounter="https://ecour.goatcounter.com/count" data-goatcounter-settings='{"path":"/per-que/"}' async src="../assets/count.js"></script>
+<script src="../assets/clics.js" data-pagina="per-que"></script>
+</body>
+</html>
